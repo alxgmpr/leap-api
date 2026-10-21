@@ -1,0 +1,14 @@
+type: object
+properties:
+  href:
+    type: string
+  ProfileSession:
+    $ref: "#/components/schemas/HyperReference"
+  Status:
+    type: string
+  Errors:
+    type: array
+    items:
+      $ref: "#/components/schemas/ExceptionDetailError"
+required:
+  - Status

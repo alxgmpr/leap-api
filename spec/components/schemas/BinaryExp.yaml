@@ -2,8 +2,6 @@ type: object
 properties:
   Operator:
     type: string
-    description: "TODO(enum): members of BinaryOp were not recovered from the
-      firmware extraction"
   Left:
     $ref: "#/components/schemas/OperandExp"
   Right:

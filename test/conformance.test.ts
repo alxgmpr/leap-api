@@ -4,7 +4,7 @@ import test, { describe } from "node:test";
 import { Ajv } from "ajv";
 import addFormats from "ajv-formats";
 import { parse } from "yaml";
-import { templatePath } from "../lib/platform-matrix.ts";
+import { templatePath } from "../lib/route-to-path.ts";
 
 type Probe = Record<string, { status: string; body?: Record<string, unknown> }>;
 

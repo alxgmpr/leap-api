@@ -1,0 +1,19 @@
+/dailyevent:
+  get:
+    operationId: getDailyEvent
+    tags:
+      - dailyevent
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: List all daily events
+  put:
+    operationId: updateDailyEvent
+    tags:
+      - dailyevent
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+    summary: Update daily event

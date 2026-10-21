@@ -1,37 +1,4 @@
 type: object
-description: |
-  `required` follows the firmware extraction except for `XID`, which Caseta
-  falsified. Every one of the 16 RA3 load-controller observations
-  (`fixtures/sweep-read.json` 8 and `fixtures/spec-read.json` 8, via
-  `/zone/{zoneId}/associatedloadcontroller`; 12 distinct
-  `/loadcontroller/{id}`s, four of which both corpora reach)
-  carries every field this schema
-  requires, including the `LoadControllerType: Unknown` instance, which
-  omits both type-specific properties objects but still carries `XID`,
-  `Name`, `Parent`, `LoadControllerType`, `OutputNumber`, and
-  `AssociatedDevice`. `LoadControllerType`'s enum is resolved (see
-  `LoadControllerType.yaml`); `AssociatedLoad`/`AssociatedZone` were present
-  on all RA3 samples too but stay optional, matching the firmware
-  extraction -- presence on a small sample is not evidence of a `required`
-  firmware field being wrongly marked optional, only the reverse (an
-  observed absence) would be.
-
-  **`XID` is that reverse case, and it is a platform difference rather than
-  a per-object one.** The single Caseta v01.123 load controller
-  (`fixtures/spec-read-caseta.json`, /zone/2/associatedloadcontroller) omits
-  `XID` while carrying every other required field. That is not a quirk of
-  one object: across every probe corpus in `captures.json`, no Caseta
-  response of any kind carries an `XID` -- `grep -c '"XID"'` returns 0 for
-  both `fixtures/caseta.json` and `fixtures/spec-read-caseta.json`, against
-  191 and 193 for the two RA3 corpora -- while RA3 emits one on areas,
-  zones, control stations and load controllers. Caseta appears not to assign the cross-reference identifier
-  at all. Firmware marks it non-pointer, hardware omits it on a whole
-  platform, so it is optional here.
-
-  `ControlStation` and `AssociatedControlStation` also mark `XID` required
-  and are deliberately left alone: no Caseta capture returns a control
-  station at all, so nothing has falsified them, and relaxing them on
-  suspicion would assert an absence this corpus has not observed.
 properties:
   href:
     type: string

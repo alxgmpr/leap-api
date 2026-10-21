@@ -1,0 +1,19 @@
+/fadesettings:
+  get:
+    operationId: getFadeSettings
+    tags:
+      - fadesettings
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: Get fade settings
+  put:
+    operationId: updateFadeSettings
+    tags:
+      - fadesettings
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+    summary: Update fade settings

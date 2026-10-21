@@ -1,0 +1,31 @@
+/ccolevelassignment/{ccolevelassignmentId}:
+  delete:
+    operationId: deleteCcoLevelAssignmentID
+    tags:
+      - ccolevelassignment
+    x-leap-communique-type: DeleteRequest
+    responses:
+      "200":
+        description: Success
+  get:
+    operationId: getCcoLevelAssignmentID
+    tags:
+      - ccolevelassignment
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+  put:
+    operationId: updateCcoLevelAssignmentID
+    tags:
+      - ccolevelassignment
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+  parameters:
+    - name: ccolevelassignmentId
+      in: path
+      required: true
+      schema:
+        type: string

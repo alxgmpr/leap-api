@@ -1,0 +1,9 @@
+/devicestatus/query:
+  get:
+    operationId: getDeviceStatusQuery
+    tags:
+      - devicestatus
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

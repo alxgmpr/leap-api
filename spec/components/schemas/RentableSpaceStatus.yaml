@@ -1,0 +1,28 @@
+type: object
+properties:
+  href:
+    type: string
+  RentableSpace:
+    $ref: "#/components/schemas/HyperReference"
+  RentalStatus:
+    type: string
+  MakeUpRoomRequest:
+    type: string
+  DoNotDisturbRequest:
+    type: string
+  Automation:
+    type: string
+  InitialEntry:
+    type: string
+  TurnDownSceneActivation:
+    type: string
+  PresenceStatus:
+    type: string
+required:
+  - RentalStatus
+  - MakeUpRoomRequest
+  - DoNotDisturbRequest
+  - Automation
+  - InitialEntry
+  - TurnDownSceneActivation
+  - PresenceStatus

@@ -1,0 +1,9 @@
+/alloccupancygroups:
+  get:
+    operationId: getAllOccupancyGroups
+    tags:
+      - alloccupancygroups
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

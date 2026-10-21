@@ -1,27 +1,3 @@
-# Refined from spec/paths/_generated/service.yaml. Two deviations from a
-# straight copy:
-#
-# 1. GET /service: x-leap-body-type and the 200 schema were changed from
-#    `Service` (singular) to `Services` (a new array schema). The firmware
-#    extraction mislabeled the collection route's MessageBodyType; captured
-#    traffic on both RA3 v03.247 and Caseta v01.123 shows the wire body is
-#    `{"Services": [...]}`. Same class of mislabel Task 10 found for GET
-#    /zone and Task 12a found for GET /device and GET /link.
-#
-# 2. The five named per-service GETs -- /service/{alexa,bacnet,homekit,
-#    ifttt,sonos} -- had their TODO markers resolved by pointing at the
-#    existing `Service` schema. No new schema was authored: each returns
-#    `{"Service": {...}}`, a single object byte-identical to the entry the
-#    same platform lists inside `GET /service` -- checked for all 9 of the 200
-#    OK bodies -- so the collection route's element type already described
-#    them. These are the singular routes, so unlike
-#    deviation 1 there is no plural correction involved -- the firmware
-#    simply recorded no responseType for any of the five.
-#
-#    The 42 remaining TODO markers in this file are untouched: every other
-#    /service/* route either was never probed or never returned a 200 in any
-#    corpus. `/service/{serviceId}` is a separate, already-refined operation
-#    and is not one of the five.
 /service:
   post:
     operationId: createService
@@ -58,13 +34,6 @@
       - service
     x-leap-communique-type: ReadRequest
     x-leap-body-type: Service
-    description: >-
-      No responseType recovered from the firmware extraction. Captured
-      traffic resolves it: both platforms return `200 OK` with body key
-      `Service` holding a single Service object, byte-identical to the entry
-      the same platform lists inside `GET /service`. RA3 v03.249's carries
-      `AlexaProperties` with both `Configuration` and `DataSummary`; Caseta
-      v01.123's carries `DataSummary` only.
     responses:
       "200":
         description: Success
@@ -79,7 +48,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -89,7 +57,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -105,7 +72,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -121,7 +87,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -138,13 +103,6 @@
       - service
     x-leap-communique-type: ReadRequest
     x-leap-body-type: Service
-    description: >-
-      No responseType recovered from the firmware extraction. Captured
-      traffic resolves it: RA3 v03.249 returns `200 OK` with body key
-      `Service` holding a single Service object with `BACnetProperties`.
-      Caseta v01.123 returns `404 NotFound` -- alone among the five named
-      service routes, this one has no Caseta body, and the Caseta `GET
-      /service` list contains no `BACnet` entry either.
     responses:
       "200":
         description: Success
@@ -159,7 +117,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -169,7 +126,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -179,7 +135,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -189,7 +144,6 @@
     tags:
       - service
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -205,7 +159,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -221,7 +174,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -231,7 +183,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -241,19 +192,10 @@
     tags:
       - service
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
 /service/googlehome:
-  # HAND-AUTHORED (probe-derived): the firmware route table records this
-  # route only as the concatenation `/servicegooglehome` (GET, no
-  # responseType). The in-doubt sweep (fixtures/spec-read-indoubt.json, RA3
-  # v03.249) settled the spelling: the concatenated form answers `400 "This
-  # request is not supported"`, `/service/googlehome` answers `200 OK` with
-  # body key `Service` holding a single Service object whose
-  # `GoogleHomeProperties` carries `Configuration` and `DataSummary` hrefs —
-  # the same shape `/service/alexa` returns for its service.
   get:
     operationId: getServiceGoogleHome
     tags:
@@ -274,7 +216,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -284,7 +225,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -300,7 +240,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -316,7 +255,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -333,14 +271,6 @@
       - service
     x-leap-communique-type: ReadRequest
     x-leap-body-type: Service
-    description: >-
-      No responseType recovered from the firmware extraction. Captured
-      traffic resolves it: both platforms return `200 OK` with body key
-      `Service` holding a single Service object. `HomeKitProperties`
-      differs by platform -- RA3 v03.249 reports `MaxAssociations` 149 with
-      `Configuration`, `DataSummary` and a `BridgeAccessory`; Caseta v01.123
-      reports `MaxAssociations` 99 and a `BonjourServiceName`, and nothing
-      else.
     responses:
       "200":
         description: Success
@@ -355,18 +285,10 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
 /service/ketra:
-  # HAND-AUTHORED (probe-derived): the firmware route table records this
-  # route only as the concatenation `/serviceketra` (GET, no responseType).
-  # The in-doubt sweep (fixtures/spec-read-indoubt.json, RA3 v03.249)
-  # settled the spelling: the concatenated form answers `400 "This request
-  # is not supported"`, `/service/ketra` answers `405 MethodNotAllowed` —
-  # the route exists but refuses a ReadRequest on this system. No body has
-  # ever been observed, so no response schema is asserted.
   get:
     operationId: getServiceKetra
     tags:
@@ -432,13 +354,6 @@
       - service
     x-leap-communique-type: ReadRequest
     x-leap-body-type: Service
-    description: >-
-      No responseType recovered from the firmware extraction. Captured
-      traffic resolves it: both platforms return `200 OK` with body key
-      `Service` holding a single Service object. RA3 v03.249's
-      `IFTTTProperties` carries `Configuration` and `DataSummary`; Caseta
-      v01.123's carries `DataSummary` only -- the same split as
-      `/service/alexa`.
     responses:
       "200":
         description: Success
@@ -453,7 +368,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -463,7 +377,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -479,7 +392,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -495,7 +407,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -504,7 +415,6 @@
     tags:
       - service
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -514,7 +424,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -523,7 +432,6 @@
     tags:
       - service
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -533,7 +441,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -543,7 +450,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -552,7 +458,6 @@
     tags:
       - service
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -562,7 +467,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -573,14 +477,6 @@
       - service
     x-leap-communique-type: ReadRequest
     x-leap-body-type: Service
-    description: >-
-      No responseType recovered from the firmware extraction. Captured
-      traffic resolves it: both platforms return `200 OK` with body key
-      `Service`, and both send the same two-field object,
-      `{"href": "/service/sonos", "Type": "Sonos"}` -- no properties key at
-      all, which Service.yaml already records for this `Type`. The `put` on
-      this same path is untouched: no capture in this project ever sent an
-      `UpdateRequest`, so its response body type is still unknown.
     responses:
       "200":
         description: Success
@@ -594,7 +490,6 @@
     tags:
       - service
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -604,7 +499,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -614,7 +508,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -624,7 +517,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -640,7 +532,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -656,7 +547,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -677,7 +567,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -698,7 +587,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -714,7 +602,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -730,7 +617,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -739,7 +625,6 @@
     tags:
       - service
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -760,7 +645,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -781,7 +665,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -797,7 +680,6 @@
     tags:
       - service
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success

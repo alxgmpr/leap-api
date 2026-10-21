@@ -1,0 +1,9 @@
+/listdaynightmodes:
+  get:
+    operationId: getListDayNightModes
+    tags:
+      - listdaynightmodes
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

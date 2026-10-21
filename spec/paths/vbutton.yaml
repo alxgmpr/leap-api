@@ -1,0 +1,31 @@
+/vbutton/{vbuttonId}:
+  delete:
+    operationId: deleteVButtonID
+    tags:
+      - vbutton
+    x-leap-communique-type: DeleteRequest
+    responses:
+      "200":
+        description: Success
+  get:
+    operationId: getVButtonID
+    tags:
+      - vbutton
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+  put:
+    operationId: updateVButtonID
+    tags:
+      - vbutton
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+  parameters:
+    - name: vbuttonId
+      in: path
+      required: true
+      schema:
+        type: string

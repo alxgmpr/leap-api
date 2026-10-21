@@ -1,0 +1,10 @@
+type: object
+properties:
+  Devices:
+    type: array
+    items:
+      $ref: "#/components/schemas/HyperReference"
+  Status:
+    type: string
+required:
+  - Status

@@ -1,0 +1,18 @@
+/rentablespaceassociatedarea/with/explicit/paging:
+  get:
+    operationId: getRentableSpaceAssociatedAreaWithExplicitPaging
+    tags:
+      - rentablespaceassociatedarea
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+/rentablespaceassociatedarea/with/implicit/paging:
+  get:
+    operationId: getRentableSpaceAssociatedAreaWithImplicitPaging
+    tags:
+      - rentablespaceassociatedarea
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

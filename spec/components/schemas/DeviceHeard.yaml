@@ -22,8 +22,6 @@ properties:
     maximum: 4294967295
   RelationshipStatus:
     type: string
-    description: "TODO(enum): members of RelationshipStatus were not recovered from
-      the firmware extraction"
   EngravingKit:
     type: string
   DeviceClass:

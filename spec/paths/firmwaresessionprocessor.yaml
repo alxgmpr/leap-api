@@ -1,0 +1,15 @@
+/firmwaresessionprocessor/{firmwaresessionprocessorId}:
+  delete:
+    operationId: deleteFirmwareSessionProcessorID
+    tags:
+      - firmwaresessionprocessor
+    x-leap-communique-type: DeleteRequest
+    responses:
+      "200":
+        description: Success
+  parameters:
+    - name: firmwaresessionprocessorId
+      in: path
+      required: true
+      schema:
+        type: string

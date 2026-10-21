@@ -1,0 +1,18 @@
+/zonestatus/with/explicit/paging:
+  get:
+    operationId: getZoneStatusWithExplicitPaging
+    tags:
+      - zonestatus
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+/zonestatus/with/implicit/paging:
+  get:
+    operationId: getZoneStatusWithImplicitPaging
+    tags:
+      - zonestatus
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

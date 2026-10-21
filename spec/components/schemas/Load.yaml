@@ -1,0 +1,16 @@
+type: object
+properties:
+  href:
+    type: string
+  XID:
+    type: string
+  Name:
+    type: string
+  LoadType:
+    type: string
+  AssociatedZone:
+    $ref: "#/components/schemas/HyperReference"
+required:
+  - XID
+  - Name
+  - LoadType

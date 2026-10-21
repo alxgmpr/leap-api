@@ -1,0 +1,10 @@
+/occupancyaggregationrules:
+  get:
+    operationId: getOccupancyAggregationRules
+    tags:
+      - occupancyaggregationrules
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: List occupancy aggregation rules

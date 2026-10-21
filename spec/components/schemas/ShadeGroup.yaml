@@ -1,0 +1,13 @@
+type: object
+properties:
+  href:
+    type: string
+  Name:
+    type: string
+  AssociatedArea:
+    $ref: "#/components/schemas/HyperReference"
+  ControlType:
+    type: string
+required:
+  - Name
+  - ControlType

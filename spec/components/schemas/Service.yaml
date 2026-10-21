@@ -1,27 +1,4 @@
 type: object
-description: |
-  Firmware marks `Body` non-pointer (always present), but no observed
-  instance (RA3 v03.247 and v03.249, Caseta v01.123, via /service) ever
-  carries a
-  literal `Body` key. Instead, type-specific properties sit flat on the
-  object under their own keys (`AlexaProperties`, `GoogleHomeProperties`,
-  `BACnetProperties`, `HomeKitProperties`, `IFTTTProperties`,
-  `NTPServerProperties`, `AutoProgrammerProperties` -- one per `Type`,
-  observed across both platforms; `Sonos` and `Cloud`, the two remaining
-  observed `Type` values, have no properties key at all in any capture --
-  `Cloud` appears only on the RA3 v03.249 spec probe's `/service`, as
-  `{"href": "/service/cloud", "Type": "Cloud"}`) -- the same per-`Type`
-  discriminated-property pattern the design doc describes for `Command`,
-  just not modeled as a generic catch-all field on the wire. Relaxed `Body`
-  to optional on hardware evidence; its untyped `{}` schema already permits
-  any shape it might legitimately take.
-
-  Each `*Properties` field is modeled explicitly below rather than left as
-  unvalidated additional properties, now that all seven have their own
-  schemas (six from named firmware types; `AutoProgrammerProperties` is
-  hand-authored -- see its own file). This schema does not set
-  `additionalProperties: false`, so a `Type` this specification does not
-  yet know about still validates.
 properties:
   href:
     type: string

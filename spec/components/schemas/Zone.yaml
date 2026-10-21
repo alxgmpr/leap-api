@@ -1,8 +1,4 @@
 type: object
-description: |
-  A controllable output. Firmware marks `XID` non-pointer (always present),
-  but Caseta v01.123 omits it on all 14 observed zones (RA3 v03.247 includes
-  it on all 27) — relaxed to optional here on hardware evidence.
 properties:
   href:
     type: string

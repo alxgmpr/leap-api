@@ -1,0 +1,10 @@
+/occupancyaggregator:
+  get:
+    operationId: getOccupancyAggregator
+    tags:
+      - occupancyaggregator
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: List occupancy aggregators

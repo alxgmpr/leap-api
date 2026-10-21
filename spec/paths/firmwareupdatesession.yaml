@@ -1,0 +1,10 @@
+/firmwareupdatesession:
+  get:
+    operationId: getFirmwareUpdateSession
+    tags:
+      - firmwareupdatesession
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: Get firmware update session

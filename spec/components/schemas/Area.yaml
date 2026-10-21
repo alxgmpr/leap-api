@@ -1,10 +1,3 @@
-# Refined from _generated/Area.yaml. `required` was trimmed: the firmware
-# extraction marks XID and PersistentID non-pointer (always present), but
-# captured traffic disagrees between platforms. RA3 v03.247: all 12 observed
-# areas have XID, 0/12 have PersistentID. Caseta v01.123: 0/25 have XID,
-# 0/25 have PersistentID. Neither field is universal on either platform, so
-# both are relaxed to optional; only `Name`, present on all 37, stays
-# required.
 type: object
 properties:
   href:

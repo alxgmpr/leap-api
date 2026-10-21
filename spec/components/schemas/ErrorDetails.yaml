@@ -1,6 +1,3 @@
-# Straight copy from _generated/ErrorDetails.yaml -- dependency of
-# HomeKitProperties.Errors. Unconfirmed against captured traffic: see
-# ExtendedError.yaml.
 type: object
 properties:
   ErrorCode:

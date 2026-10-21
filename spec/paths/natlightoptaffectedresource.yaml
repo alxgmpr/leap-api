@@ -1,0 +1,32 @@
+/natlightoptaffectedresource:
+  post:
+    operationId: createNatLightOptAffectedResource
+    tags:
+      - natlightoptaffectedresource
+    x-leap-communique-type: CreateRequest
+    responses:
+      "200":
+        description: Success
+/natlightoptaffectedresource/{natlightoptaffectedresourceId}:
+  delete:
+    operationId: deleteNatLightOptAffectedResourceID
+    tags:
+      - natlightoptaffectedresource
+    x-leap-communique-type: DeleteRequest
+    responses:
+      "200":
+        description: Success
+  get:
+    operationId: getNatLightOptAffectedResourceID
+    tags:
+      - natlightoptaffectedresource
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+  parameters:
+    - name: natlightoptaffectedresourceId
+      in: path
+      required: true
+      schema:
+        type: string

@@ -1,140 +1,9 @@
-# HAND-AUTHORED end to end. The firmware route-table extraction has zero
-# commandprocessor routes at all, in any verb (`grep` for "command" across
-# all 410 returns nothing) -- this is narrower than "the extraction is
-# read-only in general": it isn't (51 CREATE, 90 UPDATE, 44 DELETE verbs
-# are recovered elsewhere in vendor/leap-routes.json, mapped throughout
-# this specification by lib/route-to-path.ts -- see docs/mapping.md). The
-# gap is specific to command processors. Every path in this file, and the
-# `Command` schema (and its 106-schema transitive closure, copied unmodified
-# from `_generated/`) it references, comes from app reverse engineering
-# rather than the firmware extraction. Both sources below live in the
-# separate `lutron-protocols` repository this project was built against,
-# under `docs/protocols/leap/`, not in this repository:
-#
-#   - api-discovery.md (`lutron-protocols` docs/protocols/leap/api-discovery.md)
-#     -- decompiled from the Android APK, com.lutron.lsb v26.1.0.4 (jadx).
-#     This has explicit "CommandType | Parameters | Description" tables for
-#     several command families.
-#   - index.md (`lutron-protocols` docs/protocols/leap/index.md), "Route
-#     Reference (from iOS App Binary RE)" section -- decompiled from Lutron
-#     iOS app v26.0.0 (com.lutron.lsb, build 8).
-#
-# The probe-set corpora in `captures.json` contain no *command* traffic for
-# these ten paths. They do contain probes of them: 157 commandprocessor URLs
-# were requested across the seven manifest corpora, and every one came back
-# `400 BadRequest`. 155 of the 157 match one of the ten templates below --
-# 8 of the ten were reached, `/loadcontroller/{id}/commandprocessor` and
-# `/naturalshow/{id}/commandprocessor` were not -- and the remaining 2 are
-# `/device/commandprocessor`, a bare collection form this specification does
-# not declare. What was never sent during a probe sweep is a `CreateRequest`
-# that actually executes a command; the sweeps issue reads.
-#
-# (Those counts were 119 and 117 over six corpora before the bare-bridge
-# corpus was imported, which contributed 38 more -- every one a `400`, on
-# the same 8 templates. The two substantive claims did not move: still every
-# probe refused, still 8 of the ten templates reached.)
-#
-# Those refusals do not change the coverage accounting: `tools/check-
-# coverage.ts:34` adds a path to `probedPaths` only
-# `if (result.status.startsWith("200"))`, so a route answered `400` is not
-# counted as covered. These ten therefore stay a `specWithoutFixture` entry
-# in `npm run coverage` -- by design, not a gap to chase.
-#
-# Command exchanges were captured outside those corpora, in the frame logs:
-# `fixtures/push-probe.json` has two `CreateRequest`s to
-# `/zone/4664/commandprocessor` with both responses, and
-# `fixtures/push-experiments.json` has six more -- two each in
-# `ra3-push-pad-0` and `ra3-push-pad-7` on the same RA3 route, and two in
-# `caseta-push-pad-0` on `/zone/2/commandprocessor`. That is where
-# `/zone/{zoneId}/commandprocessor`'s `201` response below comes from, and
-# it is now corroborated on both platforms rather than one: all 8 replies
-# are `CommuniqueType: CreateResponse`, `201 Created`,
-# `MessageBodyType: OneZoneStatus`, with a `ZoneStatus` body.
-#
-# They remain the only responses to a *command* this project has captured,
-# and they are all on the same one of the ten paths. The 157 probes above
-# are refusals; 114 of them carry a body, and it is uniformly
-# `{"Message": "This request is not supported"}` -- one distinct body across
-# all 114, which describes the refusal rather than any command's result. (The
-# 114 are exactly the three coverage-blind spec probes' 38 each; the two
-# original campaign corpora record no body for their refusals.) So the other
-# nine paths keep an unschema'd `200` and nothing more.
-#
-# One of the ten,
-# `/virtualbutton/{virtualbuttonId}/commandprocessor`, is corroborated more
-# strongly than the rest even so: it is not just app-RE, it is the literal
-# `href` of a `Resource` named inside a captured 200 response body
-# (`fixtures/caseta.json`, `/system/action`) -- see that path's own comment
-# below.
-#
-# Every operation shares the same shape: `x-leap-communique-type:
-# CreateRequest`, a requestBody of `$ref: Command`, and no confirmed 200
-# response schema (outside the one zone exchange noted above, no source --
-# app RE or captured traffic -- documents what a command processor's
-# response body looks like, so none is asserted here rather than invented).
-# The `200`s are retained everywhere: nothing observed says a command
-# processor never answers `200`, and removing one would assert an absence
-# this project has not established.
-#
-# See Command.yaml's description for the full CommandType-to-parameter-field
-# table and its source citations, and CommandType.yaml for why several
-# app-RE-mentioned names were deliberately excluded from the enum.
 /zone/{zoneId}/commandprocessor:
   post:
     operationId: createZoneIDCommandProcessor
     tags:
       - zone
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a command to a zone. Confirmed accepted CommandTypes
-      (api-discovery.md, `lutron-protocols` docs/protocols/leap/api-discovery.md,
-      Zone Commands table, Android APK RE): `GoToDimmedLevel`,
-      `GoToSwitchedLevel`, `GoToShadeLevel`, `GoToShadeLevelWithTilt`,
-      `GoToShadeLevelWithTiltWhenClosed`, `GoToTilt`, `GoToSpectrumTuningLevel`,
-      `GoToWhiteTuningLevel`, `GoToWarmDim`, `GoToMixedLevel`, `Raise`,
-      `Lower`, `Stop`.
-
-      The same source's "Command Surfaces" section also lists this endpoint's
-      accepted body-wrapper classes as including `ZoneControlCommandBody`,
-      `CommandTuningSettingsBody`, `EnterShadeLimitSetModeCommandBody`,
-      `ExitShadeLimitSetModeCommandBody`, `ShadeLimitLowerLiftCommandBody`,
-      `ShadeLimitRaiseLiftCommandBody`, `ShadeLimitSaveClosedLiftCommandBody`,
-      `ShadeLimitSaveOpenLiftCommandBody`, `TestCloseLimitCommandBody`,
-      `TestOpenLimitCommandBody` -- confirming the zone processor also does
-      shade-limit calibration and tuning, but the literal CommandType wire
-      strings for those are not established (see `CommandType.yaml`).
-
-      index.md's iOS-RE "Zone Commands" section additionally names
-      `GoToFanSpeed`, `GoToBrightnessLevel`, `GoToVibrancyLevel`,
-      `EnableAutoVibrancy`, `GoToCurveDimming`, `GoToNaturalShow`, and
-      `StopIfMoving` as zone commands, and describes (without giving a clean
-      literal string) CCO and receptacle level commands -- not established
-      as confirmed wire values; see `CommandType.yaml` for why.
-
-      **Observed response.** This is the only command processor any capture
-      in this project has exercised. `fixtures/push-probe.json` logs two
-      `CreateRequest`s to `/zone/4664/commandprocessor` (a dimmer driven
-      0% -> 50% -> 0%) and both replies, `seq` 20 and 24:
-
-          CommuniqueType: CreateResponse
-          Header: {MessageBodyType: OneZoneStatus,
-                   StatusCode: "201 Created",
-                   Url: "/zone/4664/commandprocessor",
-                   ClientTag: "lt-20" / "lt-21"}
-          Body:   {"ZoneStatus": {"href": "/zone/4664/status",
-                   "Level": 50 / 0, "Zone": {"href": "/zone/4664"},
-                   "StatusAccuracy": "Good", "Availability": "Available"}}
-
-      So a successful zone command answers `201 Created` with the zone's
-      resulting status, not an empty body. The `200` below is kept because
-      nothing establishes that a command processor never answers `200`;
-      the `201` is added because hardware did.
-
-      Note also that the observed `CommuniqueType` is `CreateResponse`, not
-      `CommandResponse`. That narrows, but does not close, the open question
-      in `docs/protocol.md` about whether `CommandResponse` is used
-      interchangeably for command-processor replies: one processor, one
-      route, two frames.
     requestBody:
       required: true
       content:
@@ -145,12 +14,7 @@
       "200":
         description: Success
       "201":
-        description: |
-          Created -- the command was accepted and the processor returned the
-          zone's resulting status. Observed twice on RA3 in
-          `fixtures/push-probe.json` (`seq` 20 and 24), as
-          `CommuniqueType: CreateResponse` with
-          `MessageBodyType: OneZoneStatus`.
+        description: Created. Body is the zone's new ZoneStatus.
         content:
           application/json:
             schema:
@@ -160,9 +24,6 @@
     - name: zoneId
       in: path
       required: true
-      description: |
-        Zone identifier. Accepts either the numeric integration id or the
-        resource XID string -- see `/zone/{zoneId}` in zone.yaml.
       schema:
         type: string
 /area/{areaId}/commandprocessor:
@@ -171,27 +32,6 @@
     tags:
       - area
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a command to an area. Confirmed accepted CommandTypes:
-
-      - `GoToGroupLightingLevel` -- sets all zones in the area at once,
-        carrying `GroupLightingLevelParameters: {"Level": <0-100>}`. Note the
-        missing `GoTo` on the parameter key: the predictable
-        `GoToGroupLightingLevelParameters` is a `400 BadRequest`, and the
-        processor's message names the field it wants. Confirmed by live write
-        probe against RA3/HWQS v03.x (`204 NoContent`).
-      - `GoToScene` -- **activates an area scene, and this is the only route
-        that does.** Confirmed by live write probe against RA3/HWQS firmware
-        v03.x: a `CreateRequest` carrying
-        `{"CommandType": "GoToScene", "GoToSceneParameters": {"CurrentScene":
-        {"href": "/areascene/<id>"}}}` answered `204 NoContent`, and the
-        area's zones moved to that scene's levels. The scene is addressed as
-        a reference on the *area's* processor, not by acting on the scene or
-        its preset: the same body to `/preset/{id}/commandprocessor` answers
-        `400 "This command is not supported: \"GoToScene\""`,
-        `/areascene/{id}/commandprocessor` answers `405`, and an
-        `UpdateRequest` to `/area/{id}/status` setting `CurrentScene` answers
-        `405`.
     requestBody:
       required: true
       content:
@@ -199,20 +39,15 @@
           schema:
             $ref: "#/components/schemas/Command"
     responses:
-      "204":
-        description: |
-          No content. Observed for `GoToScene` on RA3/HWQS v03.x; unlike a
-          zone command, the area processor does not echo a status body.
       "200":
         description: Success
+      "204":
+        description: No content.
     summary: Send area command
   parameters:
     - name: areaId
       in: path
       required: true
-      description: |
-        Area identifier. Accepts either the numeric integration id or the
-        resource XID string -- see `/area/{areaId}` in area.yaml.
       schema:
         type: string
 /device/{deviceId}/commandprocessor:
@@ -221,14 +56,6 @@
     tags:
       - device
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a command to a device. Confirmed accepted CommandTypes
-      (api-discovery.md, `lutron-protocols` docs/protocols/leap/api-discovery.md,
-      Device Commands table, Android APK RE):
-      `AddressDevice` (pair device -- see leap-ccx-addressing.md),
-      `UnaddressDevice` (un-pair device), `StartIdentify` / `StopIdentify`
-      (blink/stop blinking device LEDs), `CloudProvision` (trigger cloud
-      enrollment).
     requestBody:
       required: true
       content:
@@ -251,13 +78,6 @@
     tags:
       - link
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a command to a link (radio). Confirmed accepted CommandTypes
-      (api-discovery.md, `lutron-protocols` docs/protocols/leap/api-discovery.md,
-      Link Commands table, Android APK RE):
-      `CacheDeviceHeard` (report a device found via BLE -- the LEAP-side
-      pairing mechanism), `RequestBeginUnassociatedDeviceDiscovery` (scan for
-      un-paired devices).
     requestBody:
       required: true
       content:
@@ -280,16 +100,6 @@
     tags:
       - loadcontroller
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a command to a load controller (the physical load, distinct from
-      the zone that logically controls it). Confirmed accepted CommandTypes
-      (api-discovery.md, `lutron-protocols` docs/protocols/leap/api-discovery.md,
-      LoadController Commands table, Android APK RE):
-      `GoToDimmedLevel`, `StartIdentify` / `StopIdentify`. The same source's
-      "Command Surfaces" section also lists `CommandTuningSettingsBody`
-      among this endpoint's accepted body-wrapper classes, but (as for the
-      zone processor) the literal CommandType wire string for tuning
-      commands is not established.
     requestBody:
       required: true
       content:
@@ -312,14 +122,6 @@
     tags:
       - naturalshow
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a command to a natural light show. Confirmed accepted CommandType
-      (index.md, `lutron-protocols` docs/protocols/leap/index.md, Non-Zone
-      Command Classes table, iOS app RE):
-      `EditNaturalShowRamp`. The exact parameter field it populates is not
-      established -- see `Command.yaml`. (Distinct from `GoToNaturalShow`,
-      which index.md documents as a *zone* command that selects a show, not
-      a command sent to this endpoint.)
     requestBody:
       required: true
       content:
@@ -342,26 +144,6 @@
     tags:
       - database
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a database command. Confirmed accepted CommandTypes
-      (api-discovery.md, `lutron-protocols` docs/protocols/leap/api-discovery.md,
-      Other Command Endpoints table + the "ApplyDatabaseCommand" and
-      "BeginTransferSessionCommand" sections, Android APK RE): `ApplyNow`
-      (populates `ApplyNowParameters`, which in turn carries
-      `EndDeviceTransferParameters` -- triggers immediate application of
-      programming changes) and `BeginTransferSession` (populates
-      `BeginTransferSessionParameters`, polymorphic: a `Download` variant
-      with a `DownloadFrom` model, or a `FilePackage` variant with a
-      `FilePackageDestination` model).
-
-      Path note: api-discovery.md's own "Other Command Endpoints" table
-      gives this route as `/database/{id}/commandprocessor` (parameterized),
-      while index.md's "Command Processor Endpoints" table gives it as
-      `/database/commandprocessor` (bare) -- the two app-RE sources
-      disagree, and neither is captured traffic (no commandprocessor route
-      was ever captured), so this cannot be independently adjudicated from
-      evidence alone. The bare form is what is written here; a client
-      encountering `404` on it should also try the parameterized form.
     requestBody:
       required: true
       content:
@@ -378,22 +160,6 @@
     tags:
       - daynightmode
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a day/night mode command. api-discovery.md's (`lutron-protocols`
-      docs/protocols/leap/api-discovery.md) Other Command Endpoints table
-      only vaguely names this endpoint's accepted commands as "DayNightMode
-      commands"; index.md's (`lutron-protocols` docs/protocols/leap/index.md)
-      Non-Zone Command Classes table (iOS app RE) gives the specific
-      CommandType `EditDayNightMode`. The exact parameter field it
-      populates is not established -- see `Command.yaml`.
-
-      Path note: api-discovery.md gives this route as
-      `/daynightmode/{id}/commandprocessor` (parameterized), while index.md
-      gives it as `/daynightmode/commandprocessor` (bare) -- same source
-      disagreement, and same lack of captured traffic to adjudicate it, as
-      `/database/commandprocessor` above. The bare form is what is written
-      here; a client encountering `404` on it should also try the
-      parameterized form.
     requestBody:
       required: true
       content:
@@ -410,11 +176,6 @@
     tags:
       - system
     x-leap-communique-type: CreateRequest
-    description: |
-      Send a system-level command. Confirmed accepted CommandType
-      (api-discovery.md, `lutron-protocols` docs/protocols/leap/api-discovery.md,
-      Other Command Endpoints table, Android APK RE): `SystemStatusUpdate`. The exact parameter field it populates is not
-      established -- see `Command.yaml`.
     requestBody:
       required: true
       content:
@@ -431,22 +192,6 @@
     tags:
       - virtualbutton
     x-leap-communique-type: CreateRequest
-    description: |
-      Fire a virtual button (press-and-release), the mechanism Caseta uses to
-      trigger a scene. Confirmed CommandType: `PressAndRelease` (also
-      confirmed for `/system/action`'s System Actions -- see
-      `CommandType.yaml`).
-
-      Unlike the other nine `commandprocessor` paths in this file, this one
-      is not purely app-RE: a captured Caseta v01.123 response
-      (`fixtures/caseta.json`, `GET /system/action`) names this exact path
-      as the `href` of a `Command`-type `Statement.Do.Resource`, wrapping a
-      `Command` with `CommandType: "PressAndRelease"` and no other fields --
-      confirming both the path and that this CommandType takes no
-      parameters. No response body from the command processor itself was
-      captured (the fixture is `/system/action`'s own body, which merely
-      references this path; probing never sent a CreateRequest here), so
-      the same "no asserted 200 schema" rule applies as the other nine.
     requestBody:
       required: true
       content:

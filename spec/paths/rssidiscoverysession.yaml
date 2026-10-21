@@ -1,0 +1,15 @@
+/rssidiscoverysession/{rssidiscoverysessionId}:
+  delete:
+    operationId: deleteRssiDiscoverySessionID
+    tags:
+      - rssidiscoverysession
+    x-leap-communique-type: DeleteRequest
+    responses:
+      "200":
+        description: Success
+  parameters:
+    - name: rssidiscoverysessionId
+      in: path
+      required: true
+      schema:
+        type: string

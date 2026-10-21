@@ -1,17 +1,3 @@
-# Refined from _generated/timeclock.yaml. Two HAND-AUTHORED paths added,
-# not present in the generated corpus at all (the extraction never
-# recovered a bare `/timeclock` collection route in any form, mangled or
-# otherwise):
-#
-# - /timeclock: body key `Timeclocks`. 200 OK on both platforms.
-# - /timeclock/status: body key `TimeclockStatuses`. The extraction instead
-#   produced a mangled `/timeclockstatus` family (see
-#   _generated/timeclockstatus.yaml, left in staging) -- captured traffic
-#   confirms the real wire URL uses a slash. 200 OK on RA3 v03.247; 204
-#   NoContent on Caseta v01.123.
-#
-# Both are probe-derived: the firmware extraction is silent on them, so
-# captured traffic is the only and authoritative source for their shape.
 /timeclock:
   get:
     operationId: getTimeclock
@@ -104,7 +90,6 @@
     tags:
       - timeclock
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -114,7 +99,6 @@
     tags:
       - timeclock
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -131,7 +115,6 @@
     tags:
       - timeclock
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -141,7 +124,6 @@
     tags:
       - timeclock
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success

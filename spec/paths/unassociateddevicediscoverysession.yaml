@@ -1,0 +1,16 @@
+/unassociateddevicediscoverysession/{unassociateddevicediscoverysessionId}:
+  get:
+    operationId: getUnassociatedDeviceDiscoverySessionID
+    tags:
+      - unassociateddevicediscoverysession
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: Get unassociated device discovery session
+  parameters:
+    - name: unassociateddevicediscoverysessionId
+      in: path
+      required: true
+      schema:
+        type: string

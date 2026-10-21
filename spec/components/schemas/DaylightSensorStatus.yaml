@@ -1,0 +1,10 @@
+type: object
+properties:
+  href:
+    type: string
+  DaylightSensor:
+    $ref: "#/components/schemas/HyperReference"
+  ConnectedStatus:
+    type: string
+required:
+  - ConnectedStatus

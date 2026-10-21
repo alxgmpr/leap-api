@@ -1,0 +1,18 @@
+/naturallightoptimization/with/explicit/paging:
+  get:
+    operationId: getNaturalLightOptimizationWithExplicitPaging
+    tags:
+      - naturallightoptimization
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+/naturallightoptimization/with/implicit/paging:
+  get:
+    operationId: getNaturalLightOptimizationWithImplicitPaging
+    tags:
+      - naturallightoptimization
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

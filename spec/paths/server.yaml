@@ -1,50 +1,3 @@
-# Refined from spec/paths/_generated/server.yaml. Two deviations from a
-# straight copy:
-#
-# 1. /server is HAND-AUTHORED, not copied. It responds on real hardware but is
-# entirely absent from the generated corpus -- the route-table extraction
-# only recovered /server's sub-routes (/server/ipl, /server/leap/*,
-# /server/status/ping), never the bare collection route itself. Captured
-# traffic is authoritative: confirmed 200 OK with body key `Servers` on
-# both RA3 v03.247 and Caseta v01.123.
-#
-# 2. GET /server/ipl and GET /server/status/ping had their markers resolved,
-#    two different kinds of resolution. /server/ipl needed no new schema: its
-#    body is byte-identical to an element the already-refined `Servers`
-#    collection returns, so it points at `Server`. /server/status/ping needed
-#    a new one, PingResponse, named for the wire body key rather than for the
-#    `leapobj.Ping` struct it was refined from -- the route table connects
-#    neither, recording `responseType: null`.
-#
-#    The remaining five markers in this file are untouched, and the reason
-#    differs per marker. The premise they all rest on is narrow and is stated
-#    narrowly: **no non-ReadRequest was ever sent to any `/server*` path in
-#    this project.** (Not "every probe sends only ReadRequests" -- that is
-#    false twice over. `fixtures/push-probe.json` logs 2 SubscribeRequests
-#    and 2 CreateRequests, and `fixtures/sweep-write.json` is a write sweep:
-#    `/device/435` answers `200 OK` to a read in `fixtures/spec-read.json`
-#    and `405 MethodNotAllowed` there. Neither reaches a `/server*` path --
-#    push-probe's non-reads went to `/zone/status`, `/area/1340/status` and
-#    `/zone/4664/commandprocessor`, and sweep-write contains no `/server*`
-#    URL at all.) Given that premise, the three states are "read and
-#    refused", "never requested", and "the path was read but the marked
-#    operation is not a read":
-#
-#      - `getServerLEAPIntegratorPairing` (GET /server/leap/integrator/pairing)
-#        was asked and refused: `400 BadRequest`, body `{"Message": "This
-#        request is not supported"}`, on all three spec probes -- both
-#        platforms, and a Caseta bridge with nothing provisioned, so the
-#        refusal is not a configuration state. A genuine read refusal, and
-#        the only one of the five.
-#      - `getServerLEAPPairingID` and `updateServerLEAPPairingID`
-#        (/server/leap/pairing/{id}) were never requested by any corpus.
-#      - `createServerLEAPPairing` (POST /server/leap/pairing) has had only
-#        ReadRequests sent to its path -- that path carries no `get` here, so
-#        the `400` the probes got is a read of a create-only route and says
-#        nothing about what a `CreateRequest` would return. Same standard as
-#        the fifth marker, the `put` on /server/ipl: a `get`'s response is not
-#        evidence for another verb on the same path (spec/paths/zone.yaml
-#        states the rule).
 /server:
   get:
     operationId: getServer
@@ -67,15 +20,6 @@
       - server
     x-leap-communique-type: ReadRequest
     x-leap-body-type: Server
-    description: >-
-      No responseType recovered from the firmware extraction. Captured
-      traffic resolves it: RA3 v03.249 returns `200 OK` with body key
-      `Server` holding a single Server object -- byte-identical to the
-      `Type: "IPL"` entry the same corpus lists inside `GET /server`, so the
-      existing `Server` schema already described it. Caseta v01.123 returns
-      `405 MethodNotAllowed` and has no IPL server in its `/server` list
-      either. The `put` keeps its marker: no `UpdateRequest` was ever sent
-      here.
     responses:
       "200":
         description: Success
@@ -89,7 +33,6 @@
     tags:
       - server
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -99,7 +42,6 @@
     tags:
       - server
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -109,7 +51,6 @@
     tags:
       - server
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -120,7 +61,6 @@
     tags:
       - server
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -130,7 +70,6 @@
     tags:
       - server
     x-leap-communique-type: UpdateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -148,15 +87,6 @@
       - server
     x-leap-communique-type: ReadRequest
     x-leap-body-type: PingResponse
-    description: >-
-      No responseType recovered from the firmware extraction. Captured
-      traffic resolves it: both platforms return `200 OK` with body key
-      `PingResponse` -- `{"LEAPVersion": 3.249}` on RA3 v03.249,
-      `{"LEAPVersion": 1.123}` on Caseta v01.123. The body key is
-      `PingResponse` while the firmware struct is `leapobj.Ping`; see
-      PingResponse.yaml, which also records that `LEAPVersion` is a JSON
-      number and not the zero-padded string `Server.ProtocolVersion` uses
-      for the same build.
     responses:
       "200":
         description: Success

@@ -1,0 +1,12 @@
+/operationstatus:
+  get:
+    operationId: getOperationStatus
+    tags:
+      - operationstatus
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    x-leap-subscribable: true
+    x-leap-event-schema:
+      $ref: "#/components/schemas/OperationStatus"

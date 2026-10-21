@@ -1,7 +1,3 @@
-# Copied verbatim, but only ever observed FLATTENED onto TimeclockEvent (an
-# anonymous embed, field name == type name) -- see TimeclockEvent.yaml. This
-# file still exists as a standalone component because TimeclockEvent.yaml's
-# `allOf` references it directly.
 type: object
 properties:
   Sunday:

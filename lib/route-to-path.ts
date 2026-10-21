@@ -113,3 +113,11 @@ export function routeToPathItem(route: Route): {
 
   return { path, item };
 }
+
+/** Template a concrete URL's numeric segments: `/zone/5/status` -> `/zone/{zoneId}/status`. */
+export function templatePath(url: string): string {
+  const segments = url.split("/");
+  return segments
+    .map((seg, i) => (/^\d+$/.test(seg) ? `{${segments[i - 1]}Id}` : seg))
+    .join("/");
+}

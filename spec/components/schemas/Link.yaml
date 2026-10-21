@@ -1,13 +1,3 @@
-# `required` trimmed: firmware marks LinkNumber non-pointer, but it's absent
-# on all 4 observed Link objects nested inside Device.OwnedLinks (both
-# platforms), while present on both directly-fetched /link/{linkId} Links
-# (RA3). Relaxed to optional; LinkType (present on all 6 observed Links,
-# nested and direct) stays required.
-#
-# `LinkType` points at the shared LinkType schema (firmware type
-# `leapobj.LinkType`, shared with LinkNode.LinkType): 19 observed Links give
-# `RF` 11 (both platforms) and `ClearConnectTypeX` 8 (RA3 only, because
-# Caseta's whole link inventory is one RF link). See LinkType.yaml.
 type: object
 properties:
   href:

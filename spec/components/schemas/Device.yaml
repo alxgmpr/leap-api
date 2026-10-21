@@ -1,56 +1,3 @@
-# Refined from _generated/Device.yaml. Two deviations from a straight copy,
-# both decided from fixture evidence (never from the Go name==type shape
-# alone, per the Task 12 ruling not to generalize Task 10's
-# ZoneExpandedStatus flatten):
-#
-# 1. FLATTENED: `DeviceBase` and `DeviceMiniDefinitionForMasterDeviceList`
-#    are named fields whose Go type shares their field name -- an anonymous
-#    embed, same class of bug as ZoneExpandedStatus. Captured `/device/{id}`
-#    bodies (56 distinct devices observed across both platforms) never have
-#    a "DeviceBase" or "DeviceMiniDefinitionForMasterDeviceList" key; their
-#    fields (Name, DeviceType, AssociatedArea, AssociatedControlStation
-#    from DeviceBase; href, SerialNumber, NetworkInterfaces, IPL from
-#    DeviceMiniDefinitionForMasterDeviceList) appear directly at the top
-#    level alongside Device's own properties. Restructured as `allOf`
-#    against both, so the union of their fields plus Device's own is
-#    validated flat.
-#
-# 2. `required` trimmed: the firmware marks ProductReference,
-#    DaylightCalibrationType, EngravingKit, and IsThisDevice non-pointer,
-#    but none are close to universal across the 56 distinct devices
-#    observed at `GET /device/{id}` (ProductReference 0/56,
-#    DaylightCalibrationType 0/56, EngravingKit 3/56, IsThisDevice 2/56 --
-#    the two devices where IsThisDevice is true are, unsurprisingly, the
-#    processor identifying itself: RA3 /device/435 and Caseta /device/1).
-#    All four relaxed to optional. `ModelNumber` (56/56) and
-#    `AddressedState` (56/56) stay required.
-#
-# 3. `AddressedState` points at the shared AddressedState schema rather than
-#    shipping as an open string: its firmware type is `leapobj.AddressedState`,
-#    identical to ControlStationDeviceAssociation.AddressedState, where the
-#    two members were recovered. 93 Device observations across both platforms
-#    and all four read corpora that return a Device produce exactly those two
-#    -- `Addressed` 92, `Unaddressed` 1 (/device/3681, RA3 v03.247).
-#    See AddressedState.yaml.
-#
-# 4. `ProductId` ADDED, from the wire alone. The firmware extraction has no
-#    such field on any of its 636 types -- `grep ProductId vendor/
-#    leap-types.json` returns nothing -- and no other schema in this
-#    specification declares one. It is a wire-only field in the same class as
-#    the plural collection wrappers (see docs/mapping.md): observed, and
-#    absent from the extraction the rest of this schema is generated from.
-#    3 observations, all on the bare Caseta bridge (firmware v01.124,
-#    `fixtures/spec-read-caseta-bare.json`, `/device` and `/device/1`), all
-#    the bridge describing itself -- `DeviceType: SmartBridge` -- and all the
-#    same value, the string "134479872". Typed `string` because that is what
-#    the wire shows; it looks like a packed integer, and nothing here
-#    establishes that it is one. Optional: 3 of 95 device instances across
-#    every corpus carry it, and the other 92 do not.
-#
-#    Found by `npm run fields`, which was written because nothing could see
-#    this: the conformance suite validates captured bodies *against* these
-#    schemas, and JSON Schema permits undeclared properties, so a schema
-#    missing a field the hardware sends passes every test.
 type: object
 allOf:
   - $ref: "#/components/schemas/DeviceBase"
@@ -58,11 +5,7 @@ allOf:
 properties:
   ProductId:
     type: string
-    description: |
-      Wire-only: no firmware type declares this field. Observed 3 times, all
-      on the bare Caseta bridge (v01.124) describing itself, all
-      `"134479872"`. See the header note.
-    x-observed-values:
+    examples:
       - "134479872"
   FullyQualifiedName:
     type: array
@@ -76,8 +19,6 @@ properties:
     type: string
   DaylightCalibrationType:
     type: string
-    description: "TODO(enum): members of DaylightCalibrationType were not recovered
-      from the firmware extraction"
   RepeaterProperties:
     $ref: "#/components/schemas/RepeaterProperties"
   LocalZones:
@@ -98,41 +39,10 @@ properties:
       $ref: "#/components/schemas/HyperReference"
   EngravingKit:
     type: string
-    description: |
-      TODO(enum): members of DeviceEngravingKit were not recovered from the
-      firmware extraction. Three values are observed -- `Bedside`,
-      `Kitchen`, `Custom`, one Caseta v01.123 device each (/device/35,
-      /device/43, /device/52) -- and this field is still left open rather
-      than closed on them, unlike the other multi-valued enums recovered in
-      the same pass.
-
-      The reason is in the firmware, not the fixtures.
-      `leapobj.DeviceHeard.EngravingKit` -- the same concept, on the
-      discovery-side type -- is a bare Go `string`, not
-      `leapobj.DeviceEngravingKit`. Firmware does not treat this vocabulary
-      as closed everywhere it appears, engraving kits are a purchasable
-      catalog rather than a protocol vocabulary, and three devices in one
-      Caseta project is a sample of that catalog, not an enumeration of it.
-      `Custom` sitting alongside two room names says the same thing.
-
-      Values seen to date are recorded under `x-observed-values`, as
-      documentation rather than as an assertion, and counted under
-      `x-observed-census`. The census is on object occurrences, so each of
-      those three devices shows up three times in the one Caseta corpus that
-      carries it -- via /device, via /device/{id}, and as the `Parent` of a
-      /link/1/associatedlinknode/expanded entry. Three devices, nine
-      occurrences.
-    x-observed-values:
+    examples:
       - Bedside
       - Kitchen
       - Custom
-    x-observed-census:
-      Bedside:
-        caseta: 3
-      Custom:
-        caseta: 3
-      Kitchen:
-        caseta: 3
   Manufactured:
     $ref: "#/components/schemas/ManufacturingDetails"
   OwnedLinks:

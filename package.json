@@ -11,17 +11,13 @@
     "gen:paths": "npx tsx tools/gen-paths.ts",
     "redact": "npx tsx tools/redact.ts",
     "bundle": "npx tsx tools/bundle.ts",
-    "coverage": "npx tsx tools/check-coverage.ts",
-    "history:coverage": "npx tsx tools/coverage-history.ts",
     "fields": "npx tsx tools/check-observed-fields.ts",
-    "census": "npx tsx tools/derive-census.ts",
     "lint": "biome check .",
     "lint:fix": "biome check --fix .",
     "lint:spec": "redocly lint dist/openapi.yaml",
     "build:site": "npx tsx tools/build-site.ts",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test test/**/*.test.ts",
-    "derive:unverified": "npx tsx tools/derive-unverified.ts"
+    "test": "node --import tsx --test test/**/*.test.ts"
   },
   "dependencies": {
     "yaml": "^2.8.2"
@@ -32,7 +28,6 @@
     "@types/node": "^24.12.0",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
-    "linkedom": "^0.18.13",
     "marked": "^14.1.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"

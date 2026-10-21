@@ -1,9 +1,3 @@
-# Copied from spec/paths/_generated/networkinterface.yaml with no
-# deviations -- both routes already resolved a correct response type, and
-# neither has any 200 fixture coverage in either platform's probe corpus
-# (the bare `/networkinterface` route and every `/device/{id}/
-# networkinterface` route return 400 BadRequest in both fixtures), so there
-# is nothing to triage.
 /networkinterface/{networkinterfaceId}:
   get:
     operationId: getNetworkInterfaceID

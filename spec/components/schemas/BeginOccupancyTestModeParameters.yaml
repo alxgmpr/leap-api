@@ -2,8 +2,6 @@ type: object
 properties:
   TestType:
     type: string
-    description: "TODO(enum): members of OccupancyTestType were not recovered from
-      the firmware extraction"
   TestTimeout:
     type: string
     pattern: ^P(?=.*\d)(?:\d+D)?(?:T(?:\d+H)?(?:\d+M)?(?:\d+(?:\.\d+)?S)?)?$

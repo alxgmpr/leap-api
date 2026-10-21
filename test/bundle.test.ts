@@ -42,14 +42,7 @@ describe("bundled spec", () => {
   });
 
   test("injected platform data only appears under `get`, never other HTTP methods or path-item extensions", () => {
-    // The probe sweeps that produced x-leap-platforms only ever sent
-    // ReadRequest (GET). Injecting that data onto post/put/delete would
-    // mislabel write operations with a status that was actually the
-    // response to a GET on the same URL -- see docs/mapping.md's
-    // x-leap-platforms bullet. The only correct invariant is "get only",
-    // not merely "some HTTP method" (the previous version of this test
-    // accepted injection under post/put/delete as long as it was under an
-    // operation object, which is exactly the bug this test should catch).
+    // Platforms come from read probes, so they only describe `get`.
     const otherHttpMethods = new Set([
       "post",
       "put",

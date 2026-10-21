@@ -1,0 +1,10 @@
+type: object
+properties:
+  href:
+    type: string
+  Device:
+    $ref: "#/components/schemas/HyperReference"
+  Availability:
+    type: string
+required:
+  - Availability

@@ -1,0 +1,9 @@
+/allpresetassignmentsforpresetashref:
+  get:
+    operationId: getAllPresetAssignmentsForPresetAsHREF
+    tags:
+      - allpresetassignmentsforpresetashref
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

@@ -1,0 +1,43 @@
+/dailyschedule:
+  get:
+    operationId: getDailySchedule
+    tags:
+      - dailyschedule
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: List daily schedules
+  put:
+    operationId: updateDailySchedule
+    tags:
+      - dailyschedule
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+    summary: Update daily schedule
+/dailyschedule/{dailyscheduleId}/dailyevents:
+  get:
+    operationId: getDailyScheduleIDDailyEvents
+    tags:
+      - dailyschedule
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+  parameters:
+    - name: dailyscheduleId
+      in: path
+      required: true
+      schema:
+        type: string
+/dailyschedule/query:
+  get:
+    operationId: getDailyScheduleQuery
+    tags:
+      - dailyschedule
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

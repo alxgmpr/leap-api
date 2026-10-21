@@ -1,0 +1,18 @@
+type: object
+properties:
+  href:
+    type: string
+  Parent:
+    $ref: "#/components/schemas/HyperReference"
+  EnabledState:
+    type: string
+  OccupancyGroups:
+    type: array
+    items:
+      $ref: "#/components/schemas/HyperReference"
+  OccupancySensorSettings:
+    $ref: "#/components/schemas/HyperReference"
+  OccupancyReportingStrategy:
+    $ref: "#/components/schemas/OccupancyReportingStrategy"
+required:
+  - EnabledState

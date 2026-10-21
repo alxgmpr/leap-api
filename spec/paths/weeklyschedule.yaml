@@ -1,0 +1,19 @@
+/weeklyschedule:
+  get:
+    operationId: getWeeklySchedule
+    tags:
+      - weeklyschedule
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: List weekly schedules
+  put:
+    operationId: updateWeeklySchedule
+    tags:
+      - weeklyschedule
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+    summary: Update weekly schedule

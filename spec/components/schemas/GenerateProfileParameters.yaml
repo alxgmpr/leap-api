@@ -2,12 +2,8 @@ type: object
 properties:
   ProcessName:
     type: string
-    description: "TODO(enum): members of ProcessName were not recovered from the
-      firmware extraction"
   ProfileType:
     type: string
-    description: "TODO(enum): members of ProfileType were not recovered from the
-      firmware extraction"
   GoRuntimeProfileProperties:
     $ref: "#/components/schemas/GoRuntimeProfileProperties"
   CPUProfileProperties:

@@ -1,10 +1,3 @@
-# Copied verbatim from _generated/preset.yaml. No deviation: /preset/{presetId}
-# already had a correctly recovered response type (Preset), and every other
-# route in this family (the bare /preset collection and all 25
-# /preset/{presetId}/*assignment sub-routes) returns 400 BadRequest on
-# every probed instance in both fixtures -- no 200 fixture evidence exists
-# anywhere in this family beyond the single per-id GET, so nothing else
-# could be hand-authored or triaged.
 /preset/{presetId}:
   get:
     operationId: getPresetID
@@ -32,7 +25,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -48,7 +40,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -57,7 +48,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -73,7 +63,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -89,7 +78,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -99,7 +87,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -116,7 +103,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -125,7 +111,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -141,7 +126,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -150,7 +134,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -166,7 +149,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -175,7 +157,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -191,7 +172,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -200,7 +180,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -216,7 +195,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -225,7 +203,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -241,7 +218,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -250,7 +226,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -266,7 +241,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -275,7 +249,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -291,7 +264,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -300,7 +272,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -316,7 +287,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -325,7 +295,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -341,7 +310,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -350,7 +318,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -366,7 +333,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -375,7 +341,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -391,7 +356,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -400,7 +364,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -416,7 +379,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -425,7 +387,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -441,7 +402,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -457,7 +417,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -466,7 +425,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -482,7 +440,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -491,7 +448,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -507,7 +463,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -516,7 +471,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -532,7 +486,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -541,7 +494,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -557,7 +509,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -566,7 +517,6 @@
     tags:
       - preset
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -582,7 +532,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -598,7 +547,6 @@
     tags:
       - preset
     x-leap-communique-type: CreateRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success

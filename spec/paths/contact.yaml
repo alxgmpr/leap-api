@@ -1,0 +1,17 @@
+/contact:
+  get:
+    operationId: getContact
+    tags:
+      - contact
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+  put:
+    operationId: updateContact
+    tags:
+      - contact
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success

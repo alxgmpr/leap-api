@@ -1,0 +1,10 @@
+type: object
+properties:
+  Device:
+    $ref: "#/components/schemas/HyperReference"
+  Steps:
+    $ref: "#/components/schemas/DeviceTransferSteps"
+  Status:
+    type: string
+required:
+  - Status

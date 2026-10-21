@@ -10,5 +10,3 @@ properties:
       $ref: "#/components/schemas/DeviceLogFilter"
   EventLogs:
     type: string
-    description: "TODO(enum): members of EventLogHistory were not recovered from the
-      firmware extraction"

@@ -1,0 +1,21 @@
+type: object
+properties:
+  href:
+    type: string
+  StartedAt:
+    $ref: "#/components/schemas/Timestamp"
+  ProcessName:
+    type: string
+  ProfileType:
+    type: string
+  GoRuntimeProfileProperties:
+    $ref: "#/components/schemas/GoRuntimeProfileProperties"
+  CPUProfileProperties:
+    $ref: "#/components/schemas/CPUProfileProperties"
+  TraceProfileProperties:
+    $ref: "#/components/schemas/TraceProfileProperties"
+  UploadTo:
+    $ref: "#/components/schemas/UploadTo"
+required:
+  - ProcessName
+  - ProfileType

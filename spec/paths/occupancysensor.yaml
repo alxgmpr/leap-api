@@ -1,14 +1,3 @@
-# HAND-AUTHORED (probe-derived). The firmware route table has no
-# `/occupancysensor/...` route under that spelling; it records only the
-# concatenation `/occupancysensorstatus` (GET+SUBSCRIBE, responseType
-# OccupancySensorStatus), one of the 51 concatenation-suspect spellings. The
-# in-doubt sweep (2026-08-31, read-only, fixtures/spec-read-indoubt.json,
-# RA3 v03.249) settled it: the concatenated form answers `400 "This request
-# is not supported"`, `/occupancysensor/status` answers `204 NoContent` —
-# the route exists, and no body has ever been observed (no standalone
-# occupancy sensors on the probed system), so no response schema is
-# asserted. Only the probed GET is declared; the extraction's SUBSCRIBE verb
-# is unexercised.
 /occupancysensor/status:
   get:
     operationId: getOccupancySensorStatus
@@ -19,3 +8,80 @@
       "200":
         description: Success
     summary: List occupancy sensor statuses
+/occupancysensor:
+  post:
+    operationId: createOccupancySensor
+    tags:
+      - occupancysensor
+    x-leap-communique-type: CreateRequest
+    responses:
+      "200":
+        description: Success
+    summary: Create occupancy sensor
+/occupancysensor/{occupancysensorId}:
+  get:
+    operationId: getOccupancySensorID
+    tags:
+      - occupancysensor
+    x-leap-communique-type: ReadRequest
+    x-leap-body-type: OccupancySensor
+    responses:
+      "200":
+        description: Success
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/OccupancySensor"
+    summary: Read occupancy sensor
+  parameters:
+    - name: occupancysensorId
+      in: path
+      required: true
+      schema:
+        type: string
+/occupancysensor/{occupancysensorId}/occupancysensorsettings:
+  get:
+    operationId: getOccupancySensorIDOccupancySensorSettings
+    tags:
+      - occupancysensor
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: Get sensor settings
+  parameters:
+    - name: occupancysensorId
+      in: path
+      required: true
+      schema:
+        type: string
+/occupancysensor/{occupancysensorId}/status:
+  get:
+    operationId: getOccupancySensorIDStatus
+    tags:
+      - occupancysensor
+    x-leap-communique-type: ReadRequest
+    x-leap-body-type: OccupancySensorStatus
+    responses:
+      "200":
+        description: Success
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/OccupancySensorStatus"
+    summary: Get sensor status
+  parameters:
+    - name: occupancysensorId
+      in: path
+      required: true
+      schema:
+        type: string
+/occupancysensor/occupancysensorsettings:
+  get:
+    operationId: getOccupancySensorOccupancySensorSettings
+    tags:
+      - occupancysensor
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

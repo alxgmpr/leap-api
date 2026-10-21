@@ -1,0 +1,25 @@
+/cci/{cciId}:
+  get:
+    operationId: getCciID
+    tags:
+      - cci
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: Read CCI
+  put:
+    operationId: updateCciID
+    tags:
+      - cci
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+    summary: Update CCI
+  parameters:
+    - name: cciId
+      in: path
+      required: true
+      schema:
+        type: string

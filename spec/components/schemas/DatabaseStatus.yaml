@@ -1,0 +1,11 @@
+type: object
+properties:
+  href:
+    type: string
+  Database:
+    $ref: "#/components/schemas/HyperReference"
+  DataIntegrity:
+    type: string
+required:
+  - Database
+  - DataIntegrity

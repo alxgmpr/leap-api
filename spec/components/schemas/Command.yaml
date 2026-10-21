@@ -1,95 +1,36 @@
 type: object
 description: |
-  The single flat command body sent to every `*/commandprocessor` endpoint,
-  discriminated by `CommandType`. This is NOT a `oneOf` union: an earlier
-  design draft modelled it that way from app RE tables listing ~13 zone
-  commands, but the firmware struct (this schema, copied unmodified from
-  the generator's staging output apart from re-pointing `CommandType` at the
-  populated `CommandType` enum schema below) disproves it -- one Go struct,
-  57 fields, a required `CommandType` plus 56 optional fields (54 of them
-  `*Parameters` shapes, one generic `Parameter` array, one
-  `GenerateLogPackageSession`). A client sets `CommandType` and populates
-  the one matching field; the rest are absent.
+  Body of every `*/commandprocessor` request: `{"Command": {...}}`. Set `CommandType` and the one matching parameters field.
 
-  No captured traffic exists for any command processor (the firmware route
-  extraction has zero `commandprocessor` routes -- this whole write surface
-  is hand-authored from app reverse engineering; see `docs/mapping.md`).
-  That makes this table the only fidelity check available, so gaps are
-  marked "not established" rather than guessed. See `CommandType.yaml` for
-  full source citations (including what `api-discovery.md` and `index.md`,
-  cited bare in the table below, actually are: two files in the separate
-  `lutron-protocols` source repository this project was built against,
-  under `docs/protocols/leap/`, not in this repository) and the list of
-  names deliberately excluded from the enum.
+  | CommandType | Parameters |
+  |---|---|
+  | `GoToDimmedLevel` | `DimmedLevelParameters` |
+  | `GoToSwitchedLevel` | `SwitchedLevelParameters` |
+  | `GoToShadeLevel` | `ShadeLevelParameters` |
+  | `GoToShadeLevelWithTilt` | `ShadeWithTiltLevelParameters` |
+  | `GoToShadeLevelWithTiltWhenClosed` | `ShadeWithTiltWhenClosedLevelParameters` |
+  | `GoToTilt` | `TiltParameters` |
+  | `GoToSpectrumTuningLevel` | `SpectrumTuningLevelParameters` |
+  | `GoToWhiteTuningLevel` | `WhiteTuningLevelParameters` |
+  | `GoToWarmDim` | `WarmDimParameters` |
+  | `GoToMixedLevel` | `MixedLevelParameters` |
+  | `Raise` | none |
+  | `Lower` | none |
+  | `Stop` | none |
+  | `AddressDevice` | `AddressDeviceParameters` |
+  | `UnaddressDevice` | `UnaddressDeviceParameters` |
+  | `StartIdentify` | `IdentifyParameters` (optional) |
+  | `StopIdentify` | `IdentifyParameters` (optional) |
+  | `CloudProvision` | none |
+  | `CacheDeviceHeard` | `CacheDeviceHeardParameters` |
+  | `RequestBeginUnassociatedDeviceDiscovery` | `RequestBeginUnassociatedDeviceDiscoveryParameters` |
+  | `ApplyNow` | `ApplyNowParameters` |
+  | `BeginTransferSession` | `BeginTransferSessionParameters` |
+  | `PressAndRelease` | none |
+  | `GoToScene` | `GoToSceneParameters` |
+  | `GoToGroupLightingLevel` | `GroupLightingLevelParameters` (no GoTo prefix) |
 
-  ## CommandType -> parameter field
-
-  | CommandType | Parameter field | Established by |
-  |---|---|---|
-  | `GoToDimmedLevel` | `DimmedLevelParameters` | api-discovery.md Zone Commands table |
-  | `GoToSwitchedLevel` | `SwitchedLevelParameters` | api-discovery.md Zone Commands table |
-  | `GoToShadeLevel` | `ShadeLevelParameters` | api-discovery.md Zone Commands table |
-  | `GoToShadeLevelWithTilt` | `ShadeWithTiltLevelParameters` | api-discovery.md Zone Commands table |
-  | `GoToShadeLevelWithTiltWhenClosed` | `ShadeWithTiltWhenClosedLevelParameters` | api-discovery.md Zone Commands table |
-  | `GoToTilt` | `TiltParameters` | api-discovery.md Zone Commands table |
-  | `GoToSpectrumTuningLevel` | `SpectrumTuningLevelParameters` | api-discovery.md Zone Commands table |
-  | `GoToWhiteTuningLevel` | `WhiteTuningLevelParameters` | api-discovery.md Zone Commands table |
-  | `GoToWarmDim` | `WarmDimParameters` | api-discovery.md Zone Commands table |
-  | `GoToMixedLevel` | `MixedLevelParameters` | api-discovery.md Zone Commands table |
-  | `Raise` | (none) | api-discovery.md Zone Commands table -- explicitly no parameters |
-  | `Lower` | (none) | api-discovery.md Zone Commands table -- explicitly no parameters |
-  | `Stop` | (none) | api-discovery.md Zone Commands table -- explicitly no parameters |
-  | `AddressDevice` | `AddressDeviceParameters` | api-discovery.md Device Commands table + full envelope example |
-  | `UnaddressDevice` | `UnaddressDeviceParameters` | api-discovery.md Device Commands table |
-  | `StartIdentify` | `IdentifyParameters` | api-discovery.md Device Commands table (marked optional there) |
-  | `StopIdentify` | `IdentifyParameters` | api-discovery.md Device Commands table (marked optional there) |
-  | `CloudProvision` | (none) | api-discovery.md Device Commands table + explicit "bare command type" example |
-  | `CacheDeviceHeard` | `CacheDeviceHeardParameters` | api-discovery.md Link Commands table |
-  | `RequestBeginUnassociatedDeviceDiscovery` | `RequestBeginUnassociatedDeviceDiscoveryParameters` | api-discovery.md Link Commands table |
-  | `ApplyNow` | `ApplyNowParameters` | api-discovery.md "ApplyDatabaseCommand" section, explicit |
-  | `BeginTransferSession` | `BeginTransferSessionParameters` (schema `DatabaseTransferSessionCreate`) | api-discovery.md "BeginTransferSessionCommand" section, explicit |
-  | `PressAndRelease` | (none) | index.md System Actions -- captured Caseta v01.123 response body has no parameters key (also validated by this repo's own `/system/action` fixture -- see `commandprocessor.yaml` and `system.yaml`) |
-  | `SystemStatusUpdate` | not established | api-discovery.md names the CommandType; no Parameters column or matching field name given |
-  | `GoToScene` | `GoToSceneParameters` | live write probe, RA3/HWQS v03.x: `204 NoContent` on `/area/{areaId}/commandprocessor` and the area's zones moved to the scene's levels. The only CommandType here whose effect, not just acceptance, has been observed |
-  | `GoToGroupLightingLevel` | `GroupLightingLevelParameters` | live write probe, RA3/HWQS v03.x on `/area/{areaId}/commandprocessor`. The processor named the field itself: sending `GoToGroupLightingLevelParameters`, the spelling every other row here would predict, answers `400 BadRequest` with `"The body is missing a required property : GroupLightingLevelParameters"`. The unprefixed form answers `204 NoContent`. This is the one command whose parameter key drops the verb's `GoTo` |
-  | `EditDayNightMode` | not established | index.md Non-Zone Command Classes table; candidate field `EditDayNightModeParameters` exists but no source ties them together |
-  | `EditNaturalShowRamp` | not established | index.md Non-Zone Command Classes table; candidate field `EditNaturalShowRampParameters` exists but no source ties them together |
-  | `GenerateLogPackage` | not established | index.md Non-Zone Command Classes table; two candidate fields exist (`GenerateLogPackageParameters`, `GenerateLogPackageSession`) and which one this populates is unclear |
-  | `Filter` | not established | index.md Non-Zone Command Classes table; candidate field `FilterParameters` exists but no source ties them together, and this CommandType's owning endpoint is itself unclear |
-  | `DeviceDiscovery` | not established | index.md Non-Zone Command Classes table; no candidate field name matches |
-  | `TestHighEndTrim` | not established | index.md Non-Zone Command Classes table (TuningSettingsCommand row); candidate field `TuningSettingsParameters` is generic/shared, not confirmed |
-  | `TestLowEndTrim` | not established | index.md Non-Zone Command Classes table (TuningSettingsCommand row); candidate field `TuningSettingsParameters` is generic/shared, not confirmed |
-  | `GoToFanSpeed` | not established | index.md Zone Commands (Fan) section; candidate field `FanSpeedParameters` exists but no source ties them together |
-  | `GoToBrightnessLevel` | not established | index.md Zone Commands (Spectrum/Ketra) section; no candidate field name matches |
-  | `GoToVibrancyLevel` | not established | index.md Zone Commands (Spectrum/Ketra) section; no candidate field name matches |
-  | `EnableAutoVibrancy` | not established | index.md Zone Commands (Spectrum/Ketra) section; no candidate field name matches |
-  | `GoToCurveDimming` | not established | index.md Zone Commands (Spectrum/Ketra) section; no candidate field name matches |
-  | `GoToNaturalShow` | not established | index.md Zone Commands (Spectrum/Ketra) section; distinct from `EditNaturalShowRamp`, no candidate field name matches |
-  | `StopIfMoving` | not established | index.md Zone Commands (Shade) section; no candidate field name matches |
-
-  ## Firmware-confirmed fields with no source-confirmed CommandType
-
-  These 29 `*Parameters` fields (plus the generic `Parameter` array and
-  `GenerateLogPackageSession`) exist in the firmware struct but no source
-  document names a CommandType string that populates them: `ShadeLimitRaiseParameters`,
-  `ShadeLimitLowerLiftParameters`, `ShadeLimitRaiseLiftParameters`,
-  `ShadeLimitLowerTiltParameters`, `ShadeLimitRaiseTiltParameters`,
-  `ShadeLimitLowerParameters` (candidates for the Android APK's shade-limit
-  `*CommandBody` classes -- see `CommandType.yaml` for why those aren't used
-  to guess a value), `CCOLevelParameters`, `ReceptacleLevelParameters`
-  (candidates for the excluded `CCOZoneGotoLevelCommand`/
-  `ReceptacleZoneGotoLevelCommand` iOS RE names), `ExtractPairedDevicesParameters`,
-  `RSSIDiscoveryParameters`, `RequestDeviceHeardParameters`,
-  `EMailLogsParameters`, `OccupancyGroupsAssociationsParameters`,
-  `BACnetInstanceStrategyParameters`, `LookupResourceParameters`,
-  `SunriseSunsetTimesParameters`, `RetransferConfigurationParameters`,
-  `GenerateProfileParameters`, `SetLoggingLevelParameters`,
-  `VerifyWiFiPasskeyParameters`, `GenerateCustomerLogPackageParameters`,
-  `SetSortOrderParameters`, `PersonDetectedParameters`,
-  `PerformDatabaseBackupParameters`, `BeginFirmwareUpdateSessionParameters`,
-  `EnableDaliSniffingParameters`, `BeginOccupancyTestModeParameters`,
-  `EnableDataShippingRuleParameters`, `DisableDataShippingRuleParameters`,
-  `Parameter`, `GenerateLogPackageSession`.
+  Other `CommandType` values exist; their parameter fields are unknown.
 properties:
   CommandType:
     $ref: "#/components/schemas/CommandType"

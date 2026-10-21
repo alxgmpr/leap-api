@@ -1,0 +1,6 @@
+type: object
+properties:
+  Category:
+    type: string
+required:
+  - Category

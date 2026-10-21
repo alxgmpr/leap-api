@@ -1,9 +1,3 @@
-# Refined from _generated/timeclockevent.yaml. One HAND-AUTHORED path
-# added, not present in the generated corpus in any form:
-#
-# - /timeclockevent: body key `TimeclockEvents`. 200 OK on RA3 v03.247; 204
-#   NoContent on Caseta v01.123. Probe-derived per this task's
-#   instructions; captured traffic is authoritative.
 /timeclockevent:
   get:
     operationId: getTimeclockEvent
@@ -109,7 +103,6 @@
     tags:
       - timeclockevent
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -119,7 +112,6 @@
     tags:
       - timeclockevent
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -129,7 +121,6 @@
     tags:
       - timeclockevent
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
@@ -139,20 +130,10 @@
     tags:
       - timeclockevent
     x-leap-communique-type: ReadRequest
-    description: "TODO(response): no responseType recovered from the firmware extraction"
     responses:
       "200":
         description: Success
 /timeclockevent/status:
-  # HAND-AUTHORED (probe-derived): the firmware route table records this
-  # route only as the concatenation `/timeclockeventstatus` (GET+SUBSCRIBE,
-  # responseType TimeclockEventStatus). The in-doubt sweep
-  # (fixtures/spec-read-indoubt.json, RA3 v03.249) settled the spelling: the
-  # concatenated form answers `400 "This request is not supported"`,
-  # `/timeclockevent/status` answers `200 OK` with body key
-  # `TimeclockEventStatuses` covering all 7 timeclock events.
-  # Subscribability is the extraction's claim (SUBSCRIBE verb), not yet
-  # exercised on the wire.
   get:
     operationId: getTimeclockEventStatus
     tags:

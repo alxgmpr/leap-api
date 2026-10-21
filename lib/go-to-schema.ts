@@ -21,9 +21,7 @@ export function wireKey(goFieldName: string): string {
  *   "FadeTime/DelayTime: ISO 8601 extended duration" with literal examples
  *   "PT2S", "PT0S". FadeTime/DelayTime are request-body-only fields
  *   (`DimmedLevelParameters` and siblings), and no CreateRequest/
- *   UpdateRequest body was ever captured during probing (see
- *   docs/mapping.md's "Commands" section),
- *   so this claim has never been checked against real traffic for the
+ *   UpdateRequest body was ever captured during probing, so this claim has never been checked against real traffic for the
  *   fields it's actually about.
  * - Every `lutcommon.Timespan` field this project HAS captured traffic for
  *   contradicts it. `Timestamp.Utc` ("0", "-7:00:00") and

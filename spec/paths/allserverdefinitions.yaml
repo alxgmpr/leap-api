@@ -1,0 +1,9 @@
+/allserverdefinitions:
+  get:
+    operationId: getAllServerDefinitions
+    tags:
+      - allserverdefinitions
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

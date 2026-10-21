@@ -1,0 +1,19 @@
+/login:
+  get:
+    operationId: getLogin
+    tags:
+      - login
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: Get login info
+  put:
+    operationId: updateLogin
+    tags:
+      - login
+    x-leap-communique-type: UpdateRequest
+    responses:
+      "200":
+        description: Success
+    summary: Update login

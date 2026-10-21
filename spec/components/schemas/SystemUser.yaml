@@ -1,0 +1,11 @@
+type: object
+properties:
+  href:
+    type: string
+  LoginID:
+    type: string
+  EnabledState:
+    type: string
+required:
+  - LoginID
+  - EnabledState

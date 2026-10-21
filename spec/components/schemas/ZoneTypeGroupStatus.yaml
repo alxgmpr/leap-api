@@ -1,0 +1,23 @@
+type: object
+properties:
+  href:
+    type: string
+  Level:
+    type: number
+  SwitchedLevel:
+    type: string
+  CCOLevel:
+    type: string
+  ReceptacleLevel:
+    type: string
+  Tilt:
+    type: number
+  FanSpeed:
+    type: string
+  ZoneTypeGroup:
+    $ref: "#/components/schemas/HyperReference"
+required:
+  - SwitchedLevel
+  - CCOLevel
+  - ReceptacleLevel
+  - FanSpeed

@@ -1,12 +1,3 @@
-# `EnabledState` points at the shared EnabledState schema on firmware type
-# identity: `leapobj.AssociatedNetworkInterface.EnabledState` is
-# `leapobj.EnabledState`, the same referenced-but-undefined type behind
-# Server.EnableState, TimeclockStatus.EnabledState, and
-# NaturalLightOptimizationStatus.EnabledState, whose members
-# (`Enabled`/`Disabled`) those fixtures recovered. No AssociatedNetworkInterface
-# object carries an observed EnabledState value in any corpus -- the members
-# come from the shared type, not from evidence at this site. Same reasoning as
-# TimeclockEventStatus.EnableState (Task 12b).
 type: object
 properties:
   href:

@@ -1,0 +1,11 @@
+type: object
+properties:
+  Dimmed:
+    type: number
+  Switched:
+    type: string
+  Receptacle:
+    type: string
+required:
+  - Switched
+  - Receptacle

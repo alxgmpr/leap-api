@@ -1,0 +1,18 @@
+/timeclockstatus/with/explicit/paging:
+  get:
+    operationId: getTimeclockStatusWithExplicitPaging
+    tags:
+      - timeclockstatus
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+/timeclockstatus/with/implicit/paging:
+  get:
+    operationId: getTimeclockStatusWithImplicitPaging
+    tags:
+      - timeclockstatus
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success

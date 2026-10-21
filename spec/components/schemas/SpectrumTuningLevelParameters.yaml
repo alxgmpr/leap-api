@@ -1,7 +1,3 @@
-# `AutoVibrancy` points at the shared EnabledState schema on firmware type
-# identity (`leapobj.SpectrumTuningLevelParameters.AutoVibrancy` is
-# `leapobj.EnabledState`). Command-parameter input, so no corpus observes it;
-# the members come from the shared type -- see EnabledState.yaml.
 type: object
 properties:
   Level:

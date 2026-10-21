@@ -1,0 +1,10 @@
+/daliemergencytestgroup:
+  get:
+    operationId: getDaliEmergencyTestGroup
+    tags:
+      - daliemergencytestgroup
+    x-leap-communique-type: ReadRequest
+    responses:
+      "200":
+        description: Success
+    summary: List DALI emergency test groups

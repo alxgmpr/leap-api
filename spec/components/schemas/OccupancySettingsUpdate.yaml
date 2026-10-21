@@ -1,0 +1,16 @@
+type: object
+properties:
+  Follows:
+    $ref: "#/components/schemas/HyperReference"
+  Occupied:
+    $ref: "#/components/schemas/OccupancySettingsAction"
+  Unoccupied:
+    $ref: "#/components/schemas/OccupancySettingsAction"
+  PartiallyOccupied:
+    $ref: "#/components/schemas/OccupancySettingsAction"
+  OccupancyMode:
+    type: string
+  EnabledState:
+    type: string
+  IsStagedOccupancyEnabled:
+    type: boolean

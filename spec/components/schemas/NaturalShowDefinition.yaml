@@ -1,0 +1,8 @@
+type: object
+properties:
+  ShowDefinitionType:
+    type: string
+  RampProperties:
+    $ref: "#/components/schemas/NaturalShowRampProperties"
+required:
+  - ShowDefinitionType

@@ -1,0 +1,13 @@
+type: object
+properties:
+  href:
+    type: string
+  OccupancySensor:
+    $ref: "#/components/schemas/HyperReference"
+  ConnectedStatus:
+    type: string
+  OccupancyStatus:
+    type: string
+required:
+  - ConnectedStatus
+  - OccupancyStatus
