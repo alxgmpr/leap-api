@@ -96,6 +96,7 @@ function typeHtml(node: Node | undefined, root: string): string {
       .map((v: string) => `<code>${esc(String(v))}</code>`)
       .join(" | ");
   if (node.type === "array") return `${typeHtml(node.items, root)}[]`;
+  if (node.type === "object" && !node.properties) return "<code>{}</code>";
   let t = esc(String(node.type ?? "any"));
   if (node.minimum !== undefined && node.maximum !== undefined)
     t += ` (${node.minimum}–${node.maximum})`;
@@ -140,7 +141,10 @@ const familyNames = Object.keys(families).sort();
 
 function page(title: string, root: string, body: string): string {
   const nav = familyNames
-    .map((f) => `<li><a href="${root}resource/${f}.html">${f}</a></li>`)
+    .map(
+      (f) =>
+        `<li data-k="${esc((families[f] ?? []).map(([p]) => p).join(" "))}"><a href="${root}resource/${f}.html">${f}</a></li>`,
+    )
     .join("");
   const schemaNav = Object.keys(schemas)
     .sort()
@@ -151,14 +155,36 @@ function page(title: string, root: string, body: string): string {
 <title>${esc(title)} — LEAP</title><link rel="stylesheet" href="${root}style.css"></head>
 <body><nav><a class="home" href="${root}index.html">LEAP</a>
 <input id="filter" type="search" placeholder="Filter" aria-label="Filter">
-<h3>Resources</h3><ul>${nav}</ul>
-<details><summary>Schemas</summary><ul>${schemaNav}</ul></details>
+<details id="res"><summary>Resources</summary><ul>${nav}</ul></details>
+<details id="sch"><summary>Schemas</summary><ul>${schemaNav}</ul></details>
 <p class="links"><a href="${root}openapi.yaml">openapi.yaml</a> · <a href="https://github.com/alxgmpr/leap-api">GitHub</a></p></nav>
 <main>${body}</main>
 <script>
-const f=document.getElementById("filter"),d=document.querySelector("nav details");
-f.addEventListener("input",()=>{const q=f.value.toLowerCase();d.open=!!q;
-for(const li of document.querySelectorAll("nav li"))li.hidden=!li.textContent.toLowerCase().includes(q);});
+const nav = document.querySelector("nav"), f = document.getElementById("filter");
+const res = document.getElementById("res"), sch = document.getElementById("sch");
+const wide = matchMedia("(min-width: 761px)").matches;
+const here = [...nav.querySelectorAll("li a")].find((a) => a.href === location.href.split("#")[0]);
+res.open = wide;
+if (here) {
+  here.setAttribute("aria-current", "page");
+  if (here.closest("#sch")) sch.open = wide;
+  if (wide) nav.scrollTop = here.offsetTop - nav.clientHeight / 2;
+}
+f.addEventListener("input", () => {
+  const q = f.value.trim().toLowerCase();
+  for (const li of nav.querySelectorAll("li")) {
+    const a = li.firstElementChild;
+    const hit = q && !a.textContent.toLowerCase().includes(q) && li.dataset.k?.split(" ").find((p) => p.toLowerCase().includes(q));
+    a.hash = hit ? hit.replace(/[{}]/g, "").replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-|-$/g, "") : "";
+    li.hidden = !!q && !a.textContent.toLowerCase().includes(q) && !hit;
+  }
+  res.open = !!q || wide;
+  sch.open = !!q;
+});
+f.addEventListener("keydown", (e) => {
+  const first = nav.querySelector("li:not([hidden]) a");
+  if (e.key === "Enter" && f.value && first) location.href = first.href;
+});
 </script></body></html>`;
 }
 

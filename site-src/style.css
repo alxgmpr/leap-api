@@ -45,8 +45,8 @@ nav {
 }
 nav .home { font-weight: 700; font-size: 18px; color: var(--fg); }
 nav input { width: 100%; margin: 12px 0; padding: 6px 8px; font: inherit; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; }
-nav h3 { font-size: 12px; text-transform: uppercase; color: var(--muted); margin: 8px 0 4px; }
-nav summary { font-size: 12px; text-transform: uppercase; color: var(--muted); cursor: pointer; margin-top: 12px; }
+nav summary { font-size: 12px; text-transform: uppercase; color: var(--muted); cursor: pointer; margin: 8px 0 4px; }
+nav a[aria-current] { font-weight: 700; }
 nav ul { list-style: none; padding: 0; margin: 0; }
 nav li { padding: 1px 0; overflow-wrap: anywhere; }
 nav .links { color: var(--muted); font-size: 13px; }
@@ -65,6 +65,7 @@ table.ops td:first-child { width: 150px; font-weight: 600; }
 details > summary { cursor: pointer; color: var(--muted); font-size: 14px; }
 @media (max-width: 760px) {
   body { display: block; }
-  nav { position: static; height: auto; max-height: 50vh; border-right: 0; border-bottom: 1px solid var(--line); }
+  nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+  nav ul { max-height: 50vh; overflow-y: auto; }
   main { padding: 16px; }
 }

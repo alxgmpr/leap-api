@@ -21,8 +21,16 @@ Limits: 10 concurrent clients, 600 s idle timeout.
 
 ## Messages
 
+Examples are pretty-printed. On the wire, each message is one line.
+
 ```json
-{"CommuniqueType":"ReadRequest","Header":{"Url":"/zone/518/status","ClientTag":"1"}}
+{
+  "CommuniqueType": "ReadRequest",
+  "Header": {
+    "Url": "/zone/518/status",
+    "ClientTag": "1"
+  }
+}
 ```
 
 ```json
@@ -35,7 +43,14 @@ Limits: 10 concurrent clients, 600 s idle timeout.
     "MessageBodyType": "OneZoneStatus"
   },
   "Body": {
-    "ZoneStatus": { "href": "/zone/518/status", "Level": 100, "Zone": { "href": "/zone/518" }, "StatusAccuracy": "Good" }
+    "ZoneStatus": {
+      "href": "/zone/518/status",
+      "Level": 100,
+      "Zone": {
+        "href": "/zone/518"
+      },
+      "StatusAccuracy": "Good"
+    }
   }
 }
 ```
@@ -65,10 +80,10 @@ Limits: 10 concurrent clients, 600 s idle timeout.
 
 | Code | Meaning |
 |---|---|
+| `102 Processing` | Not final. The real response follows on the same `ClientTag`, typically ~1 s later. Keep waiting. |
 | `200 OK` | Success. |
 | `201 Created` | Created. Body is the new object (or, for a zone command, the zone's status). |
 | `204 NoContent` | Success, no body. Also returned for an empty collection. |
-| `102 Processing` | Not final. The real response follows on the same `ClientTag`, typically ~1 s later. Keep waiting. |
 | `400 BadRequest` | Unsupported or malformed request. Also what most unsupported URLs return. |
 | `404 NotFound` | No such instance. |
 | `405 MethodNotAllowed` | Path exists, message type not supported. |
@@ -86,8 +101,22 @@ Limits: 10 concurrent clients, 600 s idle timeout.
 **Set a dimmer**
 
 ```json
-{"CommuniqueType":"CreateRequest","Header":{"Url":"/zone/518/commandprocessor","ClientTag":"2"},
- "Body":{"Command":{"CommandType":"GoToDimmedLevel","DimmedLevelParameters":{"Level":50,"FadeTime":"PT2S"}}}}
+{
+  "CommuniqueType": "CreateRequest",
+  "Header": {
+    "Url": "/zone/518/commandprocessor",
+    "ClientTag": "2"
+  },
+  "Body": {
+    "Command": {
+      "CommandType": "GoToDimmedLevel",
+      "DimmedLevelParameters": {
+        "Level": 50,
+        "FadeTime": "PT2S"
+      }
+    }
+  }
+}
 ```
 
 Reply: `CreateResponse`, `201 Created`, body is the zone's `ZoneStatus`.
@@ -97,8 +126,23 @@ Times are ISO 8601 durations. See [Command](schema/Command.html) for every
 **Activate a scene**
 
 ```json
-{"CommuniqueType":"CreateRequest","Header":{"Url":"/area/32/commandprocessor","ClientTag":"3"},
- "Body":{"Command":{"CommandType":"GoToScene","GoToSceneParameters":{"CurrentScene":{"href":"/areascene/1"}}}}}
+{
+  "CommuniqueType": "CreateRequest",
+  "Header": {
+    "Url": "/area/32/commandprocessor",
+    "ClientTag": "3"
+  },
+  "Body": {
+    "Command": {
+      "CommandType": "GoToScene",
+      "GoToSceneParameters": {
+        "CurrentScene": {
+          "href": "/areascene/1"
+        }
+      }
+    }
+  }
+}
 ```
 
 Reply: `204 NoContent`. Scenes for an area: `/area/{id}/areascene`.
@@ -106,8 +150,18 @@ Reply: `204 NoContent`. Scenes for an area: `/area/{id}/areascene`.
 **Press a button**
 
 ```json
-{"CommuniqueType":"CreateRequest","Header":{"Url":"/button/101/commandprocessor","ClientTag":"4"},
- "Body":{"Command":{"CommandType":"PressAndRelease"}}}
+{
+  "CommuniqueType": "CreateRequest",
+  "Header": {
+    "Url": "/button/101/commandprocessor",
+    "ClientTag": "4"
+  },
+  "Body": {
+    "Command": {
+      "CommandType": "PressAndRelease"
+    }
+  }
+}
 ```
 
 Reply: `204 NoContent`.
@@ -185,8 +239,22 @@ The processor only accepts clients whose certificate it has signed.
 3. Send an RSA-2048 CSR:
 
    ```json
-   {"Header":{"RequestType":"Execute","Url":"/pair","ClientTag":"get-cert"},
-    "Body":{"CommandType":"CSR","Parameters":{"CSR":"<PEM>","DisplayName":"my-client","DeviceUID":"000000000000","Role":"Admin"}}}
+   {
+     "Header": {
+       "RequestType": "Execute",
+       "Url": "/pair",
+       "ClientTag": "get-cert"
+     },
+     "Body": {
+       "CommandType": "CSR",
+       "Parameters": {
+         "CSR": "<PEM>",
+         "DisplayName": "my-client",
+         "DeviceUID": "000000000000",
+         "Role": "Admin"
+       }
+     }
+   }
    ```
 
 4. The reply's `SigningResult` holds `Certificate` and `RootCertificate`.
