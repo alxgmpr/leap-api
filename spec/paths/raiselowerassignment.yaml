@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/RaiseLowerAssignment"
+    summary: Delete raise/lower assignment
   get:
     operationId: getRaiseLowerAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/RaiseLowerAssignment"
+    summary: Read raise/lower assignment
   parameters:
     - name: raiselowerassignmentId
       in: path

@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Delete preset assignment (deprecated)
   get:
     operationId: getDeprecatedPresetAssignmentID
     tags:
@@ -15,6 +16,7 @@
     responses:
       "200":
         description: Success
+    summary: Read preset assignment (deprecated)
   put:
     operationId: updateDeprecatedPresetAssignmentID
     tags:
@@ -23,6 +25,7 @@
     responses:
       "200":
         description: Success
+    summary: Update preset assignment (deprecated)
   parameters:
     - name: presetassignmentId
       in: path
@@ -38,6 +41,7 @@
     responses:
       "200":
         description: Success
+    summary: Create preset assignment in preset (deprecated)
   get:
     operationId: getDeprecatedPresetIDPresetAssignment
     tags:
@@ -46,6 +50,7 @@
     responses:
       "200":
         description: Success
+    summary: List preset assignments in preset (deprecated)
   parameters:
     - name: presetId
       in: path

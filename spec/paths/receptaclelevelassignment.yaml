@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ReceptacleLevelAssignment"
+    summary: Delete receptacle level assignment
   get:
     operationId: getReceptacleLevelAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ReceptacleLevelAssignment"
+    summary: Read receptacle level assignment
   put:
     operationId: updateReceptacleLevelAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ReceptacleLevelAssignment"
+    summary: Update receptacle level assignment
   parameters:
     - name: receptaclelevelassignmentId
       in: path

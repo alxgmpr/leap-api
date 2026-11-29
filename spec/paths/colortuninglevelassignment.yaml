@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ColorTuningLevelAssignment"
+    summary: Delete color tuning level assignment
   get:
     operationId: getColorTuningLevelAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ColorTuningLevelAssignment"
+    summary: Read color tuning level assignment
   put:
     operationId: updateColorTuningLevelAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ColorTuningLevelAssignment"
+    summary: Update color tuning level assignment
   parameters:
     - name: colortuninglevelassignmentId
       in: path

@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/NextTrackAssignment"
+    summary: Delete next track assignment
   get:
     operationId: getNextTrackAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/NextTrackAssignment"
+    summary: Read next track assignment
   parameters:
     - name: nexttrackassignmentId
       in: path

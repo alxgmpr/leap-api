@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/FavoriteCycleAssignment"
+    summary: Delete favorite cycle assignment
   get:
     operationId: getFavoriteCycleAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/FavoriteCycleAssignment"
+    summary: Read favorite cycle assignment
   parameters:
     - name: favoritecycleassignmentId
       in: path

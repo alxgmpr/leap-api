@@ -28,6 +28,7 @@
     responses:
       "200":
         description: Success
+    summary: Create area scene assignment in preset
   parameters:
     - name: presetId
       in: path
@@ -43,6 +44,7 @@
     responses:
       "200":
         description: Success
+    summary: Create CCO level assignment in preset
   get:
     operationId: getPresetIDCCOLevelAssignment
     tags:
@@ -51,6 +53,7 @@
     responses:
       "200":
         description: Success
+    summary: List CCO level assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -66,6 +69,7 @@
     responses:
       "200":
         description: Success
+    summary: Create color tuning level assignment in preset
   parameters:
     - name: presetId
       in: path
@@ -106,6 +110,7 @@
     responses:
       "200":
         description: Success
+    summary: Create fan speed assignment in preset
   get:
     operationId: getPresetIDFanSpeedAssignment
     tags:
@@ -114,6 +119,7 @@
     responses:
       "200":
         description: Success
+    summary: List fan speed assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -129,6 +135,7 @@
     responses:
       "200":
         description: Success
+    summary: Create favorite cycle assignment in preset
   get:
     operationId: getPresetIDFavoriteCycleAssignment
     tags:
@@ -137,6 +144,7 @@
     responses:
       "200":
         description: Success
+    summary: List favorite cycle assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -152,6 +160,7 @@
     responses:
       "200":
         description: Success
+    summary: Create next track assignment in preset
   get:
     operationId: getPresetIDNextTrackAssignment
     tags:
@@ -160,6 +169,7 @@
     responses:
       "200":
         description: Success
+    summary: List next track assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -175,6 +185,7 @@
     responses:
       "200":
         description: Success
+    summary: Create occupancy sensor settings assignment in preset
   get:
     operationId: getPresetIDOccupancySensorSettingsAssignment
     tags:
@@ -183,6 +194,7 @@
     responses:
       "200":
         description: Success
+    summary: List occupancy sensor settings assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -198,6 +210,7 @@
     responses:
       "200":
         description: Success
+    summary: Create occupancy settings assignment in preset
   get:
     operationId: getPresetIDOccupancySettingsAssignment
     tags:
@@ -206,6 +219,7 @@
     responses:
       "200":
         description: Success
+    summary: List occupancy settings assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -221,6 +235,7 @@
     responses:
       "200":
         description: Success
+    summary: Create pause assignment in preset
   get:
     operationId: getPresetIDPauseAssignment
     tags:
@@ -229,6 +244,7 @@
     responses:
       "200":
         description: Success
+    summary: List pause assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -244,6 +260,7 @@
     responses:
       "200":
         description: Success
+    summary: Create play/pause toggle assignment in preset
   get:
     operationId: getPresetIDPlayPauseToggleAssignment
     tags:
@@ -252,6 +269,7 @@
     responses:
       "200":
         description: Success
+    summary: List play/pause toggle assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -267,6 +285,7 @@
     responses:
       "200":
         description: Success
+    summary: Create raise/lower assignment in preset
   get:
     operationId: getPresetIDRaiseLowerAssignment
     tags:
@@ -275,6 +294,7 @@
     responses:
       "200":
         description: Success
+    summary: List raise/lower assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -290,6 +310,7 @@
     responses:
       "200":
         description: Success
+    summary: Create receptacle level assignment in preset
   get:
     operationId: getPresetIDReceptacleLevelAssignment
     tags:
@@ -298,6 +319,7 @@
     responses:
       "200":
         description: Success
+    summary: List receptacle level assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -313,6 +335,7 @@
     responses:
       "200":
         description: Success
+    summary: Create shade level assignment in preset
   get:
     operationId: getPresetIDShadeLevelAssignment
     tags:
@@ -321,6 +344,7 @@
     responses:
       "200":
         description: Success
+    summary: List shade level assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -336,6 +360,7 @@
     responses:
       "200":
         description: Success
+    summary: Create shade level with tilt assignment in preset
   get:
     operationId: getPresetIDShadeLevelWithTiltAssignment
     tags:
@@ -344,6 +369,7 @@
     responses:
       "200":
         description: Success
+    summary: List shade level with tilt assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -359,6 +385,7 @@
     responses:
       "200":
         description: Success
+    summary: Create shade level with tilt-when-closed assignment in preset
   get:
     operationId: getPresetIDShadeLevelWithTiltWhenClosedAssignment
     tags:
@@ -367,6 +394,7 @@
     responses:
       "200":
         description: Success
+    summary: List shade level with tilt-when-closed assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -382,6 +410,7 @@
     responses:
       "200":
         description: Success
+    summary: Create Sonos play assignment in preset
   get:
     operationId: getPresetIDSonosPlayAssignment
     tags:
@@ -390,6 +419,7 @@
     responses:
       "200":
         description: Success
+    summary: List Sonos play assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -405,6 +435,7 @@
     responses:
       "200":
         description: Success
+    summary: Create spectrum tuning level assignment in preset
   parameters:
     - name: presetId
       in: path
@@ -420,6 +451,7 @@
     responses:
       "200":
         description: Success
+    summary: Create start emergency assignment in preset
   get:
     operationId: getPresetIDStartEmergencyAssignment
     tags:
@@ -428,6 +460,7 @@
     responses:
       "200":
         description: Success
+    summary: List start emergency assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -443,6 +476,7 @@
     responses:
       "200":
         description: Success
+    summary: Create start sequence assignment in preset
   get:
     operationId: getPresetIDStartSequenceAssignment
     tags:
@@ -451,6 +485,7 @@
     responses:
       "200":
         description: Success
+    summary: List start sequence assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -466,6 +501,7 @@
     responses:
       "200":
         description: Success
+    summary: Create stop emergency assignment in preset
   get:
     operationId: getPresetIDStopEmergencyAssignment
     tags:
@@ -474,6 +510,7 @@
     responses:
       "200":
         description: Success
+    summary: List stop emergency assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -489,6 +526,7 @@
     responses:
       "200":
         description: Success
+    summary: Create switched level assignment in preset
   get:
     operationId: getPresetIDSwitchedLevelAssignment
     tags:
@@ -497,6 +535,7 @@
     responses:
       "200":
         description: Success
+    summary: List switched level assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -512,6 +551,7 @@
     responses:
       "200":
         description: Success
+    summary: Create tilt assignment in preset
   get:
     operationId: getPresetIDTiltAssignment
     tags:
@@ -520,6 +560,7 @@
     responses:
       "200":
         description: Success
+    summary: List tilt assignments in preset
   parameters:
     - name: presetId
       in: path
@@ -535,6 +576,7 @@
     responses:
       "200":
         description: Success
+    summary: Create warm dim assignment in preset
   parameters:
     - name: presetId
       in: path
@@ -550,6 +592,7 @@
     responses:
       "200":
         description: Success
+    summary: Create white tuning level assignment in preset
   parameters:
     - name: presetId
       in: path

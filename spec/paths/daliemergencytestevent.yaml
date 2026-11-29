@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Read DALI emergency test event
   parameters:
     - name: daliemergencytesteventId
       in: path

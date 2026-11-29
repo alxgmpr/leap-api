@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SpectrumTuningLevelAssignment"
+    summary: Delete spectrum tuning level assignment
   get:
     operationId: getSpectrumTuningLevelAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SpectrumTuningLevelAssignment"
+    summary: Read spectrum tuning level assignment
   put:
     operationId: updateSpectrumTuningLevelAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SpectrumTuningLevelAssignment"
+    summary: Update spectrum tuning level assignment
   parameters:
     - name: spectrumtuninglevelassignmentId
       in: path

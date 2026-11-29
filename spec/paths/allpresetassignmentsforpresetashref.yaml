@@ -7,3 +7,4 @@
     responses:
       "200":
         description: Success
+    summary: List all preset assignments as hrefs

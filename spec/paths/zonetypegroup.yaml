@@ -44,6 +44,7 @@
     responses:
       "200":
         description: Success
+    summary: Get zone type group emergency settings
   parameters:
     - name: zonetypegroupId
       in: path
@@ -110,6 +111,7 @@
     responses:
       "200":
         description: Success
+    summary: Get zone type group load shedding goal
   put:
     operationId: updateZoneTypeGroupIDLoadSheddingGoal
     tags:
@@ -118,6 +120,7 @@
     responses:
       "200":
         description: Success
+    summary: Update zone type group load shedding goal
   parameters:
     - name: zonetypegroupId
       in: path
@@ -173,3 +176,4 @@
     responses:
       "200":
         description: Success
+    summary: List zone type group occupancy settings

@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/StartSequenceAssignment"
+    summary: Delete start sequence assignment
   get:
     operationId: getStartSequenceAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/StartSequenceAssignment"
+    summary: Read start sequence assignment
   parameters:
     - name: startsequenceassignmentId
       in: path

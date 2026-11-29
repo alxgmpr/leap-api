@@ -36,6 +36,7 @@
     responses:
       "200":
         description: Success
+    summary: Update IPL server
 /server/leap/integrator/pairing:
   get:
     operationId: getServerLEAPIntegratorPairing
@@ -45,6 +46,7 @@
     responses:
       "200":
         description: Success
+    summary: Get LEAP integrator pairing
 /server/leap/pairing:
   post:
     operationId: createServerLEAPPairing

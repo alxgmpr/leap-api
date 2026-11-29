@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: List system users
 /systemuser/{systemuserId}:
   get:
     operationId: getSystemUserID
@@ -21,6 +22,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SystemUser"
+    summary: Read system user
   put:
     operationId: updateSystemUserID
     tags:
@@ -34,6 +36,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SystemUser"
+    summary: Update system user
   parameters:
     - name: systemuserId
       in: path

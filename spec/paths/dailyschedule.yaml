@@ -26,6 +26,7 @@
     responses:
       "200":
         description: Success
+    summary: List events in daily schedule
   parameters:
     - name: dailyscheduleId
       in: path
@@ -41,3 +42,4 @@
     responses:
       "200":
         description: Success
+    summary: Query daily schedules

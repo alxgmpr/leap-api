@@ -11,6 +11,7 @@
     responses:
       "200":
         description: Success
+    summary: Query load controller statuses (explicit paging)
 /loadcontrollerstatus/query/with/implicit/paging:
   get:
     operationId: getLoadControllerStatusQueryWithImplicitPaging
@@ -20,6 +21,7 @@
     responses:
       "200":
         description: Success
+    summary: Query load controller statuses (implicit paging)
 /loadcontrollerstatus/with/explicit/paging:
   get:
     operationId: getLoadControllerStatusWithExplicitPaging
@@ -29,6 +31,7 @@
     responses:
       "200":
         description: Success
+    summary: List load controller statuses (explicit paging)
 /loadcontrollerstatus/with/implicit/paging:
   get:
     operationId: getLoadControllerStatusWithImplicitPaging
@@ -38,3 +41,4 @@
     responses:
       "200":
         description: Success
+    summary: List load controller statuses (implicit paging)

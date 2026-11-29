@@ -219,6 +219,7 @@
     responses:
       "200":
         description: Success
+    summary: Send from device link node
   parameters:
     - name: deviceId
       in: path
@@ -265,6 +266,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/DeviceLoggerStatus"
+    summary: Get device logger status
   parameters:
     - name: deviceId
       in: path
@@ -280,6 +282,7 @@
     responses:
       "200":
         description: Success
+    summary: Delete device by query
   parameters:
     - name: deviceId
       in: path
@@ -332,6 +335,7 @@
     responses:
       "200":
         description: Success
+    summary: List temperature sensors on device
   parameters:
     - name: deviceId
       in: path
@@ -347,6 +351,7 @@
     responses:
       "200":
         description: Success
+    summary: List zone controllers on device
   parameters:
     - name: deviceId
       in: path
@@ -362,3 +367,4 @@
     responses:
       "200":
         description: Success
+    summary: Query devices

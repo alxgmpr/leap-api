@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ShadeLevelAssignment"
+    summary: Delete shade level assignment
   get:
     operationId: getShadeLevelAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ShadeLevelAssignment"
+    summary: Read shade level assignment
   put:
     operationId: updateShadeLevelAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ShadeLevelAssignment"
+    summary: Update shade level assignment
   parameters:
     - name: shadelevelassignmentId
       in: path

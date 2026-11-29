@@ -31,6 +31,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/CountdownTimer"
+    summary: Delete countdown timer
   get:
     operationId: getCountdownTimerID
     tags:
@@ -44,6 +45,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/CountdownTimer"
+    summary: Read countdown timer
   put:
     operationId: updateCountdownTimerID
     tags:
@@ -57,6 +59,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/CountdownTimer"
+    summary: Update countdown timer
   parameters:
     - name: countdowntimerId
       in: path

@@ -43,6 +43,7 @@
     responses:
       "200":
         description: Success
+    summary: List zone daylighting gain settings
 /zone/{zoneId}:
   get:
     operationId: getZoneID
@@ -169,6 +170,7 @@
     responses:
       "200":
         description: Success
+    summary: List natural shows for zone
   parameters:
     - name: zoneId
       in: path
@@ -314,6 +316,7 @@
     responses:
       "200":
         description: Success
+    summary: List zone occupancy settings
 /zone/tuningsettings:
   get:
     operationId: getZoneTuningSettings

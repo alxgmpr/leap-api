@@ -106,6 +106,7 @@
     responses:
       "200":
         description: Success
+    summary: Query timeclock events (explicit paging)
 /timeclockevent/query/with/implicit/paging:
   get:
     operationId: getTimeclockEventQueryWithImplicitPaging
@@ -115,6 +116,7 @@
     responses:
       "200":
         description: Success
+    summary: Query timeclock events (implicit paging)
 /timeclockevent/with/explicit/paging:
   get:
     operationId: getTimeclockEventWithExplicitPaging
@@ -124,6 +126,7 @@
     responses:
       "200":
         description: Success
+    summary: List timeclock events (explicit paging)
 /timeclockevent/with/implicit/paging:
   get:
     operationId: getTimeclockEventWithImplicitPaging
@@ -133,6 +136,7 @@
     responses:
       "200":
         description: Success
+    summary: List timeclock events (implicit paging)
 /timeclockevent/status:
   get:
     operationId: getTimeclockEventStatus

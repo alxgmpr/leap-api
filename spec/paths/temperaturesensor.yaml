@@ -17,3 +17,4 @@
     responses:
       "200":
         description: Success
+    summary: List temperature sensors

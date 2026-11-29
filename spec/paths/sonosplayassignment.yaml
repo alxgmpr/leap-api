@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SonosPlayAssignment"
+    summary: Delete Sonos play assignment
   get:
     operationId: getSonosPlayAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SonosPlayAssignment"
+    summary: Read Sonos play assignment
   put:
     operationId: updateSonosPlayAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SonosPlayAssignment"
+    summary: Update Sonos play assignment
   parameters:
     - name: sonosplayassignmentId
       in: path

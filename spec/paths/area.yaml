@@ -134,6 +134,7 @@
     responses:
       "200":
         description: Success
+    summary: Associate device with area
   parameters:
     - name: areaId
       in: path
@@ -212,6 +213,7 @@
     responses:
       "200":
         description: Success
+    summary: List scenes in child areas (explicit paging)
   parameters:
     - name: areaId
       in: path
@@ -227,6 +229,7 @@
     responses:
       "200":
         description: Success
+    summary: List scenes in child areas (implicit paging)
   parameters:
     - name: areaId
       in: path
@@ -319,6 +322,7 @@
     responses:
       "200":
         description: Success
+    summary: List occupancy groups in area
   parameters:
     - name: areaId
       in: path
@@ -443,6 +447,7 @@
     responses:
       "200":
         description: Success
+    summary: List vbuttons in area
   parameters:
     - name: areaId
       in: path
@@ -488,6 +493,7 @@
     responses:
       "200":
         description: Success
+    summary: List areas (explicit paging)
 /area/with/implicit/paging:
   get:
     operationId: getAreaWithImplicitPaging
@@ -497,6 +503,7 @@
     responses:
       "200":
         description: Success
+    summary: List areas (implicit paging)
 /area/status:
   get:
     operationId: getAreaStatus

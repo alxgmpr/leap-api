@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/StartEmergencyAssignment"
+    summary: Delete start emergency assignment
   get:
     operationId: getStartEmergencyAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/StartEmergencyAssignment"
+    summary: Read start emergency assignment
   parameters:
     - name: startemergencyassignmentId
       in: path

@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: List zone statuses (explicit paging)
 /zonestatus/with/implicit/paging:
   get:
     operationId: getZoneStatusWithImplicitPaging
@@ -16,3 +17,4 @@
     responses:
       "200":
         description: Success
+    summary: List zone statuses (implicit paging)

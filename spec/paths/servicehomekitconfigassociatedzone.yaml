@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Create HomeKit zone association
   get:
     operationId: getServiceHomeKitConfigAssociatedZone
     tags:
@@ -15,6 +16,7 @@
     responses:
       "200":
         description: Success
+    summary: List HomeKit zone associations
 /servicehomekitconfigassociatedzone/{servicehomekitconfigassociatedzoneId}:
   get:
     operationId: getServiceHomeKitConfigAssociatedZoneID
@@ -24,6 +26,7 @@
     responses:
       "200":
         description: Success
+    summary: Read HomeKit zone association
   parameters:
     - name: servicehomekitconfigassociatedzoneId
       in: path

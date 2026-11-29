@@ -51,6 +51,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Alexa data summary
 /service/alexadatasummary/scene/with/{withId}:
   get:
     operationId: getServiceAlexaDataSummarySceneWithID
@@ -60,6 +61,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Alexa data summary for scene
   parameters:
     - name: withId
       in: path
@@ -75,6 +77,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Alexa data summary for shade group
   parameters:
     - name: shadegroupId
       in: path
@@ -90,6 +93,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Alexa data summary for zone
   parameters:
     - name: zoneId
       in: path
@@ -120,6 +124,7 @@
     responses:
       "200":
         description: Success
+    summary: List BACnet instances
 /service/bacnetnetworksettings:
   get:
     operationId: getServiceBACnetNetworkSettings
@@ -129,6 +134,7 @@
     responses:
       "200":
         description: Success
+    summary: List BACnet network settings
 /service/bacnetnetworksettings/{bacnetnetworksettingsId}:
   get:
     operationId: getServiceBACnetNetworkSettingsID
@@ -139,6 +145,7 @@
       "200":
         description: Success
     x-leap-subscribable: true
+    summary: Read BACnet network settings
   put:
     operationId: updateServiceBACnetNetworkSettingsID
     tags:
@@ -147,6 +154,7 @@
     responses:
       "200":
         description: Success
+    summary: Update BACnet network settings
   parameters:
     - name: bacnetnetworksettingsId
       in: path
@@ -162,6 +170,7 @@
     responses:
       "200":
         description: Success
+    summary: List BACnet instances on network
   parameters:
     - name: bacnetnetworksettingsId
       in: path
@@ -177,6 +186,7 @@
     responses:
       "200":
         description: Success
+    summary: Query BACnet network settings
 /service/bacnetsettings:
   get:
     operationId: getServiceBACnetSettings
@@ -187,6 +197,7 @@
       "200":
         description: Success
     x-leap-subscribable: true
+    summary: Get BACnet settings
   put:
     operationId: updateServiceBACnetSettings
     tags:
@@ -195,6 +206,7 @@
     responses:
       "200":
         description: Success
+    summary: Update BACnet settings
 /service/googlehome:
   get:
     operationId: getServiceGoogleHome
@@ -219,6 +231,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Google Home data summary
 /service/googlehomedatasummary/scene/{sceneId}:
   get:
     operationId: getServiceGoogleHomeDataSummarySceneID
@@ -228,6 +241,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Google Home data summary for scene
   parameters:
     - name: sceneId
       in: path
@@ -243,6 +257,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Google Home data summary for shade group
   parameters:
     - name: shadegroupId
       in: path
@@ -258,6 +273,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Google Home data summary for zone
   parameters:
     - name: zoneId
       in: path
@@ -288,6 +304,7 @@
     responses:
       "200":
         description: Success
+    summary: Get HomeKit data summary
 /service/ketra:
   get:
     operationId: getServiceKetra
@@ -371,6 +388,7 @@
     responses:
       "200":
         description: Success
+    summary: Get IFTTT data summary
 /service/iftttdatasummary/scene/{sceneId}:
   get:
     operationId: getServiceIFTTTDataSummarySceneID
@@ -380,6 +398,7 @@
     responses:
       "200":
         description: Success
+    summary: Get IFTTT data summary for scene
   parameters:
     - name: sceneId
       in: path
@@ -395,6 +414,7 @@
     responses:
       "200":
         description: Success
+    summary: Get IFTTT data summary for zone
   parameters:
     - name: zoneId
       in: path
@@ -410,6 +430,7 @@
     responses:
       "200":
         description: Success
+    summary: Get OpenADR settings
   put:
     operationId: updateServiceOpenADR
     tags:
@@ -418,6 +439,7 @@
     responses:
       "200":
         description: Success
+    summary: Update OpenADR settings
 /service/openadrconnection:
   get:
     operationId: getServiceOpenADRConnection
@@ -427,6 +449,7 @@
     responses:
       "200":
         description: Success
+    summary: Get OpenADR connection
   put:
     operationId: updateServiceOpenADRConnection
     tags:
@@ -435,6 +458,7 @@
     responses:
       "200":
         description: Success
+    summary: Update OpenADR connection
 /service/openadrconnectionstatus:
   get:
     operationId: getServiceOpenADRConnectionStatus
@@ -444,6 +468,7 @@
     responses:
       "200":
         description: Success
+    summary: Get OpenADR connection status
 /service/openadr/credentials:
   get:
     operationId: getServiceOpenADRCredentials
@@ -453,6 +478,7 @@
     responses:
       "200":
         description: Success
+    summary: Get OpenADR credentials
   put:
     operationId: updateServiceOpenADRCredentials
     tags:
@@ -461,6 +487,7 @@
     responses:
       "200":
         description: Success
+    summary: Update OpenADR credentials
 /service/query:
   get:
     operationId: getServiceQuery
@@ -470,6 +497,7 @@
     responses:
       "200":
         description: Success
+    summary: Query services
 /service/sonos:
   get:
     operationId: getServiceSonos
@@ -493,6 +521,7 @@
     responses:
       "200":
         description: Success
+    summary: Update Sonos service
 /service/sonosaccounthousehold:
   get:
     operationId: getServiceSonosAccountHousehold
@@ -502,6 +531,7 @@
     responses:
       "200":
         description: Success
+    summary: List Sonos account households
 /service/sonoshousehold:
   get:
     operationId: getServiceSonosHousehold
@@ -511,6 +541,7 @@
     responses:
       "200":
         description: Success
+    summary: List Sonos households
 /service/sonoshousehold/{sonoshouseholdId}:
   get:
     operationId: getServiceSonosHouseholdID
@@ -520,6 +551,7 @@
     responses:
       "200":
         description: Success
+    summary: Read Sonos household
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -535,6 +567,7 @@
     responses:
       "200":
         description: Success
+    summary: List Sonos favorites in household
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -550,6 +583,7 @@
     responses:
       "200":
         description: Success
+    summary: Read Sonos favorite
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -570,6 +604,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Sonos favorite status
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -590,6 +625,7 @@
     responses:
       "200":
         description: Success
+    summary: List Sonos favorite statuses in household
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -605,6 +641,7 @@
     responses:
       "200":
         description: Success
+    summary: List Sonos speakers in household
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -620,6 +657,7 @@
     responses:
       "200":
         description: Success
+    summary: Read Sonos speaker
   put:
     operationId: updateServiceSonosHouseholdIDSpeakerID
     tags:
@@ -628,6 +666,7 @@
     responses:
       "200":
         description: Success
+    summary: Update Sonos speaker
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -648,6 +687,7 @@
     responses:
       "200":
         description: Success
+    summary: Get Sonos speaker status
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -668,6 +708,7 @@
     responses:
       "200":
         description: Success
+    summary: List Sonos speaker statuses in household
   parameters:
     - name: sonoshouseholdId
       in: path
@@ -683,3 +724,4 @@
     responses:
       "200":
         description: Success
+    summary: Get Sonos service status

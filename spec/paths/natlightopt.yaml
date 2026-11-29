@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Read natural light optimization
   put:
     operationId: updateNatLightOptID
     tags:
@@ -15,6 +16,7 @@
     responses:
       "200":
         description: Success
+    summary: Update natural light optimization
   parameters:
     - name: natlightoptId
       in: path
@@ -30,6 +32,7 @@
     responses:
       "200":
         description: Success
+    summary: Preview natural light optimization
   parameters:
     - name: natlightoptId
       in: path
@@ -46,6 +49,7 @@
       "200":
         description: Success
     x-leap-subscribable: true
+    summary: Get natural light optimization status
   put:
     operationId: updateNatLightOptIDStatus
     tags:
@@ -54,6 +58,7 @@
     responses:
       "200":
         description: Success
+    summary: Update natural light optimization status
   parameters:
     - name: natlightoptId
       in: path

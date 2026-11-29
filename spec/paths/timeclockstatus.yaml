@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: List timeclock statuses (explicit paging)
 /timeclockstatus/with/implicit/paging:
   get:
     operationId: getTimeclockStatusWithImplicitPaging
@@ -16,3 +17,4 @@
     responses:
       "200":
         description: Success
+    summary: List timeclock statuses (implicit paging)

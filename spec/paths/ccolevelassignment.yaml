@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Delete CCO level assignment
   get:
     operationId: getCcoLevelAssignmentID
     tags:
@@ -15,6 +16,7 @@
     responses:
       "200":
         description: Success
+    summary: Read CCO level assignment
   put:
     operationId: updateCcoLevelAssignmentID
     tags:
@@ -23,6 +25,7 @@
     responses:
       "200":
         description: Success
+    summary: Update CCO level assignment
   parameters:
     - name: ccolevelassignmentId
       in: path

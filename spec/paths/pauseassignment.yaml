@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/PauseAssignment"
+    summary: Delete pause assignment
   get:
     operationId: getPauseAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/PauseAssignment"
+    summary: Read pause assignment
   parameters:
     - name: pauseassignmentId
       in: path

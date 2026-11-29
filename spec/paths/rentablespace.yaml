@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: List rentable spaces (explicit paging)
 /rentablespace/with/implicit/paging:
   get:
     operationId: getRentableSpaceWithImplicitPaging
@@ -16,6 +17,7 @@
     responses:
       "200":
         description: Success
+    summary: List rentable spaces (implicit paging)
 /rentablespace/{rentablespaceXid}:
   get:
     operationId: getRentableSpaceXID
@@ -30,6 +32,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/RentableSpace"
+    summary: Read rentable space
   parameters:
     - name: rentablespaceXid
       in: path
@@ -45,6 +48,7 @@
     responses:
       "200":
         description: Success
+    summary: List areas in rentable space (explicit paging)
   parameters:
     - name: rentablespaceXid
       in: path
@@ -60,6 +64,7 @@
     responses:
       "200":
         description: Success
+    summary: List areas in rentable space (implicit paging)
   parameters:
     - name: rentablespaceXid
       in: path

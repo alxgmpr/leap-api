@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ShadeLevelWithTiltAssignment"
+    summary: Delete shade level with tilt assignment
   get:
     operationId: getShadeLevelWithTiltAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ShadeLevelWithTiltAssignment"
+    summary: Read shade level with tilt assignment
   put:
     operationId: updateShadeLevelWithTiltAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ShadeLevelWithTiltAssignment"
+    summary: Update shade level with tilt assignment
   parameters:
     - name: shadelevelwithtiltassignmentId
       in: path

@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Create HomeKit shade group association
   get:
     operationId: getServiceHomeKitConfigAssociatedShadeGroup
     tags:
@@ -15,6 +16,7 @@
     responses:
       "200":
         description: Success
+    summary: List HomeKit shade group associations
 /servicehomekitconfigassociatedshadegroup/{servicehomekitconfigassociatedshadegroupId}:
   get:
     operationId: getServiceHomeKitConfigAssociatedShadeGroupID
@@ -24,6 +26,7 @@
     responses:
       "200":
         description: Success
+    summary: Read HomeKit shade group association
   parameters:
     - name: servicehomekitconfigassociatedshadegroupId
       in: path

@@ -118,6 +118,7 @@
     responses:
       "200":
         description: Success
+    summary: List timeclocks (explicit paging)
 /timeclock/with/implicit/paging:
   get:
     operationId: getTimeclockWithImplicitPaging
@@ -127,3 +128,4 @@
     responses:
       "200":
         description: Success
+    summary: List timeclocks (implicit paging)

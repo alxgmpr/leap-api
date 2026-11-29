@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Delete vbutton
   get:
     operationId: getVButtonID
     tags:
@@ -15,6 +16,7 @@
     responses:
       "200":
         description: Success
+    summary: Read vbutton
   put:
     operationId: updateVButtonID
     tags:
@@ -23,6 +25,7 @@
     responses:
       "200":
         description: Success
+    summary: Update vbutton
   parameters:
     - name: vbuttonId
       in: path

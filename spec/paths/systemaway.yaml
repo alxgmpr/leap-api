@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Read system away
   put:
     operationId: updateSystemAwayID
     tags:
@@ -15,6 +16,7 @@
     responses:
       "200":
         description: Success
+    summary: Update system away
   parameters:
     - name: systemawayId
       in: path

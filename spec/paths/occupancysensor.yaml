@@ -85,3 +85,4 @@
     responses:
       "200":
         description: Success
+    summary: List occupancy sensor settings

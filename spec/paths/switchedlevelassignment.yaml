@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SwitchedLevelAssignment"
+    summary: Delete switched level assignment
   get:
     operationId: getSwitchedLevelAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SwitchedLevelAssignment"
+    summary: Read switched level assignment
   put:
     operationId: updateSwitchedLevelAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/SwitchedLevelAssignment"
+    summary: Update switched level assignment
   parameters:
     - name: switchedlevelassignmentId
       in: path

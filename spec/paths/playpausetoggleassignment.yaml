@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/PlayPauseToggleAssignment"
+    summary: Delete play/pause toggle assignment
   get:
     operationId: getPlayPauseToggleAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/PlayPauseToggleAssignment"
+    summary: Read play/pause toggle assignment
   parameters:
     - name: playpausetoggleassignmentId
       in: path

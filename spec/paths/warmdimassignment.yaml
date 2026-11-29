@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/WarmDimAssignment"
+    summary: Delete warm dim assignment
   get:
     operationId: getWarmDimAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/WarmDimAssignment"
+    summary: Read warm dim assignment
   put:
     operationId: updateWarmDimAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/WarmDimAssignment"
+    summary: Update warm dim assignment
   parameters:
     - name: warmdimassignmentId
       in: path

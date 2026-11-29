@@ -8,3 +8,4 @@
       "200":
         description: Success
     x-leap-subscribable: true
+    summary: Get operation status (v2)

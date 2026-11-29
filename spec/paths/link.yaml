@@ -171,6 +171,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/LinkStatus"
+    summary: Update link status
   parameters:
     - name: linkId
       in: path
@@ -186,6 +187,7 @@
     responses:
       "200":
         description: Success
+    summary: Query expanded link nodes on link (explicit paging)
   parameters:
     - name: linkId
       in: path
@@ -201,6 +203,7 @@
     responses:
       "200":
         description: Success
+    summary: Query expanded link nodes on link (implicit paging)
   parameters:
     - name: linkId
       in: path
@@ -216,6 +219,7 @@
     responses:
       "200":
         description: Success
+    summary: List expanded link nodes on link (explicit paging)
   parameters:
     - name: linkId
       in: path
@@ -231,6 +235,7 @@
     responses:
       "200":
         description: Success
+    summary: List expanded link nodes on link (implicit paging)
   parameters:
     - name: linkId
       in: path
@@ -246,6 +251,7 @@
     responses:
       "200":
         description: Success
+    summary: List link nodes on link
   parameters:
     - name: linkId
       in: path

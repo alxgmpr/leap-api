@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/OccupancySettingsAssignment"
+    summary: Delete occupancy settings assignment
   get:
     operationId: getOccupancySettingsAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/OccupancySettingsAssignment"
+    summary: Read occupancy settings assignment
   put:
     operationId: updateOccupancySettingsAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/OccupancySettingsAssignment"
+    summary: Update occupancy settings assignment
   parameters:
     - name: occupancysettingsassignmentId
       in: path

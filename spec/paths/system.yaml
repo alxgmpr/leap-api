@@ -66,6 +66,7 @@
     responses:
       "200":
         description: Success
+    summary: Get intruder action
   put:
     operationId: updateSystemActionIntruderID
     tags:
@@ -74,6 +75,7 @@
     responses:
       "200":
         description: Success
+    summary: Update intruder action
   parameters:
     - name: intruderId
       in: path
@@ -124,6 +126,7 @@
     responses:
       "200":
         description: Success
+    summary: Query emergency settings
 /system/loadshedding/status:
   get:
     operationId: getSystemLoadSheddingStatus
@@ -151,6 +154,7 @@
     responses:
       "200":
         description: Success
+    summary: Get system load shedding goal
   put:
     operationId: updateSystemLoadSheddingGoal
     tags:
@@ -159,6 +163,7 @@
     responses:
       "200":
         description: Success
+    summary: Update system load shedding goal
 /system/naturallightoptimization:
   get:
     operationId: getSystemNaturalLightOptimization

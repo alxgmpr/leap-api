@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/WhiteTuningLevelAssignment"
+    summary: Delete white tuning level assignment
   get:
     operationId: getWhiteTuningLevelAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/WhiteTuningLevelAssignment"
+    summary: Read white tuning level assignment
   put:
     operationId: updateWhiteTuningLevelAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/WhiteTuningLevelAssignment"
+    summary: Update white tuning level assignment
   parameters:
     - name: whitetuninglevelassignmentId
       in: path

@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Read intruder resource group
   parameters:
     - name: intruderId
       in: path
@@ -22,6 +23,7 @@
     responses:
       "200":
         description: Success
+    summary: Add zone to intruder resource group
   parameters:
     - name: intruderId
       in: path
@@ -37,6 +39,7 @@
     responses:
       "200":
         description: Success
+    summary: Read zone in intruder resource group
   parameters:
     - name: intruderId
       in: path

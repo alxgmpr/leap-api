@@ -57,6 +57,7 @@
     responses:
       "200":
         description: Success
+    summary: Add affected zone to button group
   get:
     operationId: getButtonGroupIDAffectedZone
     tags:

@@ -71,6 +71,7 @@
     responses:
       "200":
         description: Success
+    summary: List LED statuses of devices on control station
   parameters:
     - name: controlstationId
       in: path
@@ -86,6 +87,7 @@
     responses:
       "200":
         description: Success
+    summary: Delete control station by query
   parameters:
     - name: controlstationId
       in: path

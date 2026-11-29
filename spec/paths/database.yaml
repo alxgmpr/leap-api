@@ -28,6 +28,7 @@
     responses:
       "200":
         description: Success
+    summary: Start database transfer session
   parameters:
     - name: databaseId
       in: path

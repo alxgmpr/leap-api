@@ -39,6 +39,7 @@
     responses:
       "200":
         description: Success
+    summary: Create project contact
   get:
     operationId: getProjectContact
     tags:
@@ -47,6 +48,7 @@
     responses:
       "200":
         description: Success
+    summary: Get project contact
 /project/contactinfo:
   get:
     operationId: getProjectContactInfo
@@ -71,6 +73,7 @@
     responses:
       "200":
         description: Success
+    summary: List expanded statuses of master device list
 /project/masterdevicelist/devices:
   get:
     operationId: getProjectMasterDeviceListDevices

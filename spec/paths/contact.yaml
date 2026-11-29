@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: Get contact
   put:
     operationId: updateContact
     tags:
@@ -15,3 +16,4 @@
     responses:
       "200":
         description: Success
+    summary: Update contact

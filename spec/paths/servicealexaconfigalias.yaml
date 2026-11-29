@@ -7,6 +7,7 @@
     responses:
       "200":
         description: Success
+    summary: List Alexa config aliases
 /servicealexaconfigalias/{servicealexaconfigaliasId}:
   get:
     operationId: getServiceAlexaConfigAliasID
@@ -16,6 +17,7 @@
     responses:
       "200":
         description: Success
+    summary: Read Alexa config alias
   parameters:
     - name: servicealexaconfigaliasId
       in: path

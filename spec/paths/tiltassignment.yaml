@@ -12,6 +12,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/TiltAssignment"
+    summary: Delete tilt assignment
   get:
     operationId: getTiltAssignmentID
     tags:
@@ -25,6 +26,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/TiltAssignment"
+    summary: Read tilt assignment
   put:
     operationId: updateTiltAssignmentID
     tags:
@@ -38,6 +40,7 @@
           application/json:
             schema:
               $ref: "#/components/schemas/TiltAssignment"
+    summary: Update tilt assignment
   parameters:
     - name: tiltassignmentId
       in: path
