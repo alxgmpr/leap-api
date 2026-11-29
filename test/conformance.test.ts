@@ -234,7 +234,14 @@ addFormats(ajv);
 // commit moved `specWithoutFixture` 117 -> 128: eleven more routes the
 // sweep proved to exist by 204/405 entered the refined tier, and a 204/405
 // is precisely "in spec, no 200 body".
-const EXPECTED_MATCHED_CASES = 937;
+//
+// 1041 (2026-11-29): the configured-bridge corpus,
+// `spec-read-caseta-configured.json` -- the same Caseta bridge on 01.124
+// after pairing one dimmer and one Pico, 966 URLs. +104, none failed, no
+// path or schema authored. Its new ground is the button family:
+// `/button/{buttonId}`, `/buttongroup/{buttongroupId}` and
+// `/buttongroup/{buttongroupId}/button`, which a bare bridge cannot answer.
+const EXPECTED_MATCHED_CASES = 1041;
 let matchedCases = 0;
 
 /** The 200-response schema ref for a path, if the spec declares one. */

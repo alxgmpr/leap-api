@@ -12,5 +12,9 @@
   {
     "label": "spec-read-ra3-indoubt",
     "to": "fixtures/spec-read-indoubt.json"
+  },
+  {
+    "label": "spec-read-caseta-configured",
+    "to": "fixtures/spec-read-caseta-configured.json"
   }
 ]
