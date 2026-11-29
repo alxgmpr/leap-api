@@ -1,0 +1,654 @@
+{
+  "host": "<host>",
+  "steps": [
+    {
+      "kind": "echo",
+      "target": "/zone/3663",
+      "sent": [
+        {
+          "frame": {
+            "type": "UpdateRequest",
+            "url": "/zone/3663",
+            "body": {
+              "Zone": {
+                "href": "/zone/3663",
+                "XID": "<xid-40>",
+                "Name": "<name-38>",
+                "AvailableControlTypes": [
+                  "OnOff",
+                  "Dimmed",
+                  "Fade",
+                  "Delay"
+                ],
+                "Category": {
+                  "Type": "",
+                  "IsLight": true
+                },
+                "AssociatedArea": {
+                  "href": "/area/32"
+                },
+                "SortOrder": 3,
+                "ControlType": "Dimmed"
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "ExceptionDetail",
+              "StatusCode": "400 BadRequest",
+              "Url": "/zone/3663"
+            },
+            "body": {
+              "Message": "This resource does not exist: /area/32"
+            }
+          }
+        }
+      ],
+      "after": {
+        "Zone": {
+          "href": "/zone/3663",
+          "XID": "<xid-40>",
+          "Name": "<name-38>",
+          "AvailableControlTypes": [
+            "OnOff",
+            "Dimmed",
+            "Fade",
+            "Delay"
+          ],
+          "Category": {
+            "Type": "",
+            "IsLight": true
+          },
+          "AssociatedArea": {
+            "href": "/area/32"
+          },
+          "SortOrder": 3,
+          "ControlType": "Dimmed"
+        }
+      },
+      "final": {
+        "Zone": {
+          "href": "/zone/3663",
+          "XID": "<xid-40>",
+          "Name": "<name-38>",
+          "AvailableControlTypes": [
+            "OnOff",
+            "Dimmed",
+            "Fade",
+            "Delay"
+          ],
+          "Category": {
+            "Type": "",
+            "IsLight": true
+          },
+          "AssociatedArea": {
+            "href": "/area/32"
+          },
+          "SortOrder": 3,
+          "ControlType": "Dimmed"
+        }
+      }
+    },
+    {
+      "kind": "echo",
+      "target": "/controlstation/14159",
+      "sent": [
+        {
+          "frame": {
+            "type": "UpdateRequest",
+            "url": "/controlstation/14159",
+            "body": {
+              "ControlStation": {
+                "href": "/controlstation/14159",
+                "XID": "<xid-137>",
+                "Name": "<name-217>",
+                "AssociatedArea": {
+                  "href": "/area/32"
+                },
+                "SortOrder": 5,
+                "AssociatedGangedDevices": [
+                  {
+                    "Device": {
+                      "href": "/device/10829",
+                      "DeviceType": "RPSWallMountedOccupancySensor",
+                      "AddressedState": "Addressed"
+                    },
+                    "GangPosition": 0
+                  }
+                ]
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneControlStationDefinition",
+              "StatusCode": "200 OK",
+              "Url": "/controlstation/14159"
+            },
+            "body": {
+              "ControlStation": {
+                "href": "/controlstation/14159",
+                "XID": "<xid-137>",
+                "Name": "<name-217>",
+                "AssociatedArea": {
+                  "href": "/area/32"
+                },
+                "SortOrder": 5,
+                "AssociatedGangedDevices": [
+                  {
+                    "Device": {
+                      "href": "/device/10829",
+                      "DeviceType": "RPSWallMountedOccupancySensor",
+                      "AddressedState": "Addressed"
+                    },
+                    "GangPosition": 0
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "after": {
+        "ControlStation": {
+          "href": "/controlstation/14159",
+          "XID": "<xid-137>",
+          "Name": "<name-217>",
+          "AssociatedArea": {
+            "href": "/area/32"
+          },
+          "SortOrder": 5,
+          "AssociatedGangedDevices": [
+            {
+              "Device": {
+                "href": "/device/10829",
+                "DeviceType": "RPSWallMountedOccupancySensor",
+                "AddressedState": "Addressed"
+              },
+              "GangPosition": 0
+            }
+          ]
+        }
+      },
+      "final": {
+        "ControlStation": {
+          "href": "/controlstation/14159",
+          "XID": "<xid-137>",
+          "Name": "<name-217>",
+          "AssociatedArea": {
+            "href": "/area/32"
+          },
+          "SortOrder": 5,
+          "AssociatedGangedDevices": [
+            {
+              "Device": {
+                "href": "/device/10829",
+                "DeviceType": "RPSWallMountedOccupancySensor",
+                "AddressedState": "Addressed"
+              },
+              "GangPosition": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "echo",
+      "target": "/buttongroup/493",
+      "sent": [
+        {
+          "frame": {
+            "type": "UpdateRequest",
+            "url": "/buttongroup/493",
+            "body": {
+              "ButtonGroup": {
+                "href": "/buttongroup/493",
+                "Parent": {
+                  "href": "/device/483"
+                },
+                "SortOrder": 0,
+                "ProgrammingType": "Freeform"
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "ExceptionDetail",
+              "StatusCode": "400 BadRequest",
+              "Url": "/buttongroup/493"
+            },
+            "body": {
+              "Message": "Updates are only supported on ProgrammingType: Column picos"
+            }
+          }
+        }
+      ],
+      "after": {
+        "ButtonGroup": {
+          "href": "/buttongroup/493",
+          "Parent": {
+            "href": "/device/483"
+          },
+          "SortOrder": 0,
+          "ProgrammingType": "Freeform"
+        }
+      },
+      "final": {
+        "ButtonGroup": {
+          "href": "/buttongroup/493",
+          "Parent": {
+            "href": "/device/483"
+          },
+          "SortOrder": 0,
+          "ProgrammingType": "Freeform"
+        }
+      }
+    },
+    {
+      "kind": "echo",
+      "target": "/led/490",
+      "sent": [
+        {
+          "frame": {
+            "type": "UpdateRequest",
+            "url": "/led/490",
+            "body": {
+              "LED": {
+                "href": "/led/490",
+                "Parent": {
+                  "href": "/device/483"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "ExceptionDetail",
+              "StatusCode": "405 MethodNotAllowed",
+              "Url": "/led/490"
+            },
+            "body": {
+              "Message": "This request is not supported"
+            }
+          }
+        }
+      ],
+      "after": {
+        "LED": {
+          "href": "/led/490",
+          "Parent": {
+            "href": "/device/483"
+          }
+        }
+      },
+      "final": {
+        "LED": {
+          "href": "/led/490",
+          "Parent": {
+            "href": "/device/483"
+          }
+        }
+      }
+    },
+    {
+      "kind": "zone-level",
+      "target": "/zone/518",
+      "sent": [
+        {
+          "frame": {
+            "type": "CreateRequest",
+            "url": "/zone/518/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 80,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/518/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/518/status",
+                "Level": 80,
+                "Zone": {
+                  "href": "/zone/518"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        },
+        {
+          "restore": {
+            "type": "CreateRequest",
+            "url": "/zone/518/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 100,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/518/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/518/status",
+                "Level": 100,
+                "Zone": {
+                  "href": "/zone/518"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        }
+      ],
+      "after": {
+        "ZoneStatus": {
+          "href": "/zone/518/status",
+          "Level": 80,
+          "Zone": {
+            "href": "/zone/518"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      },
+      "final": {
+        "ZoneStatus": {
+          "href": "/zone/518/status",
+          "Level": 100,
+          "Zone": {
+            "href": "/zone/518"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      }
+    },
+    {
+      "kind": "zone-level",
+      "target": "/zone/546",
+      "sent": [
+        {
+          "frame": {
+            "type": "CreateRequest",
+            "url": "/zone/546/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 80,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/546/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/546/status",
+                "Level": 80,
+                "Zone": {
+                  "href": "/zone/546"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        },
+        {
+          "restore": {
+            "type": "CreateRequest",
+            "url": "/zone/546/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 100,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/546/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/546/status",
+                "Level": 100,
+                "Zone": {
+                  "href": "/zone/546"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        }
+      ],
+      "after": {
+        "ZoneStatus": {
+          "href": "/zone/546/status",
+          "Level": 80,
+          "Zone": {
+            "href": "/zone/546"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      },
+      "final": {
+        "ZoneStatus": {
+          "href": "/zone/546/status",
+          "Level": 100,
+          "Zone": {
+            "href": "/zone/546"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      }
+    },
+    {
+      "kind": "zone-level",
+      "target": "/zone/574",
+      "sent": [
+        {
+          "frame": {
+            "type": "CreateRequest",
+            "url": "/zone/574/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 80,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/574/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/574/status",
+                "Level": 80,
+                "Zone": {
+                  "href": "/zone/574"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        },
+        {
+          "restore": {
+            "type": "CreateRequest",
+            "url": "/zone/574/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 100,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/574/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/574/status",
+                "Level": 100,
+                "Zone": {
+                  "href": "/zone/574"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        }
+      ],
+      "after": {
+        "ZoneStatus": {
+          "href": "/zone/574/status",
+          "Level": 80,
+          "Zone": {
+            "href": "/zone/574"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      },
+      "final": {
+        "ZoneStatus": {
+          "href": "/zone/574/status",
+          "Level": 100,
+          "Zone": {
+            "href": "/zone/574"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      }
+    },
+    {
+      "kind": "zone-level",
+      "target": "/zone/3663",
+      "sent": [
+        {
+          "frame": {
+            "type": "CreateRequest",
+            "url": "/zone/3663/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 20,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/3663/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/3663/status",
+                "Level": 20,
+                "Zone": {
+                  "href": "/zone/3663"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        },
+        {
+          "restore": {
+            "type": "CreateRequest",
+            "url": "/zone/3663/commandprocessor",
+            "body": {
+              "Command": {
+                "CommandType": "GoToDimmedLevel",
+                "DimmedLevelParameters": {
+                  "Level": 0,
+                  "FadeTime": "00:00:01"
+                }
+              }
+            }
+          },
+          "reply": {
+            "header": {
+              "MessageBodyType": "OneZoneStatus",
+              "StatusCode": "201 Created",
+              "Url": "/zone/3663/commandprocessor"
+            },
+            "body": {
+              "ZoneStatus": {
+                "href": "/zone/3663/status",
+                "Level": 0,
+                "Zone": {
+                  "href": "/zone/3663"
+                },
+                "Availability": "Available"
+              }
+            }
+          }
+        }
+      ],
+      "after": {
+        "ZoneStatus": {
+          "href": "/zone/3663/status",
+          "Level": 20,
+          "Zone": {
+            "href": "/zone/3663"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      },
+      "final": {
+        "ZoneStatus": {
+          "href": "/zone/3663/status",
+          "Level": 0,
+          "Zone": {
+            "href": "/zone/3663"
+          },
+          "ZoneLockState": "Unlocked"
+        }
+      }
+    }
+  ]
+}

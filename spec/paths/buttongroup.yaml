@@ -41,7 +41,10 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ButtonGroup"
+      "400":
+        description: The button group's `ProgrammingType` is not `Column`.
     summary: Update button group
+    description: Only `Column` button groups (Picos) accept updates.
   parameters:
     - name: buttongroupId
       in: path

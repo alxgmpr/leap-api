@@ -240,7 +240,10 @@ A malformed one answers `400` `Unable to parse URL`.
   (`One<Type>Definition`). The server may normalize your input; trust the
   reply, not the request. Created objects can come with child objects
   (e.g. a timeclock event gets a programming model).
-- `UpdateRequest` → `200 OK`, body is the updated object.
+- `UpdateRequest` → `200 OK`, body is the updated object. Sending back a
+  body you just read is not always accepted: RA3 takes it for a control
+  station, refuses it for a zone (400), and only updates `Column` button
+  groups (400 otherwise). LEDs take no `UpdateRequest` (405).
 - `DeleteRequest` → `204 NoContent`. Deletes cascade to child objects.
 
 ## RA3 vs Caseta

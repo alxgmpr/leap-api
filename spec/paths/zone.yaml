@@ -70,6 +70,8 @@
           application/json:
             schema:
               $ref: "#/components/schemas/Zone"
+      "400":
+        description: Refused. RA3 refuses the zone's own read body, naming its `AssociatedArea`.
     summary: Update zone
   parameters:
     - name: zoneId

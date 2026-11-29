@@ -492,3 +492,16 @@ writeFileSync(
 console.log(
   `${SUBSCRIBE_FIXTURE}: ${Object.keys(subscribeMatrix as object).length} urls`,
 );
+
+// The 2026-11-29 office write run on the RA3: per step, the frames sent
+// (UpdateRequest echoes, zone GoToDimmedLevel commands and their restores)
+// with each reply, plus the readback after and the final state. Write
+// traffic, so it stays out of captures.json. Appended last, as above.
+const WRITE_FIXTURE = "fixtures/write-probe.json";
+const WRITE_SOURCE =
+  "/Users/alex/lutron-protocols/data/session-2026-11-29/write-ra3.json";
+const writeLog = redactTree(JSON.parse(readFileSync(WRITE_SOURCE, "utf8")));
+writeFileSync(WRITE_FIXTURE, `${JSON.stringify(writeLog, null, 2)}\n`, "utf8");
+console.log(
+  `${WRITE_FIXTURE}: ${(writeLog as { steps?: unknown[] }).steps?.length ?? "?"} steps`,
+);
