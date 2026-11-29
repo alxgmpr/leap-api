@@ -16,6 +16,7 @@
     x-leap-event-schema:
       $ref: "#/components/schemas/Area"
     summary: List all areas
+    x-leap-pageable: true
   post:
     operationId: createArea
     tags:
@@ -98,6 +99,28 @@
             schema:
               $ref: "#/components/schemas/AreaScenes"
     summary: List scenes in area
+  parameters:
+    - name: areaId
+      in: path
+      required: true
+      schema:
+        type: string
+/area/{areaId}/childarea/areascene:
+  get:
+    operationId: getAreaIDChildAreaAreaScene
+    tags:
+      - area
+    x-leap-communique-type: ReadRequest
+    x-leap-body-type: AreaScenes
+    x-leap-pageable: true
+    responses:
+      "200":
+        description: Success
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AreaScenes"
+    summary: List scenes in area and its child areas
   parameters:
     - name: areaId
       in: path
@@ -198,38 +221,6 @@
             schema:
               $ref: "#/components/schemas/ZoneExpandedStatuses"
     summary: List expanded statuses of zones in area
-  parameters:
-    - name: areaId
-      in: path
-      required: true
-      schema:
-        type: string
-/area/{areaId}/childarea/areascene/with/explicit/paging:
-  get:
-    operationId: getAreaIDChildAreaAreaSceneWithExplicitPaging
-    tags:
-      - area
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List scenes in child areas (explicit paging)
-  parameters:
-    - name: areaId
-      in: path
-      required: true
-      schema:
-        type: string
-/area/{areaId}/childarea/areascene/with/implicit/paging:
-  get:
-    operationId: getAreaIDChildAreaAreaSceneWithImplicitPaging
-    tags:
-      - area
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List scenes in child areas (implicit paging)
   parameters:
     - name: areaId
       in: path
@@ -484,26 +475,6 @@
             schema:
               $ref: "#/components/schemas/OccupancySettingsCollection"
     summary: List area occupancy settings
-/area/with/explicit/paging:
-  get:
-    operationId: getAreaWithExplicitPaging
-    tags:
-      - area
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List areas (explicit paging)
-/area/with/implicit/paging:
-  get:
-    operationId: getAreaWithImplicitPaging
-    tags:
-      - area
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List areas (implicit paging)
 /area/status:
   get:
     operationId: getAreaStatus

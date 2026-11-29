@@ -34,6 +34,7 @@
     x-leap-event-schema:
       $ref: "#/components/schemas/ZoneStatus"
     summary: List all zone statuses
+    x-leap-pageable: true
 /zone/daylightinggainsettings:
   get:
     operationId: getZoneDaylightingGainSettings

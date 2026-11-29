@@ -117,16 +117,6 @@
       required: true
       schema:
         type: string
-/system/emergencysettings/query:
-  get:
-    operationId: getSystemEmergencySettingsQuery
-    tags:
-      - system
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query emergency settings
 /system/loadshedding/status:
   get:
     operationId: getSystemLoadSheddingStatus

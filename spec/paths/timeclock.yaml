@@ -13,6 +13,7 @@
             schema:
               $ref: "#/components/schemas/Timeclocks"
     summary: List all time clocks
+    x-leap-pageable: true
 /timeclock/status:
   get:
     operationId: getTimeclockStatus
@@ -28,6 +29,7 @@
             schema:
               $ref: "#/components/schemas/TimeclockStatuses"
     summary: List all time clock statuses
+    x-leap-pageable: true
 /timeclock/{timeclockId}:
   get:
     operationId: getTimeclockID
@@ -109,23 +111,3 @@
       required: true
       schema:
         type: string
-/timeclock/with/explicit/paging:
-  get:
-    operationId: getTimeclockWithExplicitPaging
-    tags:
-      - timeclock
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List timeclocks (explicit paging)
-/timeclock/with/implicit/paging:
-  get:
-    operationId: getTimeclockWithImplicitPaging
-    tags:
-      - timeclock
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List timeclocks (implicit paging)

@@ -19,6 +19,12 @@ info:
 
     `x-leap-platforms` lists the platforms known to answer a GET.
 
+    Operations with `x-leap-pageable: true` accept
+    `Header.Paging.MaxResultCount`. The response header then carries
+    `Paging.ContinuationToken` until the last page. A `where` query
+    parameter filters a collection: `?where=Key:value`, strings
+    double-quoted.
+
     Guide: https://alxgmpr.github.io/leap-api/
 
     Not affiliated with Lutron Electronics.

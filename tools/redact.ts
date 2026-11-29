@@ -455,3 +455,21 @@ console.log(
 for (const entry of resolved.slice(EARLY_MANIFEST_ENTRIES)) {
   writeProbeSet(entry);
 }
+
+// The 2026-11-29 paging and where-query probe: one ordered frame log of
+// request/response pairs (Header.Paging walks to the last page, ?where=
+// filters), so like the push logs it is redacted and written directly and
+// never given a captures.json entry. Appended after every other block for
+// the placeholder-numbering reason above.
+const PAGING_FIXTURE = "fixtures/paging.json";
+const PAGING_SOURCE =
+  "/Users/alex/lutron-protocols/data/session-2026-11-29/paging-ra3.json";
+const pagingLog = redactTree(JSON.parse(readFileSync(PAGING_SOURCE, "utf8")));
+writeFileSync(
+  PAGING_FIXTURE,
+  `${JSON.stringify(pagingLog, null, 2)}\n`,
+  "utf8",
+);
+console.log(
+  `${PAGING_FIXTURE}: ${(pagingLog as { frames?: unknown[] }).frames?.length ?? "?"} frames`,
+);

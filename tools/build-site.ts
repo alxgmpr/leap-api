@@ -208,8 +208,14 @@ function operationRows(item: Node, root: string): string {
       (verb === "get" && item["x-leap-subscribable"])
         ? " · Subscribe"
         : "";
+    const paged = op["x-leap-pageable"] ? " · Paged" : "";
+    const where = (op.parameters ?? []).some(
+      (p: Node) => p.in === "query" && p.name === "where",
+    )
+      ? " · where"
+      : "";
     rows.push(
-      `<tr><td>${label}${sub}</td><td>${req ? `body ${typeHtml(req, root)}` : ""}</td><td>${out ? `→ ${out}` : ""}${resEntry && resEntry[0] !== "200" ? ` <span class="eg">${resEntry[0]}</span>` : ""}</td></tr>`,
+      `<tr><td>${label}${sub}${paged}${where}</td><td>${req ? `body ${typeHtml(req, root)}` : ""}</td><td>${out ? `→ ${out}` : ""}${resEntry && resEntry[0] !== "200" ? ` <span class="eg">${resEntry[0]}</span>` : ""}</td></tr>`,
     );
   }
   return rows.length

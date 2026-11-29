@@ -2,23 +2,3 @@
   x-leap-subscribable: true
   x-leap-event-schema:
     $ref: "#/components/schemas/DeviceAvailabilityStatus"
-/deviceavailabilitystatus/with/explicit/paging:
-  get:
-    operationId: getDeviceAvailabilityStatusWithExplicitPaging
-    tags:
-      - deviceavailabilitystatus
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List device availability statuses (explicit paging)
-/deviceavailabilitystatus/with/implicit/paging:
-  get:
-    operationId: getDeviceAvailabilityStatusWithImplicitPaging
-    tags:
-      - deviceavailabilitystatus
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List device availability statuses (implicit paging)

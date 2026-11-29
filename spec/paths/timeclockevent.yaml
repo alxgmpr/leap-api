@@ -13,6 +13,15 @@
             schema:
               $ref: "#/components/schemas/TimeclockEvents"
     summary: List all time clock events
+    x-leap-pageable: true
+    parameters:
+      - name: where
+        in: query
+        required: false
+        description: "Filter as `Key:value`, strings double-quoted. Keys: `ScheduleType`."
+        schema:
+          type: string
+        example: ScheduleType:"DayOfWeek"
 /timeclockevent/{timeclockeventId}:
   delete:
     operationId: deleteTimeclockEventID
@@ -97,46 +106,6 @@
       required: true
       schema:
         type: string
-/timeclockevent/query/with/explicit/paging:
-  get:
-    operationId: getTimeclockEventQueryWithExplicitPaging
-    tags:
-      - timeclockevent
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query timeclock events (explicit paging)
-/timeclockevent/query/with/implicit/paging:
-  get:
-    operationId: getTimeclockEventQueryWithImplicitPaging
-    tags:
-      - timeclockevent
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query timeclock events (implicit paging)
-/timeclockevent/with/explicit/paging:
-  get:
-    operationId: getTimeclockEventWithExplicitPaging
-    tags:
-      - timeclockevent
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List timeclock events (explicit paging)
-/timeclockevent/with/implicit/paging:
-  get:
-    operationId: getTimeclockEventWithImplicitPaging
-    tags:
-      - timeclockevent
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List timeclock events (implicit paging)
 /timeclockevent/status:
   get:
     operationId: getTimeclockEventStatus

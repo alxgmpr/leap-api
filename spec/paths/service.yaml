@@ -27,6 +27,14 @@
             schema:
               $ref: "#/components/schemas/Services"
     summary: List all services
+    parameters:
+      - name: where
+        in: query
+        required: false
+        description: "Filter as `Key:value`, strings double-quoted. Keys: `Type`."
+        schema:
+          type: string
+        example: Type:"BACnet"
 /service/alexa:
   get:
     operationId: getServiceAlexa
@@ -177,16 +185,6 @@
       required: true
       schema:
         type: string
-/service/bacnetnetworksettings/query:
-  get:
-    operationId: getServiceBACnetNetworkSettingsQuery
-    tags:
-      - service
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query BACnet network settings
 /service/bacnetsettings:
   get:
     operationId: getServiceBACnetSettings
@@ -488,16 +486,6 @@
       "200":
         description: Success
     summary: Update OpenADR credentials
-/service/query:
-  get:
-    operationId: getServiceQuery
-    tags:
-      - service
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query services
 /service/sonos:
   get:
     operationId: getServiceSonos

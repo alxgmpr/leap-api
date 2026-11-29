@@ -84,6 +84,7 @@
             schema:
               $ref: "#/components/schemas/LinkNodesExpanded"
     summary: List expanded link nodes associated with link
+    x-leap-pageable: true
   parameters:
     - name: linkId
       in: path
@@ -172,70 +173,6 @@
             schema:
               $ref: "#/components/schemas/LinkStatus"
     summary: Update link status
-  parameters:
-    - name: linkId
-      in: path
-      required: true
-      schema:
-        type: string
-/link/{linkId}/associatedlinknodeexpandedquerystringwithexplicitpaging:
-  get:
-    operationId: getLinkIDAssociatedLinkNodeExpandedQueryStringWithExplicitPaging
-    tags:
-      - link
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query expanded link nodes on link (explicit paging)
-  parameters:
-    - name: linkId
-      in: path
-      required: true
-      schema:
-        type: string
-/link/{linkId}/associatedlinknodeexpandedquerystringwithimplicitpaging:
-  get:
-    operationId: getLinkIDAssociatedLinkNodeExpandedQueryStringWithImplicitPaging
-    tags:
-      - link
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query expanded link nodes on link (implicit paging)
-  parameters:
-    - name: linkId
-      in: path
-      required: true
-      schema:
-        type: string
-/link/{linkId}/associatedlinknodeexpandedwithexplicitpaging:
-  get:
-    operationId: getLinkIDAssociatedLinkNodeExpandedWithExplicitPaging
-    tags:
-      - link
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List expanded link nodes on link (explicit paging)
-  parameters:
-    - name: linkId
-      in: path
-      required: true
-      schema:
-        type: string
-/link/{linkId}/associatedlinknodeexpandedwithimplicitpaging:
-  get:
-    operationId: getLinkIDAssociatedLinkNodeExpandedWithImplicitPaging
-    tags:
-      - link
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: List expanded link nodes on link (implicit paging)
   parameters:
     - name: linkId
       in: path

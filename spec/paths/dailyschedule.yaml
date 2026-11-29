@@ -33,13 +33,3 @@
       required: true
       schema:
         type: string
-/dailyschedule/query:
-  get:
-    operationId: getDailyScheduleQuery
-    tags:
-      - dailyschedule
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query daily schedules

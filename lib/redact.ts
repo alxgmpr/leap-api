@@ -63,6 +63,9 @@ const SENSITIVE_STRING_KEYS = new Set([
   "XID",
   "NetworkMasterKey",
   "ExtendedPANID",
+  // Opaque paging cursor. Not a secret, but secret-shaped: redacted to a
+  // stable token so a response's cursor still matches the next request's.
+  "ContinuationToken",
 ]);
 
 /**
@@ -88,6 +91,8 @@ function kindForKey(key: string): string {
       return "panid";
     case "JWT":
       return "jwt";
+    case "ContinuationToken":
+      return "token";
     case "Text":
       return "text";
     case "TimeZone":
@@ -160,7 +165,13 @@ export function redactValue(value: unknown): unknown {
   for (const [re, kind] of PATTERNS) {
     if (re.test(value)) return placeholder(kind, value);
   }
-  return value;
+  // An XID can also sit inside a string: a resource addressed by XID has an
+  // href like `/rentablespace/xid:<XID>`. Same pool as the `XID` key, so the
+  // href and the object's own `XID` field share one token.
+  return value.replace(
+    /xid:([A-Za-z0-9_-]+)/g,
+    (_, xid: string) => `xid:${placeholder("xid", xid)}`,
+  );
 }
 
 /** Recursively redact a parsed JSON tree, preserving its exact structure. */

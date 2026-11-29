@@ -204,6 +204,32 @@ Caseta extras:
   Dedupe if you watch both.
 - `/device/status/deviceheard` pushes when a new device joins.
 
+## Paging and filters
+
+Paged collections (marked in the reference) take a page size in the
+request header:
+
+```json
+{"CommuniqueType":"ReadRequest","Header":{"Url":"/zone/status","Paging":{"MaxResultCount":10}}}
+```
+
+The response header carries `"Paging":{"ContinuationToken":"..."}`. Send
+the token back in the same place, beside `MaxResultCount`, for the next
+page. The last page has no token, or answers `204` when the count divides
+evenly. A page can hold fewer items than asked for. Without `Paging`, the
+whole collection comes back.
+
+Some collections filter with a `where` query string, `Key:value`. String
+values are double-quoted, numbers are bare:
+
+- `/device?where=SerialNumber:90817263`
+- `/device/status?where=Device.href:"/device/1"`
+- `/timeclockevent?where=ScheduleType:"DayOfWeek"`
+- `/service?where=Type:"BACnet"`
+
+An unsupported key answers `400` with `<Key> is not a supported query.`.
+A malformed one answers `400` `Unable to parse URL`.
+
 ## Create, update, delete
 
 - `CreateRequest` → `201 Created`, body is the created object

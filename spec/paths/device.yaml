@@ -30,6 +30,14 @@
     x-leap-event-schema:
       $ref: "#/components/schemas/Device"
     summary: List all devices
+    parameters:
+      - name: where
+        in: query
+        required: false
+        description: "Filter as `Key:value`, strings double-quoted. Keys: `SerialNumber`."
+        schema:
+          type: string
+        example: SerialNumber:90817263
 /device/status:
   get:
     operationId: getDeviceStatus
@@ -48,6 +56,14 @@
     x-leap-event-schema:
       $ref: "#/components/schemas/DeviceStatus"
     summary: List all device statuses
+    parameters:
+      - name: where
+        in: query
+        required: false
+        description: "Filter as `Key:value`, strings double-quoted. Keys: `Device.href`."
+        schema:
+          type: string
+        example: Device.href:"/device/1"
 /device/status/deviceheard:
   x-leap-subscribable: true
   x-leap-event-schema:
@@ -358,13 +374,3 @@
       required: true
       schema:
         type: string
-/device/query:
-  get:
-    operationId: getDeviceQuery
-    tags:
-      - device
-    x-leap-communique-type: ReadRequest
-    responses:
-      "200":
-        description: Success
-    summary: Query devices

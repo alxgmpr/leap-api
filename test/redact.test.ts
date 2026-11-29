@@ -253,6 +253,17 @@ describe("redactTree", () => {
   });
 });
 
+describe("redactTree — XID inside an href", () => {
+  test("shares the XID key's token", () => {
+    const out = redactTree({
+      XID: "zzTestXidValue-0001",
+      href: "/rentablespace/xid:zzTestXidValue-0001",
+    });
+    assert.match(out.XID, /^<xid-\d+>$/);
+    assert.equal(out.href, `/rentablespace/xid:${out.XID}`);
+  });
+});
+
 describe("redactValue — email catch-all", () => {
   test("redacts an email-shaped string regardless of key", () => {
     const out = String(redactValue("someone@example.com"));
