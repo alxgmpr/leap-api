@@ -1,6 +1,9 @@
 type: string
 enum:
   - CCO
+  - Delay
   - Dimmed
+  - Fade
   - FanSpeed
+  - OnOff
   - Switched

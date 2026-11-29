@@ -28,7 +28,13 @@ for (const [, items] of readDir("spec/paths")) Object.assign(doc.paths, items);
 
 // x-leap-platforms on each GET: the platforms that answered it 200 OK.
 const PROBES = {
-  ra3: ["ra3", "spec-read", "sweep-read", "spec-read-indoubt"],
+  ra3: [
+    "ra3",
+    "spec-read",
+    "sweep-read",
+    "spec-read-indoubt",
+    "spec-read-expanded",
+  ],
   caseta: [
     "caseta",
     "spec-read-caseta",

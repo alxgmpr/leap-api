@@ -16,5 +16,9 @@
   {
     "label": "spec-read-caseta-configured",
     "to": "fixtures/spec-read-caseta-configured.json"
+  },
+  {
+    "label": "spec-read-ra3-expanded",
+    "to": "fixtures/spec-read-expanded.json"
   }
 ]

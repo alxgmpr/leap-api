@@ -32,5 +32,3 @@ properties:
     $ref: "#/components/schemas/DualSetPointHVACStatus"
   ZoneLockState:
     $ref: "#/components/schemas/ZoneLockState"
-required:
-  - StatusAccuracy

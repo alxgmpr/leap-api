@@ -316,10 +316,21 @@ for (const entry of manifest) {
 
 mkdirSync("fixtures", { recursive: true });
 
-for (const { probes, to } of resolved) {
+// Manifest entries past this index are redacted LAST, after every frame-log
+// block below, for the placeholder-numbering reason the push-experiments
+// block spells out: a corpus redacted before the frame logs that allocates a
+// fresh name or xid renumbers them. The first nine entries keep the position
+// they were published from; append new corpora to the manifest.
+const EARLY_MANIFEST_ENTRIES = 9;
+
+function writeProbeSet({ probes, to }: { to: string; probes: ProbeSet }) {
   const redacted = redactTree(probes);
   writeFileSync(to, `${JSON.stringify(redacted, null, 2)}\n`, "utf8");
   console.log(`${to}: ${Object.keys(redacted as object).length} paths`);
+}
+
+for (const entry of resolved.slice(0, EARLY_MANIFEST_ENTRIES)) {
+  writeProbeSet(entry);
 }
 
 // Subscribe log and late-frames evidence: ordered-frame arrays, not
@@ -438,3 +449,9 @@ console.log(
     )
     .join(", ")}`,
 );
+
+// Manifest entries appended after the frame logs existed (see
+// EARLY_MANIFEST_ENTRIES above).
+for (const entry of resolved.slice(EARLY_MANIFEST_ENTRIES)) {
+  writeProbeSet(entry);
+}

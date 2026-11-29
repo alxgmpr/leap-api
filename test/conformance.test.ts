@@ -241,7 +241,14 @@ addFormats(ajv);
 // path or schema authored. Its new ground is the button family:
 // `/button/{buttonId}`, `/buttongroup/{buttongroupId}` and
 // `/buttongroup/{buttongroupId}/button`, which a bare bridge cannot answer.
-const EXPECTED_MATCHED_CASES = 1041;
+//
+// 1325 (2026-11-29): the id-expanded RA3 corpus, `spec-read-expanded.json`
+// -- 1322 GETs on firmware 03.251, ids harvested live and re-planned until
+// no new URL appeared. +284. It falsified two assertions: `ZoneStatus`
+// arrives without `StatusAccuracy` on 03.251 (no longer required), and
+// `Zone.AvailableControlTypes` lists `OnOff`, `Fade` and `Delay` beside
+// `Dimmed` (added to `ZoneType`, the firmware's item type for that field).
+const EXPECTED_MATCHED_CASES = 1325;
 let matchedCases = 0;
 
 /** The 200-response schema ref for a path, if the spec declares one. */
