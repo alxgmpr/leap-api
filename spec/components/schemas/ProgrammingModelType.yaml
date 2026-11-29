@@ -6,3 +6,4 @@ enum:
   - SingleSceneRaiseProgrammingModel
   - DualActionProgrammingModel
   - SimpleConditionalProgrammingModel
+  - AdvancedConditionalProgrammingModel

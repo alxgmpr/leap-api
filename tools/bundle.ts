@@ -34,6 +34,7 @@ const PROBES = {
     "sweep-read",
     "spec-read-indoubt",
     "spec-read-expanded",
+    "spec-read-presets",
   ],
   caseta: [
     "caseta",

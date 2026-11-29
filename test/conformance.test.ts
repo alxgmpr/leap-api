@@ -248,7 +248,13 @@ addFormats(ajv);
 // arrives without `StatusAccuracy` on 03.251 (no longer required), and
 // `Zone.AvailableControlTypes` lists `OnOff`, `Fade` and `Delay` beside
 // `Dimmed` (added to `ZoneType`, the firmware's item type for that field).
-const EXPECTED_MATCHED_CASES = 1325;
+//
+// 1763 (2026-11-29): the RA3 preset walk, `spec-read-presets.json` -- 5676
+// GETs on 03.251 following device button groups -> programming models ->
+// presets -> every per-type assignment route, ids uncapped. +438. It
+// falsified one enum: `ProgrammingModelType` gains
+// `AdvancedConditionalProgrammingModel`.
+const EXPECTED_MATCHED_CASES = 1763;
 let matchedCases = 0;
 
 /** The 200-response schema ref for a path, if the spec declares one. */

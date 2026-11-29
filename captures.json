@@ -20,5 +20,9 @@
   {
     "label": "spec-read-ra3-expanded",
     "to": "fixtures/spec-read-expanded.json"
+  },
+  {
+    "label": "spec-read-ra3-presets",
+    "to": "fixtures/spec-read-presets.json"
   }
 ]
