@@ -34,6 +34,9 @@
             schema:
               $ref: "#/components/schemas/LEDStatus"
     summary: Get LED status
+    x-leap-subscribable: true
+    x-leap-event-schema:
+      $ref: "#/components/schemas/LEDStatus"
   put:
     operationId: updateLedIDStatus
     tags:

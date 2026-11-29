@@ -8,6 +8,7 @@
       "200":
         description: Success
     summary: List temperature sensor statuses
+    x-leap-subscribable: true
 /temperaturesensor:
   get:
     operationId: getTemperatureSensor

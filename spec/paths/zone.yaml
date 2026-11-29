@@ -12,9 +12,6 @@
           application/json:
             schema:
               $ref: "#/components/schemas/Zones"
-    x-leap-subscribable: true
-    x-leap-event-schema:
-      $ref: "#/components/schemas/Zone"
     summary: List all zones
 /zone/status:
   get:
@@ -59,9 +56,6 @@
           application/json:
             schema:
               $ref: "#/components/schemas/Zone"
-    x-leap-subscribable: true
-    x-leap-event-schema:
-      $ref: "#/components/schemas/Zone"
     summary: Read zone
   put:
     operationId: updateZoneID
@@ -238,9 +232,6 @@
           application/json:
             schema:
               $ref: "#/components/schemas/ZoneStatus"
-    x-leap-subscribable: true
-    x-leap-event-schema:
-      $ref: "#/components/schemas/ZoneStatus"
     summary: Get zone status
   put:
     operationId: updateZoneIDStatus

@@ -30,6 +30,9 @@
               $ref: "#/components/schemas/TimeclockStatuses"
     summary: List all time clock statuses
     x-leap-pageable: true
+    x-leap-subscribable: true
+    x-leap-event-schema:
+      $ref: "#/components/schemas/TimeclockStatuses"
 /timeclock/{timeclockId}:
   get:
     operationId: getTimeclockID

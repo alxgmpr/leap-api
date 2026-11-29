@@ -26,9 +26,6 @@
           application/json:
             schema:
               $ref: "#/components/schemas/Devices"
-    x-leap-subscribable: true
-    x-leap-event-schema:
-      $ref: "#/components/schemas/Device"
     summary: List all devices
     parameters:
       - name: where

@@ -183,6 +183,10 @@ the processor pushes a frame whenever the resource changes:
   reply.
 - **Subscriptions die with the connection.** Re-subscribe after reconnecting,
   and fail any requests that were in flight.
+- **Subscribe to collections, not single zones.** On RA3, `/zone/{id}/status`
+  answers `405`. Watch `/zone/status` or `/area/{id}/status` instead.
+- A `204` subscribe response is still a subscription, just with nothing to
+  report yet.
 
 Useful subscriptions:
 

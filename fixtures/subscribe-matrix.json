@@ -1,0 +1,1304 @@
+{
+  "/alias": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/alloccupancygroups": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/allpresetassignmentsforpresetashref": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/allserverdefinitions": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/daylightinggainsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/occupancysensorsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/occupancysettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/status": {
+    "status": "200 OK"
+  },
+  "/area/loadshedding": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/relation": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/button": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/buttongroup": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/clientsetting": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/contact": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/controlstation": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/countdowntimer": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/curve": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/dailyevent": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/dailyschedule": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/daliemergencytestgroup": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/daylightinggaingroup/daylightinggainsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/daylightsensor/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/status": {
+    "status": "204 NoContent"
+  },
+  "/device/status/deviceheard": {
+    "status": "204 NoContent"
+  },
+  "/deviceavailabilitystatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/devicebatterystatusstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/emergency/status": {
+    "status": "204 NoContent"
+  },
+  "/emergency": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/facade": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/fadesettings": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/firmwareupdatesession": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/legacyserverstatusping": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/link": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/listdaynightmodes": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/listnaturalshows": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/loadcontrollerstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/login": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/natlightoptaffectedresource": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/occupancyaggregationrules": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/occupancyaggregator": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/occupancygroup": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/occupancygroup/status": {
+    "status": "204 NoContent"
+  },
+  "/occupancysensor/status": {
+    "status": "204 NoContent"
+  },
+  "/occupancysensor": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/occupancysensor/occupancysensorsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/operationstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/presetassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/presetassignment/deprecated": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/profilesession": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/programmingmodel": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/project": {
+    "status": "200 OK"
+  },
+  "/project/contact": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/project/contactinfo": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/project/masterdevicelist/deviceexpandedstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/project/masterdevicelist/devices": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/project/masterdevicelist": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/project/timeclockeventrules": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/rentablespacestatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/rootarea": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/sequence": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/server": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/server/ipl": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/server/leap/integrator/pairing": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/server/leap/pairing": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/server/status/ping": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/alexa": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/alexadatasummary": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/bacnet": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/bacnetinstances": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/bacnetnetworksettings": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/bacnetsettings": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/googlehome": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/googlehomedatasummary": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/homekit": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/homekitdatasummary": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/ketra": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This resource does not exist"
+    }
+  },
+  "/service/ifttt": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/iftttdatasummary": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/openadr": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /service/openadr"
+    }
+  },
+  "/service/openadrconnection": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/openadrconnectionstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/openadr/credentials": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/sonos": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/sonosaccounthousehold": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/sonoshousehold": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/sonosstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/servicealexaconfigalias": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/servicehomekitconfigassociatedshadegroup": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/servicehomekitconfigassociatedzone": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/servicentpserver": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/shadegroup/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/shadegroup": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system/away": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system/action": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system/emergencysettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system/loadshedding/status": {
+    "status": "200 OK"
+  },
+  "/system/loadsheddinggoal": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system/naturallightoptimization": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system/naturallightoptimization/status": {
+    "status": "204 NoContent"
+  },
+  "/system/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/system/loadshedding": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/systemuser": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/temperaturesensor/status": {
+    "status": "204 NoContent"
+  },
+  "/temperaturesensor": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/thirdpartydevice": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclock": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclock/status": {
+    "status": "200 OK"
+  },
+  "/timeclockevent": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclockevent/status": {
+    "status": "200 OK"
+  },
+  "/v2operationstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/virtualbutton": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/virtualbutton/summary": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/weeklyschedule": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/status": {
+    "status": "200 OK"
+  },
+  "/zone/daylightinggainsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/occupancysettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/tuningsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zonetypegroup": {
+    "status": "204 NoContent"
+  },
+  "/zonetypegroup/occupancysettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3": {
+    "status": "200 OK"
+  },
+  "/area/3/areascene": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/childarea/areascene": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/associatedcontrolstation": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/associateddevice": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/associatedzone": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/associatedzone/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/associatedzone/status/expanded": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/childarea/summary": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/daylightinggainsettings": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /area/3/daylightinggainsettings"
+    }
+  },
+  "/area/3/loadshedding": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /area/3/loadshedding"
+    }
+  },
+  "/area/3/occupancygroups": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/occupancysensorsettings": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /area/3/occupancysensorsettings"
+    }
+  },
+  "/area/3/occupancysettings": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /area/3/occupancysettings"
+    }
+  },
+  "/area/3/relation": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/status": {
+    "status": "200 OK"
+  },
+  "/area/3/summary": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/area/3/vbutton": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/areascene/916": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/button/494": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/buttongroup/493": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/buttongroup/493/affectedzone": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /buttongroup/493/affectedzone"
+    }
+  },
+  "/buttongroup/493/button": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/controlstation/481": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/controlstation/481/device/ledstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/controlstation/481/query": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/deprecated/preset/36/presetassignment": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435": {
+    "status": "200 OK"
+  },
+  "/device/435/buttongroup": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/buttongroup/expanded": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/cci": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/ledsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/linknode/438": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/linknode/438/sentby": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /device/435/linknode/438/sentby"
+    }
+  },
+  "/device/435/logger": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/loggerstatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/query": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/repeatabledevicerules": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /device/435/repeatabledevicerules"
+    }
+  },
+  "/device/435/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/temperaturesensors": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/device/435/zonecontrollers": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/firmwareimage/561": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/led/490": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/led/490/status": {
+    "status": "200 OK"
+  },
+  "/link/439": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/link/439/associatedlinknode": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/link/439/associatedlinknode/expanded": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/link/439/memberinfostatus": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/link/439/status": {
+    "status": "200 OK"
+  },
+  "/link/439/associatedlinknodes": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/load/519": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/loadcontroller/486": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/loadcontroller/486/status": {
+    "status": "200 OK"
+  },
+  "/loadcontroller/486/tuningsettings": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/networkinterface/1": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/networkinterface/1/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/areasceneassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/ccolevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/colortuninglevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/dimmedlevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/fanspeedassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/favoritecycleassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/nexttrackassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/occupancysensorsettingsassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/occupancysettingsassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/pauseassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/playpausetoggleassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/raiselowerassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/receptaclelevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/shadelevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/shadelevelwithtiltassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/shadelevelwithtiltwhenclosedassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/sonosplayassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/spectrumtuninglevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/startemergencyassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/startsequenceassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/stopemergencyassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/switchedlevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/tiltassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/warmdimassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/preset/36/whitetuninglevelassignment": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/programmingmodel/656": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/programmingmodel/656/preset": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/alexadatasummary/zone/518": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/googlehomedatasummary/zone/518": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/service/iftttdatasummary/zone/518": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclock/4": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclock/4/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclock/4/timeclockevent": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclockevent/651": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/timeclockevent/651/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/518": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/518/associatedloadcontroller": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/518/countdowntimer": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/518/daylightinggainsettings": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /zone/518/daylightinggainsettings"
+    }
+  },
+  "/zone/518/status/expanded": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/518/naturalshows": {
+    "status": "400 BadRequest",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/518/occupancysettings": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /zone/518/occupancysettings"
+    }
+  },
+  "/zone/518/phasesettings": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /zone/518/phasesettings"
+    }
+  },
+  "/zone/518/status": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  },
+  "/zone/518/tuningsettings": {
+    "status": "404 NotFound",
+    "body": {
+      "Message": "This resource does not exist : /zone/518/tuningsettings"
+    }
+  },
+  "/zone/518/zonescene": {
+    "status": "405 MethodNotAllowed",
+    "body": {
+      "Message": "This request is not supported"
+    }
+  }
+}

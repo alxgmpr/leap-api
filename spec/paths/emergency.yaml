@@ -8,6 +8,7 @@
       "200":
         description: Success
     summary: Get emergency status
+    x-leap-subscribable: true
 /emergency:
   get:
     operationId: getEmergency

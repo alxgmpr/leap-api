@@ -473,3 +473,22 @@ writeFileSync(
 console.log(
   `${PAGING_FIXTURE}: ${(pagingLog as { frames?: unknown[] }).frames?.length ?? "?"} frames`,
 );
+
+// The 2026-11-29 subscribe accept matrix: SubscribeRequest to every spec
+// path (one live id each) on the RA3, `{url: {status, body?}}` with bodies
+// kept only on refusals. Not a read corpus, so it stays out of captures.json
+// (conformance would read it as GET evidence). Appended last, as above.
+const SUBSCRIBE_FIXTURE = "fixtures/subscribe-matrix.json";
+const SUBSCRIBE_SOURCE =
+  "/Users/alex/lutron-protocols/data/session-2026-11-29/subscribe-ra3.json";
+const subscribeMatrix = redactTree(
+  JSON.parse(readFileSync(SUBSCRIBE_SOURCE, "utf8")),
+);
+writeFileSync(
+  SUBSCRIBE_FIXTURE,
+  `${JSON.stringify(subscribeMatrix, null, 2)}\n`,
+  "utf8",
+);
+console.log(
+  `${SUBSCRIBE_FIXTURE}: ${Object.keys(subscribeMatrix as object).length} urls`,
+);

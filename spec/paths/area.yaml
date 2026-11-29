@@ -12,9 +12,6 @@
           application/json:
             schema:
               $ref: "#/components/schemas/Areas"
-    x-leap-subscribable: true
-    x-leap-event-schema:
-      $ref: "#/components/schemas/Area"
     summary: List all areas
     x-leap-pageable: true
   post:

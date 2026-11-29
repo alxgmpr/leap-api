@@ -42,6 +42,9 @@
             schema:
               $ref: "#/components/schemas/OccupancyGroupStatuses"
     summary: List all occupancy group statuses
+    x-leap-subscribable: true
+    x-leap-event-schema:
+      $ref: "#/components/schemas/OccupancyGroupStatuses"
 /occupancygroup/{occupancygroupId}:
   get:
     operationId: getOccupancyGroupID

@@ -26,9 +26,6 @@
           application/json:
             schema:
               $ref: "#/components/schemas/VirtualButtons"
-    x-leap-subscribable: true
-    x-leap-event-schema:
-      $ref: "#/components/schemas/VirtualButton"
     summary: List all virtual buttons
 /virtualbutton/{virtualbuttonId}:
   get:
