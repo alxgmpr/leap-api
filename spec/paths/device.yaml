@@ -31,7 +31,7 @@
       - name: where
         in: query
         required: false
-        description: "Filter as `Key:value`, strings double-quoted. Keys: `SerialNumber`."
+        description: "Filter as `Key:value`, strings double-quoted. Keys: `SerialNumber`, `IsThisDevice` (true is the processor itself). On RA3 a bare `/device` answers 204; `IsThisDevice:false` lists the other devices."
         schema:
           type: string
         example: SerialNumber:90817263

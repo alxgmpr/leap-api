@@ -227,6 +227,8 @@ Some collections filter with a `where` query string, `Key:value`. String
 values are double-quoted, numbers are bare:
 
 - `/device?where=SerialNumber:90817263`
+- `/device?where=IsThisDevice:true` (the processor itself; `false` lists
+  every other device, even where a bare `/device` answers `204`)
 - `/device/status?where=Device.href:"/device/1"`
 - `/timeclockevent?where=ScheduleType:"DayOfWeek"`
 - `/service?where=Type:"BACnet"`

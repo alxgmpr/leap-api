@@ -48,3 +48,12 @@
       required: true
       schema:
         type: string
+/button/{buttonId}/status/event:
+  x-leap-subscribable: true
+  summary: Button press and release events
+  parameters:
+    - name: buttonId
+      in: path
+      required: true
+      schema:
+        type: string

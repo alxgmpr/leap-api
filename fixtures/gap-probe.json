@@ -1,0 +1,3787 @@
+{
+  "host": "<host>",
+  "frames": [
+    {
+      "check": 1,
+      "type": "ReadRequest",
+      "url": "/device?where=IsThisDevice:true",
+      "response": {
+        "header": {
+          "MessageBodyType": "MultipleDeviceDefinition",
+          "StatusCode": "200 OK",
+          "Url": "/device?where=IsThisDevice:true"
+        },
+        "body": {
+          "Devices": [
+            {
+              "Name": "<name-199>",
+              "DeviceType": "HWQSProcessor",
+              "AssociatedArea": {
+                "href": "/area/32"
+              },
+              "href": "/device/435",
+              "SerialNumber": 0,
+              "NetworkInterfaces": [
+                {
+                  "MACAddress": "<mac-1>"
+                }
+              ],
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "DualRadioProcResidential",
+              "OwnedLinks": [
+                {
+                  "href": "/link/439",
+                  "LinkType": "RF"
+                },
+                {
+                  "href": "/link/437",
+                  "LinkType": "ClearConnectTypeX"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/435/linknode/438"
+                },
+                {
+                  "href": "/device/435/linknode/436"
+                }
+              ],
+              "FirmwareImage": {
+                "Firmware": {
+                  "DisplayName": "26.07.40f000"
+                },
+                "Installed": {
+                  "Year": 2026,
+                  "Month": 11,
+                  "Day": 10,
+                  "Hour": 17,
+                  "Minute": 12,
+                  "Second": 54,
+                  "Utc": "-7:00:00"
+                }
+              },
+              "DeviceFirmwarePackage": {
+                "Package": {
+                  "DisplayName": "002.025.037r000"
+                }
+              },
+              "Databases": [
+                {
+                  "href": "/database/@Project",
+                  "Type": "Project"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "8180101"
+              },
+              "AddressedState": "Addressed",
+              "IsThisDevice": true,
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": 1,
+      "type": "ReadRequest",
+      "url": "/device?where=IsThisDevice:false",
+      "response": {
+        "header": {
+          "MessageBodyType": "MultipleDeviceDefinition",
+          "StatusCode": "200 OK",
+          "Url": "/device?where=IsThisDevice:false"
+        },
+        "body": {
+          "Devices": [
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSWallMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/1208"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5419",
+                "XID": "<xid-85>"
+              },
+              "href": "/device/5421",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OWLB-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/5421/linknode/5430"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "Pico4Button",
+              "AssociatedArea": {
+                "href": "/area/912"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1018",
+                "XID": "<xid-6>"
+              },
+              "href": "/device/1020",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "PJ2-4B-XXX-L01",
+              "LinkNodes": [
+                {
+                  "href": "/device/1020/linknode/1022"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "1070201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1208"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1494",
+                "XID": "<xid-12>"
+              },
+              "href": "/device/1496",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1512"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1496/linknode/1498"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1496",
+                "Device": {
+                  "href": "/device/1496"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1892",
+                "XID": "<xid-14>"
+              },
+              "href": "/device/1894",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN4B-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1931"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1894/linknode/1986"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1894",
+                "Device": {
+                  "href": "/device/1894"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2382",
+                "XID": "<xid-10>"
+              },
+              "href": "/device/2384",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN3RL-XX",
+              "LinkNodes": [
+                {
+                  "href": "/device/2384/linknode/2386"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2384",
+                "Device": {
+                  "href": "/device/2384"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "MaestroSwitch",
+              "AssociatedArea": {
+                "href": "/area/1292"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/8890",
+                "XID": "<xid-110>"
+              },
+              "href": "/device/8907",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQRD-8ANS",
+              "LocalZones": [
+                {
+                  "href": "/zone/6730"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/8907/linknode/8909"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/8907",
+                "Device": {
+                  "href": "/device/8907"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCA",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.021.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4200101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "MaestroSwitch",
+              "AssociatedArea": {
+                "href": "/area/1244"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/12695",
+                "XID": "<xid-92>"
+              },
+              "href": "/device/9138",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQRD-8S-DV",
+              "LocalZones": [
+                {
+                  "href": "/zone/6570"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/9138/linknode/9417"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/9138",
+                "Device": {
+                  "href": "/device/9138"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4210101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1328"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/10522",
+                "XID": "<xid-114>"
+              },
+              "href": "/device/10524",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3LD",
+              "LocalZones": [
+                {
+                  "href": "/zone/10508"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/10524/linknode/10526"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/10524",
+                "Device": {
+                  "href": "/device/10524"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4220201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1304"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2136",
+                "XID": "<xid-9>"
+              },
+              "href": "/device/2165",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN3RL-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/2202"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2165/linknode/2167"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2165",
+                "Device": {
+                  "href": "/device/2165"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2382",
+                "XID": "<xid-10>"
+              },
+              "href": "/device/2432",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/2448"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2432/linknode/2434"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2432",
+                "Device": {
+                  "href": "/device/2432"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/32"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/3645",
+                "XID": "<xid-11>"
+              },
+              "href": "/device/3647",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/3663"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/3647/linknode/3649"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/3647",
+                "Device": {
+                  "href": "/device/3647"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5835",
+                "XID": "<xid-107>"
+              },
+              "href": "/device/4888",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3LD",
+              "LocalZones": [
+                {
+                  "href": "/zone/4042"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/4888/linknode/4890"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/4888",
+                "Device": {
+                  "href": "/device/4888"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4220201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1352"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5745",
+                "XID": "<xid-120>"
+              },
+              "href": "/device/5747",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/5763"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/5747/linknode/5749"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/5747",
+                "Device": {
+                  "href": "/device/5747"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1268"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/11510",
+                "XID": "<xid-117>"
+              },
+              "href": "/device/11512",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/11346"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/11512/linknode/11514"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/11512",
+                "Device": {
+                  "href": "/device/11512"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1208"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1494",
+                "XID": "<xid-12>"
+              },
+              "href": "/device/1557",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN4B-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1594"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1557/linknode/1604"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1557",
+                "Device": {
+                  "href": "/device/1557"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/13719"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/13731",
+                "XID": "<xid-119>"
+              },
+              "href": "/device/2001",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/2017"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2001/linknode/2003"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2001",
+                "Device": {
+                  "href": "/device/2001"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "Pico2Button",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4112",
+                "XID": "<xid-112>"
+              },
+              "href": "/device/4114",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "PJ2-2B-XXX-P02",
+              "LinkNodes": [
+                {
+                  "href": "/device/4114/linknode/4116"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "1070201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "Pico3ButtonRaiseLower",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4112",
+                "XID": "<xid-112>"
+              },
+              "href": "/device/4128",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "PJ2-3BRL-XXX-L01",
+              "LinkNodes": [
+                {
+                  "href": "/device/4128/linknode/4130"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "1070201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1208"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/11127",
+                "XID": "<xid-86>"
+              },
+              "href": "/device/11129",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3LD",
+              "LocalZones": [
+                {
+                  "href": "/zone/11113"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/11129/linknode/11131"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/11129",
+                "Device": {
+                  "href": "/device/11129"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4220201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/13106",
+                "XID": "<xid-108>"
+              },
+              "href": "/device/13108",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3PD-1",
+              "LocalZones": [
+                {
+                  "href": "/zone/13008"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/13108/linknode/13110"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/13108",
+                "Device": {
+                  "href": "/device/13108"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4240201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1220"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1727",
+                "XID": "<xid-4>"
+              },
+              "href": "/device/1729",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3PD-1",
+              "LocalZones": [
+                {
+                  "href": "/zone/1743"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1729/linknode/1731"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1729",
+                "Device": {
+                  "href": "/device/1729"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4240101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataKeypad",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2655",
+                "XID": "<xid-21>"
+              },
+              "href": "/device/2657",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-W4B-XX",
+              "LinkNodes": [
+                {
+                  "href": "/device/2657/linknode/2692"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2657",
+                "Device": {
+                  "href": "/device/2657"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1270101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/912"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/3987",
+                "XID": "<xid-80>"
+              },
+              "href": "/device/3989",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/4005"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/3989/linknode/3991"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/3989",
+                "Device": {
+                  "href": "/device/3989"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataSwitch",
+              "AssociatedArea": {
+                "href": "/area/1352"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5745",
+                "XID": "<xid-120>"
+              },
+              "href": "/device/5772",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-8ANS-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/5788"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/5772/linknode/5774"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/5772",
+                "Device": {
+                  "href": "/device/5772"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45f0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1208"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2605",
+                "XID": "<xid-16>"
+              },
+              "href": "/device/2607",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN4B-XX",
+              "LinkNodes": [
+                {
+                  "href": "/device/2607/linknode/11907"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2607",
+                "Device": {
+                  "href": "/device/2607"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PowPakSwitch",
+              "AssociatedArea": {
+                "href": "/area/1220"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4265",
+                "XID": "<xid-87>"
+              },
+              "href": "/device/4267",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LMJ-16R-DV-B",
+              "LocalZones": [
+                {
+                  "href": "/zone/4274"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/4267/linknode/4269"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/4267",
+                "Device": {
+                  "href": "/device/4267"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "16030201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1208"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5036",
+                "XID": "<xid-84>"
+              },
+              "href": "/device/5038",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3PD-1",
+              "LocalZones": [
+                {
+                  "href": "/zone/3978"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/5038/linknode/5040"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/5038",
+                "Device": {
+                  "href": "/device/5038"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4240201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSWallMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/13719"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/8575",
+                "XID": "<xid-101>"
+              },
+              "href": "/device/8498",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OWLB-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/8498/linknode/9037"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSWallMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/32"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/14159",
+                "XID": "<xid-137>"
+              },
+              "href": "/device/10829",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OWLB-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/10829/linknode/10839"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSWallMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/1352"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/13620",
+                "XID": "<xid-106>"
+              },
+              "href": "/device/13622",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OWLB-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/13622/linknode/13641"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/13735"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4621",
+                "XID": "<xid-118>"
+              },
+              "href": "/device/4648",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/4664"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/4648/linknode/4650"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/4648",
+                "Device": {
+                  "href": "/device/4648"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataSwitch",
+              "AssociatedArea": {
+                "href": "/area/1268"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5638",
+                "XID": "<xid-116>"
+              },
+              "href": "/device/5665",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-8ANS-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/5682"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/5665/linknode/5667"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/5665",
+                "Device": {
+                  "href": "/device/5665"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45f0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/912"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/973",
+                "XID": "<xid-3>"
+              },
+              "href": "/device/975",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3LD",
+              "LocalZones": [
+                {
+                  "href": "/zone/988"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/975/linknode/977"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/975",
+                "Device": {
+                  "href": "/device/975"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4220101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1892",
+                "XID": "<xid-14>"
+              },
+              "href": "/device/1940",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1956"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1940/linknode/1942"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1940",
+                "Device": {
+                  "href": "/device/1940"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1328"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2289",
+                "XID": "<xid-19>"
+              },
+              "href": "/device/2291",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/2307"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2291/linknode/2293"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2291",
+                "Device": {
+                  "href": "/device/2291"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSWallMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/1292"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/10809",
+                "XID": "<xid-104>"
+              },
+              "href": "/device/10811",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OWLB-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/10811/linknode/10821"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/912"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1089",
+                "XID": "<xid-23>"
+              },
+              "href": "/device/1091",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN3RL-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1129"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1091/linknode/1093"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1091",
+                "Device": {
+                  "href": "/device/1091"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1304"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2136",
+                "XID": "<xid-9>"
+              },
+              "href": "/device/2138",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/2154"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2138/linknode/2140"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2138",
+                "Device": {
+                  "href": "/device/2138"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "OutdoorPlugInSwitch",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/9991",
+                "XID": "<xid-111>"
+              },
+              "href": "/device/9993",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-15OUT",
+              "LocalZones": [
+                {
+                  "href": "/zone/10000"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/9993/linknode/9995"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/9993",
+                "Device": {
+                  "href": "/device/9993"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4620101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSWallMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/1244"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/13526",
+                "XID": "<xid-93>"
+              },
+              "href": "/device/13528",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OWLB-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/13528/linknode/13561"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1328"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2026",
+                "XID": "<xid-24>"
+              },
+              "href": "/device/2028",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN3RL-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/2065"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2028/linknode/2030"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2028",
+                "Device": {
+                  "href": "/device/2028"
+                },
+                "Contents": [
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1617"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2459",
+                "XID": "<xid-22>"
+              },
+              "href": "/device/2461",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN4B-XX",
+              "LinkNodes": [
+                {
+                  "href": "/device/2461/linknode/2783"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2461",
+                "Device": {
+                  "href": "/device/2461"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PhantomKeypad",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/8278",
+                "XID": "<xid-147>"
+              },
+              "href": "/device/8280",
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "Phantom Keypad",
+              "DeviceClass": {
+                "HexadecimalEncoding": "0"
+              },
+              "AddressedState": "Unaddressed"
+            },
+            {
+              "Name": "<name-7>",
+              "DeviceType": "SunnataFanControl",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1892",
+                "XID": "<xid-14>"
+              },
+              "href": "/device/1965",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-ANF-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1982"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1965/linknode/1967"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1965",
+                "Device": {
+                  "href": "/device/1965"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.015r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.015r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4670101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1352"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4208",
+                "XID": "<xid-115>"
+              },
+              "href": "/device/4210",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN4B-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/4247"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/4210/linknode/11838"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/4210",
+                "Device": {
+                  "href": "/device/4210"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSWallMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/13735"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/13747",
+                "XID": "<xid-113>"
+              },
+              "href": "/device/9044",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OWLB-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/9044/linknode/9099"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1244"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/12617",
+                "XID": "<xid-91>"
+              },
+              "href": "/device/12619",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN3RL-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/6552"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/12619/linknode/12621"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/12619",
+                "Device": {
+                  "href": "/device/12619"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataKeypad",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2074",
+                "XID": "<xid-15>"
+              },
+              "href": "/device/2076",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-W3RL-XX",
+              "LinkNodes": [
+                {
+                  "href": "/device/2076/linknode/2078"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2076",
+                "Device": {
+                  "href": "/device/2076"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1270101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2074",
+                "XID": "<xid-15>"
+              },
+              "href": "/device/2111",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/2127"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2111/linknode/2113"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2111",
+                "Device": {
+                  "href": "/device/2111"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-7>",
+              "DeviceType": "MaestroDimmer",
+              "AssociatedArea": {
+                "href": "/area/1292"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/8890",
+                "XID": "<xid-110>"
+              },
+              "href": "/device/11800",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQRD-6CL",
+              "LocalZones": [
+                {
+                  "href": "/zone/6712"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/11800/linknode/11829"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/11800",
+                "Device": {
+                  "href": "/device/11800"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4360301"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "Pico4Button",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/13050",
+                "XID": "<xid-105>"
+              },
+              "href": "/device/13052",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "PJ2-4B-XXX-L31",
+              "LinkNodes": [
+                {
+                  "href": "/device/13052/linknode/13375"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "1070201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/1232"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1801",
+                "XID": "<xid-13>"
+              },
+              "href": "/device/1803",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN4B-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1840"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1803/linknode/1849"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1803",
+                "Device": {
+                  "href": "/device/1803"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "Pico4Button",
+              "AssociatedArea": {
+                "href": "/area/1208"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4155",
+                "XID": "<xid-83>"
+              },
+              "href": "/device/4157",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "PJ2-4B-XXX-L01",
+              "LinkNodes": [
+                {
+                  "href": "/device/4157/linknode/4159"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "1070201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/13735"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4621",
+                "XID": "<xid-118>"
+              },
+              "href": "/device/4623",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/4639"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/4623/linknode/4625"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/4623",
+                "Device": {
+                  "href": "/device/4623"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/32"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/9426",
+                "XID": "<xid-79>"
+              },
+              "href": "/device/9428",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3LD",
+              "LocalZones": [
+                {
+                  "href": "/zone/546"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/9428/linknode/9430"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/9428",
+                "Device": {
+                  "href": "/device/9428"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4220101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1280"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/10551",
+                "XID": "<xid-109>"
+              },
+              "href": "/device/10553",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3PD-1",
+              "LocalZones": [
+                {
+                  "href": "/zone/10470"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/10553/linknode/10555"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/10553",
+                "Device": {
+                  "href": "/device/10553"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4240201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataHybridKeypad",
+              "AssociatedArea": {
+                "href": "/area/32"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/481",
+                "XID": "<xid-20>"
+              },
+              "href": "/device/483",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-HN3RL-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/518"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/483/linknode/485"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/483",
+                "Device": {
+                  "href": "/device/483"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  },
+                  {
+                    "Type": "LightEngine",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.003r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.003r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1290201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/32"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/559",
+                "XID": "<xid-2>"
+              },
+              "href": "/device/561",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3LD",
+              "LocalZones": [
+                {
+                  "href": "/zone/574"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/561/linknode/563"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/561",
+                "Device": {
+                  "href": "/device/561"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4220101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "Pico4Button",
+              "AssociatedArea": {
+                "href": "/area/32"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/692",
+                "XID": "<xid-5>"
+              },
+              "href": "/device/694",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "PJ2-4B-XXX-L01",
+              "LinkNodes": [
+                {
+                  "href": "/device/694/linknode/696"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "1070201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/912"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5942",
+                "XID": "<xid-82>"
+              },
+              "href": "/device/5944",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3LD",
+              "LocalZones": [
+                {
+                  "href": "/zone/5222"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/5944/linknode/5946"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/5944",
+                "Device": {
+                  "href": "/device/5944"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4220201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PhantomKeypad",
+              "AssociatedArea": {
+                "href": "/area/1232"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/12755",
+                "XID": "<xid-90>"
+              },
+              "href": "/device/12757",
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "Phantom Keypad",
+              "DeviceClass": {
+                "HexadecimalEncoding": "0"
+              },
+              "AddressedState": "Unaddressed"
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PowPakCCO",
+              "AssociatedArea": {
+                "href": "/area/1316"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/2511",
+                "XID": "<xid-7>"
+              },
+              "href": "/device/2513",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LMJ-CCO1-24-B",
+              "LocalZones": [
+                {
+                  "href": "/zone/2520"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/2513/linknode/2515"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/2513",
+                "Device": {
+                  "href": "/device/2513"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "16070401"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "Pico4Button",
+              "AssociatedArea": {
+                "href": "/area/1304"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4178",
+                "XID": "<xid-103>"
+              },
+              "href": "/device/4180",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "PJ2-4B-XXX-L01",
+              "LinkNodes": [
+                {
+                  "href": "/device/4180/linknode/4182"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "1070201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/912"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5837",
+                "XID": "<xid-81>"
+              },
+              "href": "/device/4825",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3PD-1",
+              "LocalZones": [
+                {
+                  "href": "/zone/4901"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/4825/linknode/4827"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/4825",
+                "Device": {
+                  "href": "/device/4825"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4240201"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-6>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1232"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/1801",
+                "XID": "<xid-13>"
+              },
+              "href": "/device/1862",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/1878"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/1862/linknode/1864"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/1862",
+                "Device": {
+                  "href": "/device/1862"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "PlugInDimmer",
+              "AssociatedArea": {
+                "href": "/area/1304"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/3010",
+                "XID": "<xid-8>"
+              },
+              "href": "/device/3012",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HQR-3PD-1",
+              "LocalZones": [
+                {
+                  "href": "/zone/3025"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/3012/linknode/3014"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/3012",
+                "Device": {
+                  "href": "/device/3012"
+                }
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "4240101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataKeypad",
+              "AssociatedArea": {
+                "href": "/area/1220"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/4289",
+                "XID": "<xid-88>"
+              },
+              "href": "/device/4291",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-W4B-XX",
+              "LinkNodes": [
+                {
+                  "href": "/device/4291/linknode/4368"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/4291",
+                "Device": {
+                  "href": "/device/4291"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.014r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.014r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "002.000.005r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "002.000.005r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "1270101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "SunnataDimmer",
+              "AssociatedArea": {
+                "href": "/area/1268"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/5638",
+                "XID": "<xid-116>"
+              },
+              "href": "/device/5640",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "HRST-PRO-N-XX",
+              "LocalZones": [
+                {
+                  "href": "/zone/5656"
+                }
+              ],
+              "LinkNodes": [
+                {
+                  "href": "/device/5640/linknode/5642"
+                }
+              ],
+              "FirmwareImage": {
+                "href": "/firmwareimage/5640",
+                "Device": {
+                  "href": "/device/5640"
+                },
+                "Contents": [
+                  {
+                    "Type": "CCX",
+                    "OS": {
+                      "Firmware": {
+                        "DisplayName": "003.014.017r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "003.014.017r000"
+                      }
+                    },
+                    "Boot": {
+                      "Firmware": {
+                        "DisplayName": "001.006.000r000"
+                      },
+                      "AvailableForUpload": {
+                        "DisplayName": "001.006.000r000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "DeviceClass": {
+                "HexadecimalEncoding": "45e0101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/437"
+              }
+            },
+            {
+              "Name": "<name-5>",
+              "DeviceType": "RPSCeilingMountedOccupancySensor",
+              "AssociatedArea": {
+                "href": "/area/1268"
+              },
+              "AssociatedControlStation": {
+                "href": "/controlstation/13324",
+                "XID": "<xid-102>"
+              },
+              "href": "/device/13326",
+              "SerialNumber": 0,
+              "Parent": {
+                "href": "/project"
+              },
+              "ModelNumber": "LRF2-OCR2B-P",
+              "LinkNodes": [
+                {
+                  "href": "/device/13326/linknode/13328"
+                }
+              ],
+              "DeviceClass": {
+                "HexadecimalEncoding": "6080101"
+              },
+              "AddressedState": "Addressed",
+              "AssociatedLink": {
+                "href": "/link/439"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": 2,
+      "type": "ReadRequest",
+      "url": "/server",
+      "response": {
+        "header": {
+          "MessageBodyType": "MultipleServerDefinition",
+          "StatusCode": "200 OK",
+          "Url": "/server"
+        },
+        "body": {
+          "Servers": [
+            {
+              "href": "/server/1",
+              "Type": "LEAP",
+              "NetworkInterfaces": [
+                {
+                  "href": "/networkinterface/1"
+                }
+              ],
+              "EnableState": "Enabled",
+              "LEAPProperties": {
+                "PairingList": {
+                  "href": "/server/leap/pairinglist"
+                }
+              },
+              "Endpoints": [
+                {
+                  "Protocol": "TCP",
+                  "Port": 8081,
+                  "AssociatedNetworkInterfaces": null
+                },
+                {
+                  "Protocol": "UDP",
+                  "Port": 2647,
+                  "AssociatedNetworkInterfaces": null
+                }
+              ],
+              "ProtocolVersion": "03.251"
+            },
+            {
+              "href": "/server/ipl",
+              "Type": "IPL",
+              "IPLProperties": {
+                "SystemNumber": 1,
+                "SystemAddress": "<ipv4-1>",
+                "ProcessorID": 0
+              },
+              "Endpoints": [
+                {
+                  "Protocol": "TLS",
+                  "Port": 8902,
+                  "AssociatedNetworkInterfaces": null
+                },
+                {
+                  "Protocol": "WSS",
+                  "Port": 443,
+                  "AssociatedNetworkInterfaces": null
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": 2,
+      "type": "ReadRequest",
+      "url": "/server/1/id",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "405 MethodNotAllowed",
+          "Url": "/server/1/id"
+        },
+        "body": {
+          "Message": "This request is not supported"
+        }
+      }
+    },
+    {
+      "check": 2,
+      "type": "ReadRequest",
+      "url": "/server/ipl/id",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "400 BadRequest",
+          "Url": "/server/ipl/id"
+        },
+        "body": {
+          "Message": "This request is not supported"
+        }
+      }
+    },
+    {
+      "check": 2,
+      "type": "ReadRequest",
+      "url": "/server/999999/id",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "404 NotFound",
+          "Url": "/server/999999/id"
+        },
+        "body": {
+          "Message": "This resource does not exist : /server/999999/id"
+        }
+      }
+    },
+    {
+      "check": 3,
+      "type": "ReadRequest",
+      "url": "/system/away/1",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "404 NotFound",
+          "Url": "/system/away/1"
+        },
+        "body": {
+          "Message": "This resource does not exist : /system/away/1"
+        }
+      }
+    },
+    {
+      "check": 3,
+      "type": "ReadRequest",
+      "url": "/system/away/1/status",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "400 BadRequest",
+          "Url": "/system/away/1/status"
+        },
+        "body": {
+          "Message": "This request is not supported"
+        }
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/494/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/494/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/498/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/498/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/502/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/502/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/506/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/506/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/508/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/508/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/568/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/568/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/698/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/698/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/701/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/701/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/704/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/704/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 4,
+      "type": "SubscribeRequest",
+      "url": "/button/707/status/event",
+      "response": {
+        "header": {
+          "StatusCode": "204 NoContent",
+          "Url": "/button/707/status/event"
+        },
+        "body": null
+      }
+    },
+    {
+      "check": 5,
+      "type": "SubscribeRequest",
+      "url": "/system/away/1/status",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "400 BadRequest",
+          "Url": "/system/away/1/status"
+        },
+        "body": {
+          "Message": "This request is not supported"
+        }
+      }
+    },
+    {
+      "check": 6,
+      "type": "ReadRequest",
+      "url": "/zone/518/commandprocessor",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "400 BadRequest",
+          "Url": "/zone/518/commandprocessor"
+        },
+        "body": {
+          "Message": "This request is not supported"
+        }
+      }
+    },
+    {
+      "check": 6,
+      "type": "ReadRequest",
+      "url": "/button/494/commandprocessor",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "400 BadRequest",
+          "Url": "/button/494/commandprocessor"
+        },
+        "body": {
+          "Message": "This request is not supported"
+        }
+      }
+    },
+    {
+      "check": 6,
+      "type": "ReadRequest",
+      "url": "/button/999999/commandprocessor",
+      "response": {
+        "header": {
+          "MessageBodyType": "ExceptionDetail",
+          "StatusCode": "400 BadRequest",
+          "Url": "/button/999999/commandprocessor"
+        },
+        "body": {
+          "Message": "This request is not supported"
+        }
+      }
+    }
+  ],
+  "pushes": []
+}

@@ -505,3 +505,16 @@ writeFileSync(WRITE_FIXTURE, `${JSON.stringify(writeLog, null, 2)}\n`, "utf8");
 console.log(
   `${WRITE_FIXTURE}: ${(writeLog as { steps?: unknown[] }).steps?.length ?? "?"} steps`,
 );
+
+// The 2026-11-29 read-only gap probe on the RA3: routes pylutron-caseta
+// uses that the spec lacked (IsThisDevice filters, /server/{id}/id, the
+// away instance routes, button event subscriptions, command processor
+// reads). A frame log, so it stays out of captures.json. Appended last.
+const GAP_FIXTURE = "fixtures/gap-probe.json";
+const GAP_SOURCE =
+  "/Users/alex/lutron-protocols/data/session-2026-11-29/gap-ra3.json";
+const gapLog = redactTree(JSON.parse(readFileSync(GAP_SOURCE, "utf8")));
+writeFileSync(GAP_FIXTURE, `${JSON.stringify(gapLog, null, 2)}\n`, "utf8");
+console.log(
+  `${GAP_FIXTURE}: ${(gapLog as { frames?: unknown[] }).frames?.length ?? "?"} frames`,
+);

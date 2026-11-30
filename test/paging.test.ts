@@ -14,9 +14,19 @@ type Frame = {
 const spec = parse(readFileSync("dist/openapi.yaml", "utf8")) as {
   paths: Record<string, { get?: Record<string, unknown> }>;
 };
-const { frames } = JSON.parse(readFileSync("fixtures/paging.json", "utf8")) as {
-  frames: Frame[];
-};
+const { frames: pagingFrames } = JSON.parse(
+  readFileSync("fixtures/paging.json", "utf8"),
+) as { frames: Frame[] };
+// The gap probe's frames carry `url` and `response` at the top level.
+const { frames: gapFrames } = JSON.parse(
+  readFileSync("fixtures/gap-probe.json", "utf8"),
+) as { frames: { type: string; url: string; response: Frame["response"] }[] };
+const frames: Frame[] = [
+  ...pagingFrames,
+  ...gapFrames
+    .filter((f) => f.type === "ReadRequest")
+    .map((f) => ({ request: { url: f.url }, response: f.response })),
+];
 
 const pathOf = (url: string) => templatePath(url.split("?")[0] as string);
 
@@ -67,6 +77,32 @@ test("no path in the spec is a paging or query pseudo-route", () => {
         /paging/.test(p) ||
         (/\/query$/.test(p) && spec.paths[p]?.get !== undefined),
     ),
+    [],
+  );
+});
+
+test("every documented where key has a captured filtered 200", () => {
+  const ok = new Set(
+    frames
+      .filter((f) => f.response.header?.StatusCode?.startsWith("200"))
+      .flatMap((f) => {
+        const [url, query] = f.request.url.split("?where=");
+        const key = query?.split(":")[0];
+        return key ? [`${pathOf(url as string)} ${key}`] : [];
+      }),
+  );
+  const documented = Object.entries(spec.paths).flatMap(([path, item]) =>
+    ((item.get?.parameters ?? []) as { name?: string; description?: string }[])
+      .filter((p) => p.name === "where")
+      .flatMap((p) => {
+        const keys =
+          p.description?.split("Keys:")[1]?.split(/\.(?:\s|$)/)[0] ?? "";
+        return [...keys.matchAll(/`([\w.]+)`/g)].map((m) => `${path} ${m[1]}`);
+      }),
+  );
+  assert.ok(documented.length > 0);
+  assert.deepEqual(
+    documented.filter((k) => !ok.has(k)),
     [],
   );
 });

@@ -16,6 +16,18 @@ const status = new Map<string, string>();
 for (const [url, { status: s }] of Object.entries(matrix)) {
   status.set(templatePath(url), s.split(" ")[0] as string);
 }
+// Subscribes from the gap probe (button events and the like).
+const gap = JSON.parse(readFileSync("fixtures/gap-probe.json", "utf8")) as {
+  frames: {
+    type: string;
+    url: string;
+    response: { header?: { StatusCode?: string } };
+  }[];
+};
+for (const f of gap.frames.filter((f) => f.type === "SubscribeRequest")) {
+  const code = f.response.header?.StatusCode?.split(" ")[0];
+  if (code) status.set(templatePath(f.url), code);
+}
 const marked = new Set(
   Object.entries(spec.paths)
     .filter(
